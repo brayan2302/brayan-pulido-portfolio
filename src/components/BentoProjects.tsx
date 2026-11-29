@@ -19,6 +19,18 @@ import { UI_COPY, getBentoProjects } from "@/data/translations";
 import { getProjectDrawer } from "@/data/project-drawers";
 import { TextReveal } from "./TextReveal";
 import { Pipeline } from "./Pipeline";
+import { TechBadge } from "./TechBadge";
+import { CircleFlag } from "./CircleFlag";
+
+function getCountryCode(country: string): string {
+  const c = country.toLowerCase();
+  if (c.includes("usa") || c.includes("ee. uu") || c.includes("united states")) return "us";
+  if (c.includes("spain") || c.includes("españa")) return "es";
+  if (c.includes("colombia")) return "co";
+  if (c.includes("mexico") || c.includes("méxico")) return "mx";
+  if (c.includes("venezuela")) return "ve";
+  return "un";
+}
 
 function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
   if (id === "widestep") {
@@ -414,12 +426,7 @@ export function BentoProjects() {
                   </h3>
                   <div className="flex flex-wrap gap-2">
                     {activeDrawer.stack.map((skill) => (
-                      <span
-                        key={skill}
-                        className="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-white/[0.06] text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-white/10"
-                      >
-                        {skill}
-                      </span>
+                      <TechBadge key={skill} name={skill} size="sm" />
                     ))}
                   </div>
                 </section>
@@ -481,12 +488,19 @@ export function BentoProjects() {
 
                   <div className="p-5 rounded-2xl bg-white dark:bg-white/[0.03] border border-slate-200 dark:border-white/10 space-y-3 shadow-xs">
                     <div>
-                      <p className="font-bold text-sm text-slate-900 dark:text-white">
-                        {activeDrawer.feedback.author}{" "}
-                        <span className="font-normal text-slate-500 dark:text-slate-400">
-                          ({activeDrawer.feedback.country})
-                        </span>
-                      </p>
+                      <div className="flex items-center gap-2">
+                        <CircleFlag
+                          countryCode={getCountryCode(activeDrawer.feedback.country)}
+                          size={18}
+                          title={activeDrawer.feedback.country}
+                        />
+                        <p className="font-bold text-sm text-slate-900 dark:text-white">
+                          {activeDrawer.feedback.author}{" "}
+                          <span className="font-normal text-slate-500 dark:text-slate-400">
+                            ({activeDrawer.feedback.country})
+                          </span>
+                        </p>
+                      </div>
                       <div className="flex items-center gap-1.5 mt-1">
                         <div className="flex items-center gap-0.5">
                           {[0, 1, 2, 3, 4].map((s) => (

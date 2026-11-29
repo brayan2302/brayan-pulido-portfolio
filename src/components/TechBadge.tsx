@@ -14,6 +14,7 @@ const SLUG_MAP: Record<string, { slug: string; invertInDark?: boolean }> = {
   "framer motion": { slug: "framer", invertInDark: true },
   figma: { slug: "figma" },
   mistral: { slug: "mistralai" },
+  "mistral ai": { slug: "mistralai" },
   imagekit: { slug: "imagekit" },
   "davinci resolve": { slug: "davinciresolve" },
   whatsapp: { slug: "whatsapp" },
@@ -22,6 +23,11 @@ const SLUG_MAP: Record<string, { slug: string; invertInDark?: boolean }> = {
   "linkedin b2b": { slug: "linkedin" },
   tiktok: { slug: "tiktok", invertInDark: true },
   "reels / tiktok": { slug: "tiktok", invertInDark: true },
+  "hubspot / crm": { slug: "hubspot" },
+  "react bits": { slug: "react" },
+  webgl: { slug: "webgl", invertInDark: true },
+  "recaptcha v3": { slug: "google" },
+  "rest apis": { slug: "openapiinitiative" },
 };
 
 function FallbackIcon({ name }: { name: string }) {
