@@ -263,9 +263,9 @@ export function Header() {
             </AnimatePresence>
           </div>
 
-          {/* Schedule 30-min button (/agendar) */}
+          {/* Schedule 30-min button (/schedule) */}
           <Link
-            href="/agendar"
+            href="/schedule"
             className="hidden md:inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium glass-card text-slate-800 dark:text-slate-200 hover:text-purple-600 dark:hover:text-purple-300 border border-slate-200 dark:border-white/15 hover:border-purple-400/40 transition-all cursor-pointer"
           >
             <Calendar className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
@@ -312,7 +312,7 @@ export function Header() {
           ))}
 
           <Link
-            href="/agendar"
+            href="/schedule"
             onClick={() => setMobileOpen(false)}
             className="flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-xl text-sm font-medium glass-card text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-white/15"
           >

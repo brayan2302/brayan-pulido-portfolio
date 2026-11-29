@@ -66,7 +66,7 @@ export function CookieBanner() {
             </Link>{" "}
             {copy.and}{" "}
             <Link
-              href="/privacidad"
+              href="/privacy"
               className="text-purple-700 dark:text-purple-300 hover:text-purple-500 underline underline-offset-2"
             >
               {copy.privacyLink}

@@ -11,6 +11,7 @@ import MicroSlats from "./MicroSlats";
 export function Footer() {
   const { lang, theme } = usePreferences();
   const copy = UI_COPY[lang].footer;
+  const isEs = lang === "es";
 
   return (
     <footer className="relative border-t border-slate-200 dark:border-white/10 bg-[#f8fafc] dark:bg-[#09090d] text-slate-700 dark:text-slate-300 pt-10 pb-8 overflow-hidden">
@@ -53,14 +54,14 @@ export function Footer() {
             className="flex flex-wrap items-center justify-center gap-3"
           >
             <Link
-              href="/privacidad"
+              href="/privacy"
               className="hover:text-slate-950 dark:hover:text-white transition-colors cursor-pointer"
             >
               {copy.privacy}
             </Link>
             <span className="text-slate-300 dark:text-slate-700">&bull;</span>
             <Link
-              href="/terminos"
+              href="/terms"
               className="hover:text-slate-950 dark:hover:text-white transition-colors cursor-pointer"
             >
               {copy.terms}

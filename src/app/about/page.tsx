@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { AboutAndStack } from "@/components/AboutAndStack";
 import { TechBadge } from "@/components/TechBadge";
 import { CONTACT_INFO, TECH_STACK_ITEMS } from "@/data/portfolio";
 import { usePreferences } from "@/context/PreferencesContext";
@@ -27,18 +28,22 @@ export default function SobreMiPage() {
     <div className="min-h-screen flex flex-col bg-[var(--background)] text-[var(--foreground)]">
       <Header />
 
-      <main className="flex-1 pt-36 pb-20 sm:pt-44 sm:pb-28">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-          <div>
-            <Link
-              href="/"
-              className="inline-flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400 hover:text-purple-600 dark:hover:text-purple-400 transition-colors mb-6 cursor-pointer"
-            >
-              <ArrowLeft className="w-4 h-4" />
-              <span>{isEs ? "Volver al inicio" : "Back to home"}</span>
-            </Link>
+      <main className="flex-1 pt-28 pb-20 sm:pt-36 sm:pb-28">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-2">
+          <Link
+            href="/"
+            className="inline-flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400 hover:text-purple-600 dark:hover:text-purple-400 transition-colors cursor-pointer"
+          >
+            <ArrowLeft className="w-4 h-4" />
+            <span>{isEs ? "Volver al inicio" : "Back to home"}</span>
+          </Link>
+        </div>
 
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
+        <AboutAndStack />
+
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+          <div className="sr-only">
+            <h1>
               {isEs ? "El Arquitecto, La Metodología y " : "The Architect, The Methodology & "}
               <span className="bg-gradient-to-r from-purple-600 to-indigo-500 dark:from-purple-400 dark:to-indigo-400 bg-clip-text text-transparent">
                 {isEs ? "La Visión." : "The Vision."}

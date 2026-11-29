@@ -135,7 +135,7 @@ export function AboutAndStack() {
               </a>
 
               <Link
-                href="/sobre-mi"
+                href="/about"
                 className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-sm font-semibold text-slate-800 dark:text-slate-200 border border-slate-300 dark:border-white/15 hover:border-purple-400/60 bg-white dark:bg-white/[0.04] transition-all cursor-pointer"
               >
                 <Award className="w-4 h-4 text-purple-600 dark:text-purple-400" />

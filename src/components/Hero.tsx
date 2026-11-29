@@ -1,15 +1,14 @@
 "use client";
 
-import React, { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import React, { useState, useRef } from "react";
 import {
   ArrowRight,
   MessageSquare,
-  Check,
-  Copy,
   Globe,
   Clock,
   Zap,
+  Play,
+  Video,
 } from "lucide-react";
 import { CLIENTS_SOCIAL_PROOF } from "@/data/portfolio";
 import { usePreferences } from "@/context/PreferencesContext";
@@ -18,58 +17,21 @@ import { GradientWaves } from "./GradientWaves";
 import { TextReveal } from "./TextReveal";
 import ColorBends from "./ColorBends";
 
-const CODE_TABS = [
-  {
-    id: "n8n",
-    label: "n8n-ai-pipeline.ts",
-    code: `// Flujo B2B: Lead WhatsApp -> IA -> Supabase CRM
-export async function processInboundLead(payload: WebhookEvent) {
-  const qualified = await openai.chat.completions.create({
-    model: "gpt-4o-mini",
-    messages: [{ role: "system", content: "Califica presupuesto y urgencia" },
-               { role: "user", content: payload.message }],
-  });
-
-  await supabase.from("leads").insert({
-    source: "whatsapp_automation",
-    score: qualified.score,
-    status: "ready_to_close",
-  });
-
-  return { ok: true, latencyMs: 142 };
-}`,
-  },
-  {
-    id: "nextjs",
-    label: "NextLanding.tsx",
-    code: `// Landing Page de Alta Conversión (Next.js + Motion)
-export function ConversionHero() {
-  return (
-    <motion.section
-      initial={{ opacity: 0, y: 24 }}
-      animate={{ opacity: 1, y: 0 }}
-      className="glass-card border-purple-500/30"
-    >
-      <Badge>99 Lighthouse Performance</Badge>
-      <h1>Convierte tráfico frío en clientes B2B</h1>
-      <PrimaryButton href="#contacto">Escalar ahora</PrimaryButton>
-    </motion.section>
-  );
-}`,
-  },
-];
-
 export function Hero() {
-  const [activeTab, setActiveTab] = useState(0);
-  const [copied, setCopied] = useState(false);
+  const [videoMissing, setVideoMissing] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const videoRef = useRef<HTMLVideoElement>(null);
   const { lang } = usePreferences();
+  const isEs = lang === "es";
   const copy = UI_COPY[lang].hero;
   const metrics = getHeroMetrics(lang);
 
-  const handleCopy = async () => {
-    await navigator.clipboard.writeText(CODE_TABS[activeTab].code);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 1800);
+  const handlePlayClick = () => {
+    if (videoRef.current && !videoMissing) {
+      videoRef.current.muted = false;
+      videoRef.current.play().catch(() => {});
+      setIsPlaying(true);
+    }
   };
 
   return (
@@ -222,7 +184,7 @@ export function Hero() {
           </a>
         </div>
 
-        {/* Code Terminal Container */}
+        {/* Intro Video Section Container */}
         <div className="relative w-full max-w-4xl mt-14">
           <div
             aria-hidden="true"
@@ -230,74 +192,93 @@ export function Hero() {
           />
 
           <div className="relative rounded-2xl overflow-hidden border border-slate-800/80 dark:border-white/15 bg-[#09090d]/95 backdrop-blur-2xl shadow-2xl text-left">
-            <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-white/10 bg-white/[0.02]">
+            {/* macOS Window Bar */}
+            <div className="flex items-center justify-between gap-2 px-4 py-3 border-b border-white/10 bg-white/[0.02]">
               <div className="flex items-center gap-2">
                 <span className="w-3 h-3 rounded-full bg-rose-500/80" />
                 <span className="w-3 h-3 rounded-full bg-amber-400/80" />
                 <span className="w-3 h-3 rounded-full bg-emerald-400/80" />
               </div>
 
-              <div className="flex items-center gap-1.5">
-                {CODE_TABS.map((tab, idx) => (
-                  <button
-                    key={tab.id}
-                    type="button"
-                    onClick={() => setActiveTab(idx)}
-                    className={`px-3 py-1 rounded-lg text-xs transition-colors cursor-pointer ${
-                      activeTab === idx
-                        ? "bg-purple-500/20 text-purple-200 border border-purple-500/30"
-                        : "text-slate-400 hover:text-slate-200"
-                    }`}
-                  >
-                    {tab.label}
-                  </button>
-                ))}
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg text-xs bg-purple-500/20 text-purple-200 border border-purple-500/30 font-mono">
+                <Video className="w-3.5 h-3.5 text-purple-300" />
+                <span>
+                  {isEs ? "intro-brayan-pulido.mp4" : "meet-brayan-intro.mp4"}
+                </span>
               </div>
 
-              <motion.button
-                type="button"
-                whileTap={{ scale: 0.92 }}
-                onClick={handleCopy}
-                className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs transition-all cursor-pointer ${
-                  copied
-                    ? "bg-emerald-500/15 text-emerald-400 border border-emerald-500/30"
-                    : "text-slate-400 hover:text-white hover:bg-white/[0.06]"
-                }`}
-              >
-                <AnimatePresence mode="wait" initial={false}>
-                  {copied ? (
-                    <motion.span
-                      key="copied"
-                      initial={{ opacity: 0, scale: 0.75, y: 2 }}
-                      animate={{ opacity: 1, scale: 1, y: 0 }}
-                      exit={{ opacity: 0, scale: 0.75, y: -2 }}
-                      transition={{ duration: 0.16 }}
-                      className="inline-flex items-center gap-1.5"
-                    >
-                      <Check className="w-3.5 h-3.5 text-emerald-400" />
-                      <span>{copy.copied}</span>
-                    </motion.span>
-                  ) : (
-                    <motion.span
-                      key="copy"
-                      initial={{ opacity: 0, scale: 0.85 }}
-                      animate={{ opacity: 1, scale: 1 }}
-                      exit={{ opacity: 0, scale: 0.85 }}
-                      transition={{ duration: 0.14 }}
-                      className="inline-flex items-center gap-1.5"
-                    >
-                      <Copy className="w-3.5 h-3.5" />
-                      <span className="hidden sm:inline">{copy.copy}</span>
-                    </motion.span>
-                  )}
-                </AnimatePresence>
-              </motion.button>
+              <span className="text-[11px] font-mono text-slate-400 hidden sm:inline">
+                {isEs ? "Presentación 60s" : "60s Intro"}
+              </span>
             </div>
 
-            <div className="p-5 sm:p-6 overflow-x-auto">
-              <pre className="text-xs sm:text-sm leading-relaxed text-slate-200">
-                <code>{CODE_TABS[activeTab].code}</code>
-              </pre>
+            {/* 16:9 Video Stage */}
+            <div className="relative aspect-video w-full bg-gradient-to-br from-[#0e0e16] via-[#131322] to-[#09090d] flex items-center justify-center overflow-hidden">
+              {!videoMissing ? (
+                <>
+                  <video
+                    ref={videoRef}
+                    src="https://ik.imagekit.io/ns9uknww8b/sample-video.mp4"
+                    poster="/brayan-avatar.jpg"
+                    autoPlay
+                    loop
+                    muted={!isPlaying}
+                    controls={isPlaying}
+                    playsInline
+                    preload="metadata"
+                    onError={() => setVideoMissing(true)}
+                    className="w-full h-full object-cover"
+                  />
+
+                  {!isPlaying && (
+                    <button
+                      type="button"
+                      onClick={handlePlayClick}
+                      aria-label={isEs ? "Reproducir video de presentación" : "Play intro video"}
+                      className="group absolute inset-0 flex flex-col items-center justify-center gap-4 bg-black/45 hover:bg-black/35 transition-colors cursor-pointer"
+                    >
+                      <span className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-purple-600 to-indigo-600 flex items-center justify-center shadow-[0_0_40px_rgba(168,85,247,0.65)] group-hover:scale-110 transition-transform">
+                        <Play className="w-7 h-7 sm:w-8 sm:h-8 text-white fill-white ml-1" />
+                      </span>
+                      <span className="px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-white bg-black/60 border border-white/15 backdrop-blur-md">
+                        {isEs
+                          ? "Ver presentación de Brayan Pulido"
+                          : "Watch Brayan Pulido's Intro"}
+                      </span>
+                    </button>
+                  )}
+                </>
+              ) : (
+                <div className="flex flex-col items-center justify-center text-center px-6 py-10 space-y-4">
+                  <div className="relative">
+                    <div className="w-20 h-20 rounded-full overflow-hidden border-2 border-purple-500/60 shadow-lg">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src="/brayan-avatar.jpg"
+                        alt="Brayan Pulido"
+                        width={80}
+                        height={80}
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
+                    <span className="absolute -bottom-1 -right-1 w-8 h-8 rounded-full bg-purple-600 flex items-center justify-center border-2 border-[#09090d] shadow-md">
+                      <Play className="w-3.5 h-3.5 text-white fill-white ml-0.5" />
+                    </span>
+                  </div>
+                  <div className="space-y-1.5 max-w-md">
+                    <p className="text-base sm:text-lg font-semibold text-white">
+                      {isEs
+                        ? "Video de Presentación (Próximamente)"
+                        : "Intro Video (Coming Soon)"}
+                    </p>
+                    <p className="text-xs sm:text-sm text-slate-400">
+                      {isEs
+                        ? "Sube tu video como public/intro-video.mp4 y se reproducirá aquí automáticamente."
+                        : "Drop your video as public/intro-video.mp4 and it will play here automatically."}
+                    </p>
+                  </div>
+                </div>
+              )}
             </div>
           </div>
         </div>

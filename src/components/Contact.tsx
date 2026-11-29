@@ -67,7 +67,7 @@ export function Contact() {
       if (params.get("offer") === "20off") {
         setTimeout(applyOfferToMessage, 0);
       }
-    } catch {}
+    } catch { }
 
     const onClaimOffer = () => applyOfferToMessage();
     window.addEventListener("bp:claim-offer", onClaimOffer);
@@ -149,9 +149,9 @@ export function Contact() {
         if (!w3Res.ok || w3Data?.success === false) {
           setError(
             w3Data?.message ||
-              (lang === "es"
-                ? "No se pudo entregar el correo en este momento. Intenta por WhatsApp."
-                : "Could not deliver the email right now. Please try WhatsApp.")
+            (lang === "es"
+              ? "No se pudo entregar el correo en este momento. Intenta por WhatsApp."
+              : "Could not deliver the email right now. Please try WhatsApp.")
           );
           return;
         }
@@ -204,7 +204,7 @@ export function Contact() {
                   </a>
 
                   <Link
-                    href="/agendar"
+                    href="/schedule"
                     className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full text-sm font-semibold text-slate-900 dark:text-white glass-card hover:bg-purple-500/10 border border-purple-500/35 hover:border-purple-400 transition-all cursor-pointer"
                   >
                     <Calendar className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0" />
@@ -217,11 +217,10 @@ export function Contact() {
                   type="button"
                   whileTap={{ scale: 0.97 }}
                   onClick={handleCopyEmail}
-                  className={`inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full text-sm font-medium glass-card border transition-all cursor-pointer ${
-                    copiedEmail
-                      ? "border-emerald-500/50 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 shadow-[0_0_20px_rgba(16,185,129,0.2)]"
-                      : "text-slate-800 dark:text-slate-100 hover:bg-slate-900/[0.05] dark:hover:bg-white/[0.08] border-slate-300 dark:border-white/15 hover:border-purple-400/40"
-                  }`}
+                  className={`inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full text-sm font-medium glass-card border transition-all cursor-pointer ${copiedEmail
+                    ? "border-emerald-500/50 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 shadow-[0_0_20px_rgba(16,185,129,0.2)]"
+                    : "text-slate-800 dark:text-slate-100 hover:bg-slate-900/[0.05] dark:hover:bg-white/[0.08] border-slate-300 dark:border-white/15 hover:border-purple-400/40"
+                    }`}
                 >
                   <AnimatePresence mode="wait" initial={false}>
                     {copiedEmail ? (
@@ -395,11 +394,10 @@ export function Contact() {
                         onPaste={() => triggerPasteFeedback("name")}
                         placeholder={copy.namePlaceholder}
                         required
-                        className={`w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-white/[0.04] border text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-purple-500 transition-all ${
-                          pastedField === "name"
-                            ? "border-purple-500 ring-2 ring-purple-500/30"
-                            : "border-slate-200 dark:border-white/10"
-                        }`}
+                        className={`w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-white/[0.04] border text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-purple-500 transition-all ${pastedField === "name"
+                          ? "border-purple-500 ring-2 ring-purple-500/30"
+                          : "border-slate-200 dark:border-white/10"
+                          }`}
                       />
                     </div>
 
@@ -418,11 +416,10 @@ export function Contact() {
                         onPaste={() => triggerPasteFeedback("email")}
                         placeholder={copy.emailPlaceholder}
                         required
-                        className={`w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-white/[0.04] border text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-purple-500 transition-all ${
-                          pastedField === "email"
-                            ? "border-purple-500 ring-2 ring-purple-500/30"
-                            : "border-slate-200 dark:border-white/10"
-                        }`}
+                        className={`w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-white/[0.04] border text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-purple-500 transition-all ${pastedField === "email"
+                          ? "border-purple-500 ring-2 ring-purple-500/30"
+                          : "border-slate-200 dark:border-white/10"
+                          }`}
                       />
                     </div>
                   </div>
@@ -463,11 +460,10 @@ export function Contact() {
                       onPaste={() => triggerPasteFeedback("message")}
                       placeholder={copy.messagePlaceholder}
                       required
-                      className={`w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-white/[0.04] border text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-purple-500 transition-all resize-none ${
-                        pastedField === "message"
-                          ? "border-purple-500 ring-2 ring-purple-500/30"
-                          : "border-slate-200 dark:border-white/10"
-                      }`}
+                      className={`w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-white/[0.04] border text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-purple-500 transition-all resize-none ${pastedField === "message"
+                        ? "border-purple-500 ring-2 ring-purple-500/30"
+                        : "border-slate-200 dark:border-white/10"
+                        }`}
                     />
                   </div>
 

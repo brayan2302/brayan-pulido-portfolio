@@ -2,7 +2,6 @@ import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { BentoProjects } from "@/components/BentoProjects";
 import { Services } from "@/components/Services";
-import { AboutAndStack } from "@/components/AboutAndStack";
 import { Testimonials } from "@/components/Testimonials";
 import { Faq } from "@/components/Faq";
 import { Contact } from "@/components/Contact";
@@ -24,10 +23,6 @@ export default function Home() {
 
         <FadeContent trigger="scroll" duration={1.4} blur={true} threshold={0.08} effect="mist">
           <Services />
-        </FadeContent>
-
-        <FadeContent trigger="scroll" duration={1.4} blur={true} threshold={0.08} effect="mist">
-          <AboutAndStack />
         </FadeContent>
 
         <FadeContent trigger="scroll" duration={1.4} blur={true} threshold={0.08} effect="mist">
