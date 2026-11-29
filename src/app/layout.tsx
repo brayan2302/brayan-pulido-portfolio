@@ -26,24 +26,20 @@ const RECAPTCHA_SITE_KEY =
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Brayan Pulido | AI Automation & Next.js Systems Engineer",
+    default: "Brayan Pulido | Ingeniero de Automatización IA & Next.js",
     template: "%s | Brayan Pulido",
   },
   description:
-    "Helping startups and agencies eliminate manual operations (-80% ops) and scale conversions with n8n AI workflows, ultra-fast Next.js apps, Klaviyo lifecycle flows & CRM Ops. +6 years remote delivery.",
+    "Ayudo a startups y agencias a eliminar operaciones manuales y aumentar conversiones con flujos en n8n, agentes IA, apps Next.js de alta velocidad y automatización CRM. +6 años trabajando en remoto.",
   keywords: [
     "Brayan Pulido",
+    "Ingeniero de Automatización IA",
     "AI Automation Engineer",
     "Automatización con IA",
     "n8n Developer",
     "Next.js Developer",
-    "Full-Stack Developer",
     "Desarrollador Web Remoto",
-    "Landing Pages de Alta Conversión",
     "Supabase CRM",
-    "Edición de video vertical",
-    "La Victoria Aragua Venezuela",
-    "Remote Developer LatAm",
     "Agentes de IA B2B",
   ],
   authors: [{ name: "Brayan Pulido", url: SITE_URL }],
@@ -57,24 +53,28 @@ export const metadata: Metadata = {
   alternates: {
     canonical: SITE_URL,
     languages: {
+      es: SITE_URL,
       "es-VE": SITE_URL,
+      en: `${SITE_URL}?lang=en`,
       "en-US": `${SITE_URL}?lang=en`,
+      "x-default": SITE_URL,
     },
   },
   openGraph: {
-    title: "Brayan Pulido | AI Automation & Next.js Systems",
+    title: "Brayan Pulido | Automatización IA (n8n) & Sistemas Next.js",
     description:
-      "Eliminate manual operations (-80% ops) and scale conversions. Expert in n8n AI workflows, Next.js web apps, Klaviyo email flows & CRM automation. +6 years remote delivery.",
+      "Automatización de operaciones con n8n e IA, desarrollo web rápido en Next.js y sincronización CRM para equipos remotos.",
     url: SITE_URL,
-    siteName: "Brayan Pulido — Portfolio",
-    locale: "en_US",
+    siteName: "Brayan Pulido — Portafolio",
+    locale: "es_VE",
+    alternateLocale: ["en_US"],
     type: "profile",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Brayan Pulido | AI Automation & Next.js Systems",
+    title: "Brayan Pulido | Automatización IA (n8n) & Sistemas Next.js",
     description:
-      "n8n AI workflows, high-converting Next.js apps, Klaviyo lifecycle flows & CRM automation. +6 years remote delivery.",
+      "Flujos autónomos en n8n, agentes IA y aplicaciones Next.js diseñadas para escalar operaciones B2B.",
     creator: "@brayanpulido",
   },
   robots: {
@@ -197,10 +197,18 @@ const PREFS_DETECTION_SCRIPT = `
     root.classList.add(theme);
     root.style.colorScheme = theme;
 
+    var urlLang = null;
+    try {
+      urlLang = new URLSearchParams(window.location.search).get('lang');
+    } catch (e) {}
     var storedLang = window.localStorage.getItem('bp_lang');
     var navLang = (navigator.language || navigator.userLanguage || 'es').toLowerCase();
     var detectedLang = navLang.startsWith('es') ? 'es' : 'en';
-    var lang = (storedLang === 'es' || storedLang === 'en') ? storedLang : detectedLang;
+    var lang = (urlLang === 'es' || urlLang === 'en')
+      ? urlLang
+      : (storedLang === 'es' || storedLang === 'en')
+        ? storedLang
+        : detectedLang;
     root.lang = lang;
 
     window.__INITIAL_PREFS__ = { theme: theme, lang: lang };

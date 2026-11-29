@@ -56,6 +56,8 @@ function detectSystemTheme(): Theme {
 function detectSystemLang(): Lang {
   if (typeof window === "undefined") return "es";
   try {
+    const urlLang = new URLSearchParams(window.location.search).get("lang");
+    if (urlLang === "es" || urlLang === "en") return urlLang;
     const stored = window.localStorage.getItem("bp_lang") as Lang | null;
     if (stored === "es" || stored === "en") return stored;
     if (window.__INITIAL_PREFS__?.lang) return window.__INITIAL_PREFS__.lang;
@@ -146,17 +148,6 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
     <PreferencesContext.Provider
       value={{ theme, lang, isReady, toggleTheme, toggleLang, setLang, setTheme }}
     >
-      {/* Pantalla de espera ultrarrápida mientras se sincroniza idioma y tema del sistema antes de mostrar el contenido */}
-      {!isReady && (
-        <div
-          aria-hidden="true"
-          className="fixed inset-0 z-[9999] bg-[var(--background)] flex items-center justify-center transition-opacity duration-200"
-        >
-          <div className="flex flex-col items-center gap-3">
-            <div className="w-9 h-9 rounded-full border-2 border-purple-500/25 border-t-purple-500 animate-spin" />
-          </div>
-        </div>
-      )}
       {children}
     </PreferencesContext.Provider>
   );

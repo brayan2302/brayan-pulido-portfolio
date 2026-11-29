@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { usePreferences } from "@/context/PreferencesContext";
 import { UI_COPY, getFaqs } from "@/data/translations";
@@ -61,22 +61,20 @@ export function Faq() {
                     </div>
                   </button>
 
-                  <AnimatePresence initial={false}>
-                    {isOpen && (
-                      <motion.div
-                        key="content"
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: "auto", opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.26, ease: [0.16, 1, 0.3, 1] }}
-                        className="overflow-hidden"
-                      >
-                        <p className="px-6 pb-5 pt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300/90 leading-relaxed whitespace-pre-line border-t border-slate-100 dark:border-white/[0.05]">
-                          {faq.answer}
-                        </p>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
+                  <motion.div
+                    initial={false}
+                    animate={{
+                      height: isOpen ? "auto" : 0,
+                      opacity: isOpen ? 1 : 0,
+                    }}
+                    transition={{ duration: 0.26, ease: [0.16, 1, 0.3, 1] }}
+                    aria-hidden={!isOpen}
+                    className="overflow-hidden"
+                  >
+                    <p className="px-6 pb-5 pt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300/90 leading-relaxed whitespace-pre-line border-t border-slate-100 dark:border-white/[0.05]">
+                      {faq.answer}
+                    </p>
+                  </motion.div>
                 </div>
               );
             })}
