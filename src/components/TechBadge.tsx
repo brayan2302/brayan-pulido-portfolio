@@ -3,6 +3,10 @@
 import React from "react";
 import { Sparkles, Scissors, Mail, MessageCircle, Globe, Cpu } from "lucide-react";
 
+const CUSTOM_ICON_MAP: Record<string, string> = {
+  imagekit: "https://a.favicon.im/imagekit.io?larger=true",
+};
+
 const SLUG_MAP: Record<string, { slug: string; invertInDark?: boolean }> = {
   n8n: { slug: "n8n" },
   "next.js": { slug: "nextdotjs", invertInDark: true },
@@ -15,7 +19,6 @@ const SLUG_MAP: Record<string, { slug: string; invertInDark?: boolean }> = {
   figma: { slug: "figma" },
   mistral: { slug: "mistralai" },
   "mistral ai": { slug: "mistralai" },
-  imagekit: { slug: "imagekit" },
   "davinci resolve": { slug: "davinciresolve" },
   whatsapp: { slug: "whatsapp" },
   "whatsapp api": { slug: "whatsapp" },
@@ -56,7 +59,9 @@ interface TechBadgeProps {
 }
 
 export function TechBadge({ name, size = "sm" }: TechBadgeProps) {
-  const match = SLUG_MAP[name.toLowerCase()];
+  const lower = name.toLowerCase();
+  const customUrl = CUSTOM_ICON_MAP[lower];
+  const match = SLUG_MAP[lower];
   const paddingClass =
     size === "md" ? "px-3.5 py-2 text-xs sm:text-sm" : "px-2.5 py-1 text-[11px]";
   const iconSize = size === "md" ? "w-4 h-4" : "w-3.5 h-3.5";
@@ -65,7 +70,17 @@ export function TechBadge({ name, size = "sm" }: TechBadgeProps) {
     <span
       className={`inline-flex items-center gap-1.5 rounded-lg font-mono bg-slate-900/[0.04] dark:bg-white/[0.05] hover:bg-purple-500/15 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-white/10 hover:border-purple-400/40 transition-colors ${paddingClass}`}
     >
-      {match ? (
+      {customUrl ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={customUrl}
+          alt={name}
+          width={16}
+          height={16}
+          loading="lazy"
+          className={`${iconSize} shrink-0 rounded-sm object-contain`}
+        />
+      ) : match ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
           src={`https://cdn.simpleicons.org/${match.slug}`}

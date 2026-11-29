@@ -314,8 +314,8 @@ export const FAQS = [
       "Prefiero proyectos a precio cerrado con hitos claramente definidos. Definimos el alcance, cronograma y valor de negocio antes de empezar. Sin costos ocultos ni reconstrucciones innecesarias.",
   },
   {
-    question: "¿Cómo se realiza el pago?",
+    question: "¿Cómo se realizan los pagos?",
     answer:
-      "Acepto transferencias bancarias internacionales, Payoneer o cripto (USDT). La estructura estándar es 50% de adelanto para asegurar el sprint y 50% contra despliegue final en producción.",
+      "Ofrezco opciones y estructuras de pago flexibles adaptadas a tu ubicación, alcance del proyecto y flujo de caja. Podemos acordar el método más conveniente durante nuestra llamada inicial.\n\nMétodos aceptados:\n• Internacional: PayPal, Payoneer, Lead Bank, USDT (Cripto), Airtm y Ontop.\n• Local (Venezuela): Pago Móvil / Transferencias bancarias locales.\n\nEstructura de pago (Flexible): Estoy abierto a acuerdos por hitos personalizados. Aunque un 50/50 (inicio/entrega) es lo más común, podemos ajustar el calendario (ej. sprints semanales, hitos 30/40/30 o porcentajes a medida) para alinearnos con las fases de entrega de tu proyecto.",
   },
 ];

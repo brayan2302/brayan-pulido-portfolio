@@ -15,6 +15,8 @@ import {
   CheckCircle2,
   Briefcase,
   Sparkles,
+  GraduationCap,
+  Target,
 } from "lucide-react";
 import { TECH_STACK_ITEMS, CONTACT_INFO } from "@/data/portfolio";
 import { usePreferences } from "@/context/PreferencesContext";
@@ -257,6 +259,65 @@ export function AboutAndStack() {
                   ) : null}
                   {copy.bioBody}
                 </p>
+
+                {/* Certification Roadmap & Professional Vision */}
+                <div className="pt-5 border-t border-slate-200 dark:border-white/10 space-y-3.5">
+                  <h5 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                    <GraduationCap className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0" />
+                    <span>
+                      {isEs
+                        ? "Roadmap de Certificaciones y Visión Profesional"
+                        : "Certification Roadmap & Professional Vision"}
+                    </span>
+                  </h5>
+
+                  <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300/90 leading-relaxed">
+                    {isEs
+                      ? "Mi objetivo es cerrar la brecha entre la ejecución técnica y el liderazgo estratégico de proyectos. Para formalizar mi experiencia y entregar sistemas B2B aún más sólidos, estoy cursando activamente las credenciales más reconocidas de la industria:"
+                      : "My goal is to bridge the gap between technical execution and strategic project leadership. To formalize my expertise and deliver even more robust B2B systems, I am actively pursuing the industry's most recognized credentials:"}
+                  </p>
+
+                  <ul className="space-y-2.5">
+                    <li className="flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200/80 dark:border-white/10">
+                      <Award className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0 mt-0.5" />
+                      <div className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <p className="font-semibold text-slate-900 dark:text-white">
+                          <a
+                            href="https://scrum.org/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-purple-600 dark:text-purple-400 hover:underline"
+                          >
+                            Scrum.org
+                          </a>{" "}
+                          {isEs ? "Certificaciones (En progreso)" : "Certifications (In Progress)"}
+                        </p>
+                        <p className="mt-0.5">
+                          {isEs
+                            ? "Profundizando mis habilidades de entrega ágil y product ownership a través de las rutas Professional Scrum Master (PSM I) y Professional Scrum Product Owner (PSPO I)."
+                            : "Deepening my agile delivery and product ownership skills through the Professional Scrum Master (PSM I) and Professional Scrum Product Owner (PSPO I) tracks."}
+                        </p>
+                      </div>
+                    </li>
+
+                    <li className="flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200/80 dark:border-white/10">
+                      <Target className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+                      <div className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <p className="font-semibold text-slate-900 dark:text-white">
+                          Project Management Institute (PMI){" "}
+                          <span className="text-emerald-600 dark:text-emerald-400">
+                            {isEs ? "(Meta)" : "(Target)"}
+                          </span>
+                        </p>
+                        <p className="mt-0.5">
+                          {isEs
+                            ? "Preparándome para la certificación Project Management Professional (PMP)® para validar mi capacidad de liderar proyectos complejos multifuncionales y gestionar prioridades de negocio a escala global."
+                            : "Working towards the Project Management Professional (PMP)® certification to validate my ability to lead complex, cross-functional projects and manage business priorities at a global scale."}
+                        </p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
               </div>
 
               {/* Tech Stack Grid with Logos */}

@@ -501,7 +501,7 @@ export function getFaqs(lang: Lang) {
     {
       question: "How are payments handled?",
       answer:
-        "I accept international bank transfers, Payoneer, or crypto (USDT). The standard structure is 50% upfront to secure the sprint, and 50% upon final production deployment.",
+        "I offer flexible payment options and structures tailored to your location, project scope, and business cash flow. We can agree on the most convenient method during our initial call.\n\nAccepted methods include:\n• International: PayPal, Payoneer, Lead Bank, USDT (Crypto), Airtm, and Ontop.\n• Local (Venezuela): Pago Móvil / Local bank transfers.\n\nPayment Structure (Flexible): I am open to custom milestone agreements. While a 50/50 split (upfront/delivery) is common, we can adjust the payment schedule (e.g., weekly sprints, 30/40/30 milestones, or custom percentages) to align with your project's cash flow and delivery phases.",
     },
   ];
 }

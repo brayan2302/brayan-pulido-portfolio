@@ -71,7 +71,7 @@ export function Faq() {
                         transition={{ duration: 0.26, ease: [0.16, 1, 0.3, 1] }}
                         className="overflow-hidden"
                       >
-                        <p className="px-6 pb-5 pt-1 text-sm sm:text-base text-slate-600 dark:text-slate-300/90 leading-relaxed border-t border-slate-100 dark:border-white/[0.05]">
+                        <p className="px-6 pb-5 pt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300/90 leading-relaxed whitespace-pre-line border-t border-slate-100 dark:border-white/[0.05]">
                           {faq.answer}
                         </p>
                       </motion.div>
