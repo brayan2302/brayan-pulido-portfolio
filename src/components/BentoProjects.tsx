@@ -244,16 +244,28 @@ export function BentoProjects() {
                 title={brand.name}
                 className="group flex items-center gap-3 opacity-70 hover:opacity-100 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer"
               >
-                <div className="w-10 h-10 rounded-full overflow-hidden border border-slate-200 dark:border-white/15 bg-white shadow-sm shrink-0">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={brand.logo}
-                    alt={brand.name}
-                    width={40}
-                    height={40}
-                    className="w-full h-full object-cover"
-                    loading="lazy"
-                  />
+                <div className="relative w-10 h-10 shrink-0">
+                  <div className="w-10 h-10 rounded-full overflow-hidden border border-slate-200 dark:border-white/15 bg-white shadow-sm">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={brand.logo}
+                      alt={brand.name}
+                      width={40}
+                      height={40}
+                      className="w-full h-full object-cover"
+                      loading="lazy"
+                    />
+                  </div>
+                  {brand.verified && (
+                    <span
+                      title="Verified"
+                      className="absolute -bottom-0.5 -right-0.5 w-4 h-4 rounded-full bg-[#0095F6] border-[1.5px] border-white dark:border-[#09090d] flex items-center justify-center shadow-xs"
+                    >
+                      <svg viewBox="0 0 24 24" className="w-2.5 h-2.5 text-white fill-none stroke-current" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12" />
+                      </svg>
+                    </span>
+                  )}
                 </div>
                 <span className="text-base sm:text-lg font-bold tracking-tight text-slate-600 dark:text-slate-300 group-hover:text-slate-950 dark:group-hover:text-white transition-colors">
                   {brand.name}

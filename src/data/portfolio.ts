@@ -29,7 +29,12 @@ export const CONTACT_INFO = {
   ],
 };
 
-export const CLIENTS_SOCIAL_PROOF = [
+export const CLIENTS_SOCIAL_PROOF: Array<{
+  name: string;
+  url: string;
+  logo: string;
+  verified?: boolean;
+}> = [
   {
     name: "WideStep",
     url: "https://widestepshoe.com/",
@@ -42,13 +47,14 @@ export const CLIENTS_SOCIAL_PROOF = [
   },
   {
     name: "Creandovisual",
-    url: "https://www.instagram.com/creandovisual/?hl=es-la",
+    url: "https://creandovisual.com.ve/",
     logo: "https://ik.imagekit.io/ns9uknww8b/Logo%20Creando%20Visual.jpg",
   },
   {
     name: "Winner World",
     url: "https://www.instagram.com/winnerworldoficial/?hl=es-la",
     logo: "https://ik.imagekit.io/ns9uknww8b/Logo%20Winner%20World.jpg",
+    verified: true,
   },
 ];
 

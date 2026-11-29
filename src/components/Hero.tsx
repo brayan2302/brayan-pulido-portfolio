@@ -35,7 +35,7 @@ export function Hero() {
   };
 
   return (
-    <section className="relative pt-32 pb-20 sm:pt-40 sm:pb-28 overflow-hidden">
+    <section className="relative pt-48 pb-20 sm:pt-44 sm:pb-28 overflow-hidden">
       {/* Background: ColorBends Dynamic Shader Effect */}
       <div className="absolute inset-0 pointer-events-none opacity-45 dark:opacity-65 overflow-hidden">
         <ColorBends
@@ -83,17 +83,29 @@ export function Hero() {
                 rel="noopener noreferrer"
                 title={`${client.name} (visitar)`}
                 aria-label={`Visitar sitio de ${client.name}`}
-                className="group relative w-8 h-8 sm:w-9 sm:h-9 rounded-full ring-2 ring-white dark:ring-[#050505] hover:ring-purple-500 bg-white dark:bg-[#111118] overflow-hidden flex items-center justify-center shadow-md hover:scale-125 hover:z-20 transition-all duration-200 cursor-pointer"
+                className="group relative w-8 h-8 sm:w-9 sm:h-9 rounded-full ring-2 ring-white dark:ring-[#050505] hover:ring-purple-500 bg-white dark:bg-[#111118] flex items-center justify-center shadow-md hover:scale-125 hover:z-20 transition-all duration-200 cursor-pointer"
               >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={client.logo}
-                  alt={client.name}
-                  width={36}
-                  height={36}
-                  className="w-full h-full object-cover group-hover:brightness-105 transition-all"
-                  loading="eager"
-                />
+                <span className="w-full h-full rounded-full overflow-hidden block">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={client.logo}
+                    alt={client.name}
+                    width={36}
+                    height={36}
+                    className="w-full h-full object-cover group-hover:brightness-105 transition-all"
+                    loading="eager"
+                  />
+                </span>
+                {client.verified && (
+                  <span
+                    title="Verified"
+                    className="absolute -bottom-0.5 -right-0.5 w-4 h-4 rounded-full bg-[#0095F6] border-[1.5px] border-white dark:border-[#050505] flex items-center justify-center shadow-xs"
+                  >
+                    <svg viewBox="0 0 24 24" className="w-2.5 h-2.5 text-white fill-none stroke-current" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                  </span>
+                )}
               </a>
             ))}
           </div>

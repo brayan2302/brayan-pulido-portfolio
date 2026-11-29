@@ -83,9 +83,9 @@ export function Header() {
         {/* Left: Profile Photo Logo */}
         <Link
           href="/"
-          className="flex items-center gap-2.5 group focus:outline-none shrink-0"
+          className="flex items-center gap-2 sm:gap-2.5 group focus:outline-none min-w-0 shrink"
         >
-          <span className="w-9 h-9 rounded-full overflow-hidden ring-2 ring-purple-500/40 shadow-[0_0_20px_rgba(168,85,247,0.3)] group-hover:scale-105 transition-transform shrink-0">
+          <span className="w-8 h-8 sm:w-9 sm:h-9 rounded-full overflow-hidden ring-2 ring-purple-500/40 shadow-[0_0_20px_rgba(168,85,247,0.3)] group-hover:scale-105 transition-transform shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="https://media.licdn.com/dms/image/v2/D4E03AQH6BCzDrTr0zA/profile-displayphoto-crop_800_800/B4EZ4FKOr5HQAI-/0/1778203029773?e=1796860800&v=beta&t=ha_E1Np4h279BtpFR5xNriUsx6eta1ZvjDR0KJ84794"
@@ -95,7 +95,7 @@ export function Header() {
               className="w-full h-full object-cover"
             />
           </span>
-          <span className="font-bold text-lg tracking-tight text-slate-900 dark:text-white">
+          <span className="font-bold text-base sm:text-lg tracking-tight text-slate-900 dark:text-white truncate">
             Brayan Pulido
           </span>
         </Link>

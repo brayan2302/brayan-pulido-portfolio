@@ -150,7 +150,7 @@ const DRAWERS_EN: Record<string, ProjectDrawerData> = {
         "Working async with Brayan is super smooth. He always replies on time, suggests technical improvements we hadn't thought of, and the landing page flies in both performance (99 Lighthouse) and design.",
       spent: "$3K+",
     },
-    liveUrl: "https://www.instagram.com/creandovisual/?hl=es-la",
+    liveUrl: "https://creandovisual.com.ve/",
   },
   "reels-tiktok": {
     id: "reels-tiktok",
