@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     template: "%s | Brayan Pulido",
   },
   description:
-    "Ayudo a startups y agencias a eliminar operaciones manuales y aumentar conversiones con flujos en n8n, agentes IA, apps Next.js de alta velocidad y automatización CRM. +6 años trabajando en remoto.",
+    "Automatización con n8n e IA, desarrollo web en Next.js y CRM para startups y agencias. Elimina tareas manuales y escala. +6 años en remoto.",
   keywords: [
     "Brayan Pulido",
     "Ingeniero de Automatización IA",
