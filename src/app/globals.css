@@ -28,7 +28,7 @@ html.dark {
   --font-mono: var(--font-instrument-sans), 'Instrument Sans', system-ui, -apple-system, sans-serif;
 }
 
-/* OBLIGATORIO: Instrument Sans y letter-spacing: -1px en toda la web a todos los textos */
+/* Instrument Sans con pesos editoriales (estilo Sparkdesign: Medium 500 en títulos + tracking limpio en cuerpo) */
 *,
 *::before,
 *::after,
@@ -52,7 +52,19 @@ a,
 li,
 label {
   font-family: var(--font-instrument-sans), 'Instrument Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
-  letter-spacing: -1px !important;
+  letter-spacing: -0.015em !important;
+}
+
+h1,
+h2 {
+  font-weight: 500 !important;
+  letter-spacing: -0.035em !important;
+}
+
+h3,
+h4 {
+  font-weight: 600 !important;
+  letter-spacing: -0.025em !important;
 }
 
 html {
