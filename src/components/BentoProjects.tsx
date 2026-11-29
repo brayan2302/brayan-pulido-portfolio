@@ -280,7 +280,7 @@ export function BentoProjects() {
 
                 <div>
                   <span className="inline-flex items-center justify-center px-4 py-2 rounded-full text-xs font-medium border border-slate-300 dark:border-white/15 text-slate-800 dark:text-slate-200 group-hover:bg-purple-600 group-hover:text-white group-hover:border-purple-600 transition-all">
-                    {isEs ? "ver cómo funciona" : "see how it works"}
+                    {isEs ? "Leer caso de estudio" : "Read case study"}
                   </span>
                 </div>
               </div>

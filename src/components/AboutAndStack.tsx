@@ -37,11 +37,16 @@ export function AboutAndStack() {
             </TextReveal>
 
             <p className="mt-5 text-slate-600 dark:text-slate-300/90 text-base sm:text-lg leading-relaxed">
-              {copy.bioStart}{" "}
-              <strong className="text-slate-950 dark:text-white">
-                Brayan Pulido
-              </strong>
-              , {copy.bioBody}
+              {copy.bioStart ? (
+                <>
+                  {copy.bioStart}{" "}
+                  <strong className="text-slate-950 dark:text-white">
+                    Brayan Pulido
+                  </strong>
+                  ,{" "}
+                </>
+              ) : null}
+              {copy.bioBody}
             </p>
 
             <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">

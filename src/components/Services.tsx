@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { Bot, Code2, Video, ArrowUpRight, Sparkles } from "lucide-react";
+import { Bot, Code2, Mail, Database, ArrowUpRight, Sparkles } from "lucide-react";
 import { usePreferences } from "@/context/PreferencesContext";
 import { UI_COPY, getServices } from "@/data/translations";
 import { TechBadge } from "./TechBadge";
@@ -11,11 +11,14 @@ const SERVICE_ICONS: Record<string, React.ReactNode> = {
   "ai-automation": (
     <Bot className="w-6 h-6 text-purple-600 dark:text-purple-400" />
   ),
+  "klaviyo-email": (
+    <Mail className="w-6 h-6 text-fuchsia-600 dark:text-fuchsia-400" />
+  ),
   "web-dev": (
     <Code2 className="w-6 h-6 text-violet-600 dark:text-violet-400" />
   ),
-  "video-email": (
-    <Video className="w-6 h-6 text-fuchsia-600 dark:text-fuchsia-400" />
+  "crm-ops": (
+    <Database className="w-6 h-6 text-indigo-600 dark:text-indigo-400" />
   ),
 };
 
@@ -41,7 +44,7 @@ export function Services() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {services.map((service) => (
             <article
               key={service.id}

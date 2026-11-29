@@ -39,32 +39,32 @@ export default function SobreMiPage() {
             </Link>
 
             <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
-              {isEs ? "Quién soy, qué busco y " : "Who I am, what I want & "}
+              {isEs ? "El Arquitecto, La Metodología y " : "The Architect, The Methodology & "}
               <span className="bg-gradient-to-r from-purple-600 to-indigo-500 dark:from-purple-400 dark:to-indigo-400 bg-clip-text text-transparent">
-                {isEs ? "hacia dónde voy." : "where I'm going."}
+                {isEs ? "La Visión." : "The Vision."}
               </span>
             </h1>
 
             <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
               {isEs
-                ? "Soy Brayan Pulido, ingeniero en automatización con IA y desarrollador Full-Stack basado en Venezuela (Global Remote • GMT-4). Llevo más de 6 años trabajando 100% remoto con startups, agencias y empresas B2B."
-                : "I'm Brayan Pulido, an AI Automation Engineer & Full-Stack Developer based in Venezuela (Global Remote • EST), with 6+ years working 100% remotely with B2B teams, startups, and agencies."}
+                ? "Soy Brayan Pulido, ingeniero en automatización con IA y desarrollador Full-Stack basado en Venezuela (Global Remote • Zona Horaria EST), con más de 6 años trabajando 100% asíncrono con equipos B2B, startups y agencias."
+                : "I'm Brayan Pulido, an AI Automation Engineer & Full-Stack Developer based in Venezuela (Global Remote • EST Timezone), with 6+ years working 100% asynchronously with B2B teams, startups, and agencies."}
             </p>
           </div>
 
-          {/* 3 Pillars: Quién soy / Qué quiero / Para dónde voy */}
+          {/* 3 Pillars: The Architect / The Methodology / The Vision */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="p-6 sm:p-7 rounded-2xl glass-card border border-slate-200 dark:border-white/10 space-y-3">
               <div className="w-10 h-10 rounded-xl bg-purple-500/15 border border-purple-500/30 flex items-center justify-center text-purple-600 dark:text-purple-400">
                 <User className="w-5 h-5" />
               </div>
               <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-                {isEs ? "Quién soy" : "Who I am"}
+                {isEs ? "El Arquitecto (Quién soy)" : "The Architect (Who I am)"}
               </h2>
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                 {isEs
-                  ? "Un constructor híbrido que une desarrollo web moderno (Next.js, TypeScript, Supabase) con flujos inteligentes en n8n, IA generativa y edición visual de alto impacto. Resuelvo problemas complejos con autonomía total."
-                  : "A hybrid builder combining modern web engineering (Next.js, TypeScript, Supabase) with smart n8n workflows, generative AI, and high-retention visual storytelling. Built for autonomous remote execution."}
+                  ? "Soy un ingeniero híbrido. No solo escribo código ni conecto APIs; construyo arquitecturas robustas. Combino ingeniería web moderna (Next.js, TypeScript, Supabase) con orquestación avanzada en n8n, integraciones LLM y narrativa visual de alta retención. Cada sistema está diseñado para producción y cero caídas."
+                  : "I am a hybrid engineer. I don’t just write code or connect APIs; I build robust architectures. I combine modern web engineering (Next.js, TypeScript, Supabase) with advanced n8n orchestration, LLM integrations, and high-retention visual storytelling. Every system I build is designed for production reliability and zero-downtime execution."}
               </p>
             </div>
 
@@ -73,12 +73,12 @@ export default function SobreMiPage() {
                 <Compass className="w-5 h-5" />
               </div>
               <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-                {isEs ? "Qué quiero" : "What I want"}
+                {isEs ? "La Metodología (Cómo ayudo)" : "The Methodology (How I help)"}
               </h2>
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                 {isEs
-                  ? "Colaborar con equipos y fundadores ambiciosos que quieran eliminar trabajo manual repetitivo, lanzar productos SaaS o landings de alta conversión en semanas y escalar sus ventas con sistemas medibles."
-                  : "Partner with ambitious founders and teams looking to eliminate repetitive manual ops, ship high-converting SaaS MVPs or landing pages in weeks, and scale with measurable systems."}
+                  ? "Colaboro con fundadores y agencias ambiciosas para resolver cuellos de botella, optimizar flujos existentes y minimizar costos de API. Ya sea completar un pipeline de n8n inconcluso o lanzar un MVP en Next.js de alta conversión, entro, corrijo la arquitectura y entrego ROI medible en semanas, no meses."
+                  : "I partner with ambitious founders and agencies to troubleshoot bottlenecks, optimize existing workflows, and minimize API costs. Whether you need to complete an unfinished n8n pipeline or ship a high-converting Next.js MVP, I step in, fix the architecture, and deliver measurable ROI in weeks, not months."}
               </p>
             </div>
 
@@ -87,12 +87,12 @@ export default function SobreMiPage() {
                 <Rocket className="w-5 h-5" />
               </div>
               <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-                {isEs ? "Para dónde voy" : "Where I'm going"}
+                {isEs ? "La Visión (Hacia dónde voy)" : "The Vision (Where I'm going)"}
               </h2>
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                 {isEs
-                  ? "Consolidarme como referente en arquitectura de Agentes de IA y plataformas No-Code/Full-Stack para empresas globales, creando ecosistemas autónomos que operen 24/7 sin fricción."
-                  : "Becoming a go-to architect for production AI Agents and hybrid No-Code/Full-Stack B2B systems for global companies—building autonomous pipelines that run 24/7."}
+                  ? "Ser el Technical PM y Arquitecto de Sistemas de referencia para empresas B2B globales—construyendo pipelines autónomos con IA y sistemas híbridos No-Code/Full-Stack que operan 24/7 con fiabilidad para que tu equipo se enfoque en crecer."
+                  : "To be the go-to Technical PM and Systems Architect for global B2B companies—building autonomous AI pipelines and hybrid No-Code/Full-Stack systems that run reliably 24/7, allowing your team to focus on growth instead of manual operations."}
               </p>
             </div>
           </div>
@@ -198,13 +198,13 @@ export default function SobreMiPage() {
             <div>
               <h3 className="text-xl font-bold text-slate-900 dark:text-white">
                 {isEs
-                  ? "¿Listo para automatizar o lanzar tu próximo proyecto?"
-                  : "Ready to automate or launch your next project?"}
+                  ? "¿Listo para optimizar tus operaciones o lanzar tu próximo sistema?"
+                  : "Ready to optimize your operations or launch your next system?"}
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-300 mt-1">
                 {isEs
-                  ? "Agenda una llamada de 30 minutos o escríbeme directo por WhatsApp."
-                  : "Schedule a 30-min call or message me directly on WhatsApp."}
+                  ? "Agenda una llamada técnica de 30 min o escríbeme directo por WhatsApp para revisar tu arquitectura."
+                  : "Schedule a 30-min technical call or message me directly on WhatsApp to discuss your architecture."}
               </p>
             </div>
             <div className="flex flex-wrap gap-3">

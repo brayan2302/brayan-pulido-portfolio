@@ -158,8 +158,8 @@ export function Hero() {
         {/* Giant Headline with TextReveal */}
         <TextReveal>
           <h1
-            className="font-bold tracking-tight text-slate-900 dark:text-white max-w-5xl leading-[1.04]"
-            style={{ fontSize: "clamp(2.3rem, 6.5vw, 6.25rem)" }}
+            className="font-bold tracking-tight text-slate-900 dark:text-white max-w-5xl leading-[1.06]"
+            style={{ fontSize: "clamp(2.1rem, 5vw, 4.75rem)" }}
           >
             {copy.headlinePrefix}{" "}
             <span className="bg-gradient-to-r from-purple-600 via-violet-500 to-indigo-500 dark:from-purple-300 dark:via-purple-500 dark:to-indigo-400 bg-clip-text text-transparent">
@@ -170,11 +170,16 @@ export function Hero() {
 
         {/* Subtitle */}
         <p className="mt-6 text-base sm:text-xl text-slate-600 dark:text-slate-300/90 max-w-2xl leading-relaxed">
-          {copy.subtitleStart}{" "}
-          <strong className="text-slate-950 dark:text-white font-semibold">
-            Brayan Pulido
-          </strong>
-          . {copy.subtitleBody}
+          {copy.subtitleStart ? (
+            <>
+              {copy.subtitleStart}{" "}
+              <strong className="text-slate-950 dark:text-white font-semibold">
+                Brayan Pulido
+              </strong>
+              .{" "}
+            </>
+          ) : null}
+          {copy.subtitleBody}
         </p>
 
         {/* Metrics Row */}

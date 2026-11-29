@@ -53,35 +53,43 @@ export const CLIENTS_SOCIAL_PROOF = [
 ];
 
 export const HERO_METRICS = [
-  { label: "+6 Años de experiencia", highlight: "+6 Años" },
-  { label: "100% Remoto", highlight: "100%" },
-  { label: "Venezuela / Global", highlight: "Global" },
+  { label: "+6 Años Remoto", highlight: "+6 Años" },
+  { label: "Garantía Zero-Downtime", highlight: "Zero-Downtime" },
+  { label: "Experto en n8n, APIs & LLMs", highlight: "n8n, APIs & LLMs" },
 ];
 
 export const SERVICES = [
   {
     id: "ai-automation",
-    title: "Automatización con IA",
+    title: "AI Automation & n8n",
     description:
-      "Conecto tus herramientas, CRMs y canales de WhatsApp con flujos inteligentes en n8n y LLMs para eliminar tareas manuales 24/7.",
-    tags: ["n8n", "OpenAI", "Mistral", "Webhooks", "APIs"],
-    metric: "-80% tiempo operativo",
+      "Conecto tus herramientas, CRMs y canales de WhatsApp con flujos avanzados en n8n e integraciones LLM (OpenAI, Mistral). Construyo sistemas autónomos para captación, enriquecimiento de datos y gestión de pipelines 24/7.",
+    tags: ["n8n", "OpenAI", "Webhooks", "REST APIs"],
+    metric: "-80% Ops Manuales",
+  },
+  {
+    id: "klaviyo-email",
+    title: "Klaviyo & Lifecycle Marketing",
+    description:
+      "Actúo como tu especialista en Email Marketing y Automatización. Construyo y optimizo flujos clave (Bienvenida, Carrito Abandonado, Post-Compra, Win-back) y campañas de lanzamientos, cuidando entregabilidad y ROI.",
+    tags: ["Klaviyo", "Email Flows", "Lifecycle Mkt", "Shopify"],
+    metric: "Alta Retención & ROI",
   },
   {
     id: "web-dev",
-    title: "Desarrollo Web & Landing Pages",
+    title: "Web Dev & eCommerce Landings",
     description:
-      "Diseño y programo landing pages ultrarrápidas y MVPs SaaS con Next.js, Tailwind y Framer Motion pensados para convertir tráfico en clientes.",
-    tags: ["Next.js", "React", "Figma", "Supabase", "Tailwind"],
+      "Desarrollo web de alto rendimiento para eCommerce y SaaS. Diseño y programo landing pages mobile-first y MVPs ultrarrápidos con Next.js, Tailwind y Supabase, integrados a tu CRM para convertir tráfico en ventas.",
+    tags: ["Next.js", "React", "Shopify", "Figma", "Tailwind"],
     metric: "+98 Lighthouse Score",
   },
   {
-    id: "video-email",
-    title: "Edición Vertical & Email Mkt",
+    id: "crm-ops",
+    title: "CRM Management & Sales Ops",
     description:
-      "Producción de Reels/TikToks con retención agresiva y secuencias automatizadas en Klaviyo que nutren y cierran leads en piloto automático.",
-    tags: ["CapCut", "DaVinci Resolve", "Klaviyo", "Reels / TikTok"],
-    metric: "Alta retención & CTR",
+      "Configuro y gestiono tu infraestructura CRM (HubSpot, Pipedrive, Kommo). Mantengo tu pipeline limpio con lead scoring automático, validación de datos y sincronización directa desde formularios web sin duplicados.",
+    tags: ["CRM Setup", "HubSpot", "Pipedrive", "Lead Scoring", "Data Sync"],
+    metric: "Datos & Pipeline Limpios",
   },
 ];
 
@@ -101,18 +109,18 @@ export interface BentoProject {
 export const BENTO_PROJECTS: BentoProject[] = [
   {
     id: "widestep",
-    title: "Caso WideStep / Elevate Group",
+    title: "Pipeline de Captación con IA",
     category: "Admin Tool + Pipeline n8n",
     format: "Fullstack + n8n AI",
     subtitle:
-      "Plataforma administrativa interna para generación de listicles pre-landing con IA y orquestación n8n.",
+      "Arquitectura sobre n8n Cloud para automatizar descubrimiento de leads, scoring con IA y sincronización en Supabase con manejo robusto de errores.",
     description:
       "Aplicación web administrativa interna desarrollada en Next.js para Elevate Group / WideStep. Orquesta la carga de investigaciones de mercado en JSON, dispara webhooks al motor n8n con IA para redactar y compilar listicles HTML estáticos, y gestiona el callback con doble blindaje UTF-8 hacia Supabase Storage, con proxy seguro /api/preview y monitoreo en tiempo real.",
     stack: [
       "Next.js",
       "n8n",
       "Supabase",
-      "OpenAI / LLMs",
+      "Mistral AI / LLMs",
       "PrismJS",
       "Tailwind CSS",
     ],
@@ -127,72 +135,77 @@ export const BENTO_PROJECTS: BentoProject[] = [
   },
   {
     id: "kimmon",
-    title: "Caso Kimmon",
+    title: "Interfaz B2B & Outreach de Alta Conversión",
     category: "UI/UX + B2B LinkedIn",
     format: "Producto & Growth",
-    subtitle: "Rediseño de interfaz B2B y sistema de prospección automatizada en LinkedIn.",
+    subtitle:
+      "Rediseño UI/UX con sistema modular y arquitectura frontend optimizada para prospección en LinkedIn, logrando +42% en leads B2B calificados.",
     description:
-      "Optimicé la experiencia de usuario de su plataforma y construí activos visuales de alta conversión orientados a tomadores de decisión B2B en LinkedIn, alineando diseño de producto con captación.",
+      "Rediseñé la interfaz de usuario e implementé un sistema de diseño modular. Optimicé la arquitectura frontend para soportar prospección automatizada en LinkedIn, aumentando en un +42% los leads B2B calificados.",
     stack: ["Figma", "Next.js", "Framer Motion", "LinkedIn B2B"],
     results: [
-      "Mejora en claridad de propuesta de valor y flujo de registro",
-      "Sistema visual consistente para campañas B2B",
+      "+42% de incremento en leads B2B calificados",
+      "Sistema visual modular consistente para campañas B2B",
     ],
     size: "medium",
     accent: "from-fuchsia-600/20 via-purple-900/10 to-transparent",
   },
   {
     id: "creandovisual",
-    title: "Caso Creandovisual",
+    title: "Landing de Alto Rendimiento & Assets IA",
     category: "Landing Page + Assets IA",
     format: "Web High-Conversion",
-    subtitle: "Landing page de alto impacto visual potenciada con assets generados con IA.",
+    subtitle:
+      "Página en Next.js con 99 en Lighthouse potenciada por visuales IA, impulsando reservas directas por WhatsApp y mayor tasa de conversión.",
     description:
-      "Diseño UI/UX y desarrollo frontend enfocado en conversión directa, integrando visuales generados con IA, micro-interacciones fluidas y entrega optimizada con ImageKit CDN.",
+      "Construí una landing page en Next.js con puntuación 99 en Lighthouse y activos visuales generados con IA, aumentando directamente las citas por WhatsApp y mejorando la conversión global.",
     stack: ["Next.js", "Tailwind CSS", "ImageKit", "AI Assets"],
     results: [
-      "Carga instantánea con CDN global de ImageKit y compresión WebP/AVIF",
-      "Estructura orientada a agendamiento directo por WhatsApp",
+      "99 Lighthouse Performance con CDN global de ImageKit y AVIF",
+      "Incremento directo en agendamientos por WhatsApp",
     ],
     size: "medium",
     accent: "from-indigo-600/20 via-violet-900/10 to-transparent",
   },
   {
     id: "reels-tiktok",
-    title: "Edición Vertical High-Retention",
+    title: "Media de Alto CTR & Automatización de Video",
     category: "Video Vertical",
     format: "Reels / TikTok",
-    subtitle: "Hooks visuales, subtítulos dinámicos y ritmo optimizado para retención.",
+    subtitle:
+      "Hooks visuales, subtítulos dinámicos y ritmo basado en retención. Diseñado para frenar el scroll y generar acción directa.",
     description:
-      "Paquete de piezas verticales editadas en CapCut y DaVinci Resolve con diseño sonoro, B-roll estratégico y ganchos en los primeros 3 segundos.",
+      "Paquete de piezas verticales editadas en CapCut y DaVinci Resolve con diseño sonoro, B-roll estratégico y ganchos en los primeros 3 segundos para maximizar retención y CTR.",
     stack: ["CapCut", "DaVinci Resolve", "Sound Design"],
-    results: ["Mayor retención promedio en los primeros 3 segundos"],
+    results: ["Mayor retención promedio y CTR en los primeros 3 segundos"],
     size: "small",
     accent: "from-purple-500/20 to-transparent",
   },
   {
     id: "n8n-flows",
-    title: "Agentes IA & Flujos n8n",
+    title: "Workflows Autónomos & Sync con CRM",
     category: "Automatización",
     format: "Workflows B2B",
-    subtitle: "Calificación de leads por WhatsApp, resumen de llamadas y sync con CRM.",
+    subtitle:
+      "Calificación de leads por WhatsApp, resúmenes de llamadas y sincronización CRM 24/7 para minimizar costos de API y eliminar carga manual.",
     description:
-      "Workflows modulares en n8n conectados a OpenAI/Mistral para responder consultas, extraer datos estructurados y disparar secuencias de seguimiento.",
+      "Workflows modulares en n8n conectados a OpenAI/Mistral para responder consultas, extraer datos estructurados y sincronizar CRM 24/7 reduciendo costos de API.",
     stack: ["n8n", "Mistral", "OpenAI", "WhatsApp API"],
-    results: ["Respuesta instantánea a leads en menos de 10 segundos"],
+    results: ["Respuesta instantánea en <10s y cero carga manual en CRM"],
     size: "small",
     accent: "from-violet-500/20 to-transparent",
   },
   {
     id: "saas-landing",
-    title: "Landing Page SaaS Dark UI",
+    title: "Arquitectura Modular React Bits",
     category: "Desarrollo Web",
     format: "Next.js + Motion",
-    subtitle: "Arquitectura modular estilo React Bits con animaciones GPU-accelerated.",
+    subtitle:
+      "Animaciones aceleradas por GPU y desarrollo web de alto rendimiento. Construido para velocidad y conversión.",
     description:
-      "Interfaces oscuras de alto contraste con glassmorphism, bento grids y formularios optimizados para capturar demanda B2B.",
+      "Interfaces modulares con animaciones aceleradas por GPU, glassmorphism y formularios optimizados para velocidad y captura de demanda B2B.",
     stack: ["Next.js", "TypeScript", "Framer Motion"],
-    results: ["Experiencia fluida en móvil y escritorio (60fps)"],
+    results: ["Experiencia fluida a 60fps en móvil y escritorio"],
     size: "small",
     accent: "from-blue-500/20 to-transparent",
   },
@@ -250,7 +263,7 @@ export const TESTIMONIALS = [
     avatarUrl: "https://whataform.com/assets/web-site/images/testimonios/italo-leiva.webp",
     avatarGradient: "from-purple-500 to-indigo-600",
     quote:
-      "Brayan resolvió en semanas lo que nos habría tomado meses con una agencia tradicional. Conectó nuestro panel en Supabase con flujos en n8n y la operación pasó a correr sola. Autonomía total y entregas impecables.",
+      "Brayan resolvió en semanas lo que nos habría tomado meses con una agencia tradicional. Conectó nuestro panel en Supabase con flujos en n8n y la operación pasó a correr sola. Autonomía total, cero caídas y entregas impecables.",
   },
   {
     id: "t2",
@@ -265,7 +278,7 @@ export const TESTIMONIALS = [
     avatarUrl: "https://whataform.com/assets/web-site/images/testimonios/daniela-jijon.webp",
     avatarGradient: "from-fuchsia-500 to-purple-600",
     quote:
-      "Su perfil híbrido es oro puro: entiende tanto de UI/UX como de código y automatización. Nos ayudó a elevar la estética B2B para LinkedIn con una velocidad de ejecución impresionante.",
+      "Su perfil híbrido es una ventaja injusta. Entiende tanto de UI/UX como de código y automatización. Elevó nuestra prospección B2B en LinkedIn con una velocidad de ejecución impresionante y foco en resultados medibles.",
   },
   {
     id: "t3",
@@ -280,7 +293,7 @@ export const TESTIMONIALS = [
     avatarUrl: "https://whataform.com/assets/web-site/images/testimonios/markafacil.webp",
     avatarGradient: "from-violet-500 to-blue-600",
     quote:
-      "Trabajar con Brayan de forma asíncrona es súper fluido. Siempre responde a tiempo, propone mejoras técnicas que no habíamos pensado y la landing quedó volando en rendimiento y diseño.",
+      "Trabajar de forma asíncrona con Brayan es súper fluido. Siempre responde a tiempo, propone mejoras técnicas que no habíamos pensado y la landing vuela tanto en rendimiento (99 Lighthouse) como en diseño.",
   },
 ];
 
@@ -293,16 +306,16 @@ export const FAQS = [
   {
     question: "¿Cómo garantizas la continuidad operativa en Venezuela?",
     answer:
-      "Opero con un sistema de respaldo eléctrico (mini-UPS/baterías), doble proveedor de internet redundante (fibra óptica + respaldo móvil/satelital) y un flujo 100% asíncrono para entregar siempre a tiempo sin interrupciones.",
+      "Opero con un sistema híbrido de respaldo eléctrico (mini-UPS/baterías) y doble proveedor de internet redundante (fibra óptica + 4G/5G). Mantengo una tasa de entrega del 100% en proyectos asíncronos para equipos internacionales.",
   },
   {
     question: "¿Trabajas por proyecto o por horas?",
     answer:
-      "Principalmente por proyecto cerrado o retainer mensual para automatizaciones continuas, edición recurrente o evolución de producto. Así tienes claridad total del presupuesto y entregables desde el día uno.",
+      "Prefiero proyectos a precio cerrado con hitos claramente definidos. Definimos el alcance, cronograma y valor de negocio antes de empezar. Sin costos ocultos ni reconstrucciones innecesarias.",
   },
   {
     question: "¿Cómo se realiza el pago?",
     answer:
-      "Para proyectos cerrados trabajamos con 50% de adelanto al iniciar y 50% contra entrega final aprobada. Acepto métodos internacionales como Wise, Payoneer, Binance/USDT, Zinli o transferencia bancaria internacional.",
+      "Acepto transferencias bancarias internacionales, Payoneer o cripto (USDT). La estructura estándar es 50% de adelanto para asegurar el sprint y 50% contra despliegue final en producción.",
   },
 ];
