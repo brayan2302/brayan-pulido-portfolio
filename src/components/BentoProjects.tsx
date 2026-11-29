@@ -1,12 +1,24 @@
 "use client";
 
-import React from "react";
-import Link from "next/link";
-import { ArrowUpRight, CheckCircle2, Sparkles, Workflow, Zap } from "lucide-react";
+import React, { useState, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  Check,
+  CheckCircle2,
+  Sparkles,
+  Star,
+  Workflow,
+  X,
+  Zap,
+} from "lucide-react";
 import { CLIENTS_SOCIAL_PROOF, CONTACT_INFO } from "@/data/portfolio";
 import { usePreferences } from "@/context/PreferencesContext";
 import { UI_COPY, getBentoProjects } from "@/data/translations";
+import { getProjectDrawer } from "@/data/project-drawers";
 import { TextReveal } from "./TextReveal";
+import { Pipeline } from "./Pipeline";
 
 function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
   if (id === "widestep") {
@@ -177,10 +189,27 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
 }
 
 export function BentoProjects() {
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [showPipeline, setShowPipeline] = useState(false);
   const { lang } = usePreferences();
   const copy = UI_COPY[lang].bento;
   const projects = getBentoProjects(lang);
   const isEs = lang === "es";
+
+  const activeDrawer = selectedId ? getProjectDrawer(selectedId, lang) : null;
+
+  // Close drawer on Escape key
+  useEffect(() => {
+    if (!selectedId) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setSelectedId(null);
+        setShowPipeline(false);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [selectedId]);
 
   return (
     <section id="trabajos" className="relative py-16 sm:py-24 scroll-mt-20">
@@ -249,21 +278,25 @@ export function BentoProjects() {
           </a>
         </div>
 
-        {/* Clean SaaS-Style Cards Grid (Visual Top Box + Uppercase Category + Title + Desc + Pill CTA) */}
+        {/* Clean SaaS-Style Cards Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((project) => (
-            <Link
+            <button
               key={project.id}
-              href={`/proyectos/${project.id}`}
-              className="group rounded-3xl bg-white dark:bg-[#0e0e14] border border-slate-200/90 dark:border-white/10 shadow-[0_8px_30px_rgba(15,23,42,0.04)] dark:shadow-none hover:shadow-[0_16px_40px_rgba(139,92,246,0.12)] hover:border-purple-400/50 transition-all duration-300 overflow-hidden flex flex-col cursor-pointer"
+              type="button"
+              onClick={() => {
+                setSelectedId(project.id);
+                setShowPipeline(false);
+              }}
+              className="group text-left rounded-3xl bg-white dark:bg-[#0e0e14] border border-slate-200/90 dark:border-white/10 shadow-[0_8px_30px_rgba(15,23,42,0.04)] dark:shadow-none hover:shadow-[0_16px_40px_rgba(139,92,246,0.12)] hover:border-purple-400/50 transition-all duration-300 overflow-hidden flex flex-col cursor-pointer"
             >
               {/* Soft Purple Top Visual Container */}
-              <div className="h-44 sm:h-48 px-5 py-4 bg-gradient-to-br from-purple-100/90 via-violet-50 to-indigo-100/60 dark:from-purple-950/50 dark:via-[#141422] dark:to-indigo-950/40 flex items-center justify-center border-b border-slate-100 dark:border-white/10 overflow-hidden">
+              <div className="h-44 sm:h-48 px-5 py-4 bg-gradient-to-br from-purple-100/90 via-violet-50 to-indigo-100/60 dark:from-purple-950/50 dark:via-[#141422] dark:to-indigo-950/40 flex items-center justify-center border-b border-slate-100 dark:border-white/10 overflow-hidden w-full">
                 <ProjectCardVisual id={project.id} isEs={isEs} />
               </div>
 
               {/* Bottom Body */}
-              <div className="p-6 flex-1 flex flex-col justify-between">
+              <div className="p-6 flex-1 flex flex-col justify-between w-full">
                 <div>
                   <span className="block text-[11px] font-mono uppercase tracking-wider text-purple-600 dark:text-purple-400 font-semibold mb-2">
                     {project.category}
@@ -284,10 +317,240 @@ export function BentoProjects() {
                   </span>
                 </div>
               </div>
-            </Link>
+            </button>
           ))}
         </div>
       </div>
+
+      {/* Upwork-Style Slide-Over Left Drawer */}
+      <AnimatePresence>
+        {activeDrawer && (
+          <>
+            {/* Dark Backdrop */}
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              onClick={() => {
+                setSelectedId(null);
+                setShowPipeline(false);
+              }}
+              className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm"
+            />
+
+            {/* Sliding Left Panel */}
+            <motion.aside
+              initial={{ x: "-100%" }}
+              animate={{ x: 0 }}
+              exit={{ x: "-100%" }}
+              transition={{ type: "spring", stiffness: 320, damping: 32 }}
+              role="dialog"
+              aria-modal="true"
+              aria-label={activeDrawer.title}
+              className="fixed inset-y-0 left-0 z-50 w-full max-w-[660px] bg-white dark:bg-[#0b0b12] border-r border-slate-200 dark:border-white/10 shadow-2xl flex flex-col text-left"
+            >
+              {/* Drawer Sticky Header */}
+              <div className="px-6 sm:px-8 py-5 border-b border-slate-200 dark:border-white/10 flex items-start justify-between gap-4 shrink-0 bg-white/95 dark:bg-[#0b0b12]/95 backdrop-blur-md">
+                <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white leading-tight">
+                  {activeDrawer.title}
+                </h2>
+                <button
+                  type="button"
+                  aria-label="Cerrar panel"
+                  onClick={() => {
+                    setSelectedId(null);
+                    setShowPipeline(false);
+                  }}
+                  className="p-2 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-white/[0.06] dark:hover:bg-white/[0.12] text-slate-600 dark:text-slate-300 transition-colors cursor-pointer shrink-0"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
+
+              {/* Scrollable Drawer Body */}
+              <div className="flex-1 overflow-y-auto px-6 sm:px-8 py-6 space-y-7">
+                {/* 1. Project Overview */}
+                <section className="space-y-2.5">
+                  <h3 className="flex items-center gap-2 text-base font-bold text-slate-900 dark:text-white">
+                    <span className="w-1 h-4 rounded-full bg-purple-600 inline-block" />
+                    <span>{isEs ? "Resumen del Proyecto" : "Project Overview"}</span>
+                  </h3>
+                  <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    {activeDrawer.overview}
+                  </p>
+                </section>
+
+                {/* 2. My Role & Responsibilities */}
+                <section className="space-y-3">
+                  <h3 className="flex items-center gap-2 text-base font-bold text-slate-900 dark:text-white">
+                    <span className="w-1 h-4 rounded-full bg-purple-600 inline-block" />
+                    <span>
+                      {isEs ? "Mi Rol & Responsabilidades" : "My Role & Responsibilities"}
+                    </span>
+                  </h3>
+                  <ul className="space-y-2.5">
+                    {activeDrawer.responsibilities.map((item) => (
+                      <li
+                        key={item.label}
+                        className="flex items-start gap-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed"
+                      >
+                        <ArrowRight className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0 mt-1" />
+                        <span>
+                          <strong className="text-slate-900 dark:text-white font-semibold">
+                            {item.label}:
+                          </strong>{" "}
+                          {item.detail}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+
+                {/* 3. Tech Stack & Skills */}
+                <section className="space-y-3">
+                  <h3 className="flex items-center gap-2 text-base font-bold text-slate-900 dark:text-white">
+                    <span className="w-1 h-4 rounded-full bg-purple-600 inline-block" />
+                    <span>{isEs ? "Stack & Habilidades" : "Tech Stack & Skills"}</span>
+                  </h3>
+                  <div className="flex flex-wrap gap-2">
+                    {activeDrawer.stack.map((skill) => (
+                      <span
+                        key={skill}
+                        className="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-white/[0.06] text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-white/10"
+                      >
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
+                </section>
+
+                {/* 4. Measurable Results (2x2 Grid) */}
+                <section className="space-y-3">
+                  <h3 className="flex items-center gap-2 text-base font-bold text-slate-900 dark:text-white">
+                    <span className="w-1 h-4 rounded-full bg-purple-600 inline-block" />
+                    <span>{isEs ? "Resultados Medibles" : "Measurable Results"}</span>
+                  </h3>
+                  <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200 dark:border-white/10 grid grid-cols-2 gap-4">
+                    {activeDrawer.metrics.map((metric) => (
+                      <div key={metric.label}>
+                        <p className="text-2xl sm:text-3xl font-bold text-purple-600 dark:text-purple-400 leading-tight">
+                          {metric.value}
+                        </p>
+                        <p className="text-xs text-slate-600 dark:text-slate-400 mt-0.5">
+                          {metric.label}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+
+                {/* Optional Interactive n8n Pipeline & Video Toggle for WideStep */}
+                {activeDrawer.id === "widestep" && (
+                  <section className="space-y-3">
+                    <button
+                      type="button"
+                      onClick={() => setShowPipeline((prev) => !prev)}
+                      className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-purple-500/10 text-purple-700 dark:text-purple-300 border border-purple-500/25 hover:bg-purple-500/20 transition-colors cursor-pointer"
+                    >
+                      <Workflow className="w-4 h-4" />
+                      <span>
+                        {showPipeline
+                          ? isEs
+                            ? "Ocultar Workflow n8n & Video"
+                            : "Hide n8n Workflow & Video"
+                          : isEs
+                          ? "Ver Workflow n8n en Vivo & Video Demo"
+                          : "View Live n8n Workflow & Video Demo"}
+                      </span>
+                    </button>
+
+                    {showPipeline && (
+                      <div className="pt-2">
+                        <Pipeline />
+                      </div>
+                    )}
+                  </section>
+                )}
+
+                {/* 5. Client Feedback (Upwork Verification Style) */}
+                <section className="space-y-3">
+                  <h3 className="flex items-center gap-2 text-base font-bold text-slate-900 dark:text-white">
+                    <span className="w-1 h-4 rounded-full bg-purple-600 inline-block" />
+                    <span>{isEs ? "Feedback del Cliente" : "Client Feedback"}</span>
+                  </h3>
+
+                  <div className="p-5 rounded-2xl bg-white dark:bg-white/[0.03] border border-slate-200 dark:border-white/10 space-y-3 shadow-xs">
+                    <div>
+                      <p className="font-bold text-sm text-slate-900 dark:text-white">
+                        {activeDrawer.feedback.author}{" "}
+                        <span className="font-normal text-slate-500 dark:text-slate-400">
+                          ({activeDrawer.feedback.country})
+                        </span>
+                      </p>
+                      <div className="flex items-center gap-1.5 mt-1">
+                        <div className="flex items-center gap-0.5">
+                          {[0, 1, 2, 3, 4].map((s) => (
+                            <Star
+                              key={s}
+                              className="w-3.5 h-3.5 fill-amber-400 text-amber-400"
+                            />
+                          ))}
+                        </div>
+                        <span className="text-xs text-slate-500 dark:text-slate-400">
+                          5.0 of 5
+                        </span>
+                      </div>
+                    </div>
+
+                    <blockquote className="p-3.5 rounded-r-xl bg-slate-50 dark:bg-black/30 border-l-2 border-amber-400 text-xs sm:text-sm italic text-slate-700 dark:text-slate-300 leading-relaxed">
+                      &ldquo;{activeDrawer.feedback.quote}&rdquo;
+                    </blockquote>
+
+                    <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 pt-1 text-xs">
+                      <span className="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400 font-medium">
+                        <Check className="w-3.5 h-3.5" />
+                        {isEs ? "Método de pago verificado" : "Payment method verified"}
+                      </span>
+                      <span className="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400 font-medium">
+                        <Check className="w-3.5 h-3.5" />
+                        {isEs ? "Identidad verificada" : "Identity verified"}
+                      </span>
+                      <span className="text-slate-600 dark:text-slate-400 font-medium">
+                        {isEs ? "Total invertido:" : "Total spent:"}{" "}
+                        <strong className="text-slate-900 dark:text-white">
+                          {activeDrawer.feedback.spent}
+                        </strong>
+                      </span>
+                    </div>
+                  </div>
+                </section>
+              </div>
+
+              {/* Drawer Sticky Footer Actions */}
+              <div className="px-6 sm:px-8 py-4 border-t border-slate-200 dark:border-white/10 bg-white/95 dark:bg-[#0b0b12]/95 backdrop-blur-md grid grid-cols-2 gap-3 shrink-0">
+                <a
+                  href={activeDrawer.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl text-sm font-semibold text-slate-900 dark:text-white bg-white dark:bg-white/[0.04] border border-slate-200 dark:border-white/15 hover:border-purple-400 transition-colors cursor-pointer"
+                >
+                  <span>{isEs ? "Ver en vivo" : "Live Preview"}</span>
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
+
+                <a
+                  href={CONTACT_INFO.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-violet-600 hover:from-purple-500 hover:to-indigo-500 shadow-[0_4px_18px_rgba(139,92,246,0.35)] transition-all cursor-pointer"
+                >
+                  <span>{isEs ? "Contáctame" : "Contact Me"}</span>
+                </a>
+              </div>
+            </motion.aside>
+          </>
+        )}
+      </AnimatePresence>
     </section>
   );
 }
