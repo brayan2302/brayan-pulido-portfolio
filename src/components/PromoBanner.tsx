@@ -5,6 +5,8 @@ import Link from "next/link";
 import { Sparkles, ArrowRight, X } from "lucide-react";
 import { usePreferences } from "@/context/PreferencesContext";
 
+const PROMO_ENABLED = false;
+
 export function PromoBanner() {
   const [visible, setVisible] = useState(true);
   const [secondsLeft, setSecondsLeft] = useState(9 * 3600 + 23 * 60 + 39);
@@ -12,13 +14,14 @@ export function PromoBanner() {
   const isEs = lang === "es";
 
   useEffect(() => {
+    if (!PROMO_ENABLED) return;
     const interval = setInterval(() => {
       setSecondsLeft((prev) => (prev > 0 ? prev - 1 : 9 * 3600 + 23 * 60 + 39));
     }, 1000);
     return () => clearInterval(interval);
   }, []);
 
-  if (!visible) return null;
+  if (!PROMO_ENABLED || !visible) return null;
 
   const hours = String(Math.floor(secondsLeft / 3600)).padStart(2, "0");
   const minutes = String(Math.floor((secondsLeft % 3600) / 60)).padStart(2, "0");

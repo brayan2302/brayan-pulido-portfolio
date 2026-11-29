@@ -35,7 +35,7 @@ export function Hero() {
   };
 
   return (
-    <section className="relative pt-48 pb-20 sm:pt-44 sm:pb-28 overflow-hidden">
+    <section className="relative pt-32 pb-20 sm:pt-36 sm:pb-28 overflow-hidden">
       {/* Background: ColorBends Dynamic Shader Effect */}
       <div className="absolute inset-0 pointer-events-none opacity-45 dark:opacity-65 overflow-hidden">
         <ColorBends
