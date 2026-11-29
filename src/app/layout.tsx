@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import { Instrument_Sans } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { PreferencesProvider } from "@/context/PreferencesContext";
 import { CookieBanner } from "@/components/CookieBanner";
@@ -9,6 +10,13 @@ import { CornerRouteLoader } from "@/components/CornerRouteLoader";
 import { RecaptchaBadge } from "@/components/RecaptchaBadge";
 import { CONTACT_INFO } from "@/data/portfolio";
 import "./globals.css";
+
+const instrumentSans = Instrument_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-instrument-sans",
+  display: "swap",
+});
 
 const SITE_URL = "https://www.brayanantonio.lat";
 const RECAPTCHA_SITE_KEY =
@@ -206,12 +214,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="es" className="antialiased" suppressHydrationWarning>
+    <html
+      lang="es"
+      className={`${instrumentSans.variable} antialiased`}
+      suppressHydrationWarning
+    >
       <head>
         <script dangerouslySetInnerHTML={{ __html: PREFS_DETECTION_SCRIPT }} />
-        <link rel="preconnect" href="https://fonts.cdnfonts.com" crossOrigin="anonymous" />
-        <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/google-sans-2" />
-        <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/google-sans" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
