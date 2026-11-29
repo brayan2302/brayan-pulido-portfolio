@@ -106,7 +106,7 @@ export function Hero() {
                     href={client.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-purple-600 dark:hover:text-purple-400 underline decoration-slate-300 dark:decoration-white/20 hover:decoration-purple-500 transition-colors cursor-pointer"
+                    className="text-slate-900 dark:text-slate-200 hover:text-purple-600 dark:hover:text-purple-400 underline decoration-slate-300 dark:decoration-white/20 hover:decoration-purple-500 transition-colors cursor-pointer"
                   >
                     {client.name}
                   </a>
@@ -208,7 +208,7 @@ export function Hero() {
               </div>
 
               <span className="text-[11px] font-mono text-slate-400 hidden sm:inline">
-                {isEs ? "Presentación 60s" : "60s Intro"}
+                {isEs ? "Demo · Video final pronto" : "Demo · Final video soon"}
               </span>
             </div>
 
@@ -244,6 +244,11 @@ export function Hero() {
                         {isEs
                           ? "Ver presentación de Brayan Pulido"
                           : "Watch Brayan Pulido's Intro"}
+                      </span>
+                      <span className="text-[11px] font-mono text-slate-300/90 bg-black/50 px-3 py-1 rounded-full border border-white/10">
+                        {isEs
+                          ? "Video demo por ahora · Video final en producción (pronto)"
+                          : "Demo video for now · Final intro in production (coming soon)"}
                       </span>
                     </button>
                   )}

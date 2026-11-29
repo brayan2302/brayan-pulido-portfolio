@@ -16,7 +16,7 @@ export const CONTACT_INFO = {
     },
     {
       name: "Upwork",
-      url: "https://www.upwork.com/",
+      url: "https://www.upwork.com/freelancers/~01118fb23e235e1679",
     },
     {
       name: "Fiverr",
