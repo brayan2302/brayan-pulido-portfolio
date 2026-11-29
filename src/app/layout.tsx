@@ -26,11 +26,11 @@ const RECAPTCHA_SITE_KEY =
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Brayan Pulido | AI Automation Engineer & Full-Stack Developer",
+    default: "Brayan Pulido | AI Automation & Next.js Systems Engineer",
     template: "%s | Brayan Pulido",
   },
   description:
-    "Especialista en Automatización con IA (n8n, Agentes LLM), desarrollo frontend y fullstack de alta conversión en Next.js y edición de video vertical. +6 años de experiencia 100% remoto.",
+    "Helping startups and agencies eliminate manual operations (-80% ops) and scale conversions with n8n AI workflows, ultra-fast Next.js apps, Klaviyo lifecycle flows & CRM Ops. +6 years remote delivery.",
   keywords: [
     "Brayan Pulido",
     "AI Automation Engineer",
@@ -62,19 +62,19 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Brayan Pulido | AI Automation & Fullstack Developer",
+    title: "Brayan Pulido | AI Automation & Next.js Systems",
     description:
-      "Sistemas y webs que la gente recuerda. Automatización de procesos con IA (n8n), desarrollo en Next.js y contenido vertical de alto impacto. +6 años trabajando remoto.",
+      "Eliminate manual operations (-80% ops) and scale conversions. Expert in n8n AI workflows, Next.js web apps, Klaviyo email flows & CRM automation. +6 years remote delivery.",
     url: SITE_URL,
-    siteName: "Brayan Pulido - Portafolio Oficial",
-    locale: "es_LA",
+    siteName: "Brayan Pulido — Portfolio",
+    locale: "en_US",
     type: "profile",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Brayan Pulido | AI Automation & Fullstack Developer",
+    title: "Brayan Pulido | AI Automation & Next.js Systems",
     description:
-      "Automatización con IA (n8n), Next.js y edición vertical de alta conversión.",
+      "n8n AI workflows, high-converting Next.js apps, Klaviyo lifecycle flows & CRM automation. +6 years remote delivery.",
     creator: "@brayanpulido",
   },
   robots: {

@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Brayan Pulido | AI Automation Engineer & Full-Stack Developer";
+export const alt =
+  "Brayan Pulido | Engineering AI Automation & Next.js Systems for Scalable Growth";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -58,7 +59,7 @@ export default function OpenGraphImage() {
               color: "#6ee7b7",
             }}
           >
-            <span>+6 Years Global Remote • EST</span>
+            <span>+6 Years Global Remote &bull; Zero-Downtime</span>
           </div>
         </div>
 
@@ -66,41 +67,47 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
           <div
             style={{
-              fontSize: "26px",
+              fontSize: "24px",
               fontWeight: 700,
               color: "#c084fc",
               letterSpacing: "1px",
               textTransform: "uppercase",
             }}
           >
-            Brayan Pulido
+            Brayan Pulido &bull; Available for B2B Projects
           </div>
           <div
             style={{
-              fontSize: "64px",
+              fontSize: "54px",
               fontWeight: 800,
               lineHeight: 1.08,
-              letterSpacing: "-2px",
-              maxWidth: "980px",
+              letterSpacing: "-1.5px",
+              maxWidth: "1040px",
             }}
           >
-            AI Automation Engineer &amp; Full-Stack Developer
+            Engineering AI Automation &amp; Next.js Systems for Scalable Growth.
           </div>
           <div
             style={{
-              fontSize: "26px",
+              fontSize: "24px",
               color: "#cbd5e1",
-              maxWidth: "880px",
+              maxWidth: "960px",
               lineHeight: 1.4,
             }}
           >
-            Sistemas autónomos con n8n + Agentes IA, plataformas en Next.js &amp; Supabase y contenido vertical de alto impacto.
+            Helping startups &amp; agencies cut manual ops by 80% with n8n workflows, high-converting Next.js apps, Klaviyo flows &amp; CRM automation.
           </div>
         </div>
 
         {/* Bottom: Tech Stack Pills */}
         <div style={{ display: "flex", gap: "14px", flexWrap: "wrap" }}>
-          {["n8n Workflows", "Next.js 16", "OpenAI / Claude", "Supabase", "TypeScript"].map(
+          {[
+            "n8n & AI Agents",
+            "Next.js & Supabase",
+            "Klaviyo Flows",
+            "CRM Sales Ops",
+            "TypeScript",
+          ].map(
             (tag) => (
               <div
                 key={tag}
