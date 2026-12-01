@@ -59,7 +59,7 @@ export default function OpenGraphImage() {
               color: "#6ee7b7",
             }}
           >
-            <span>+6 Years Global Remote &bull; Zero-Downtime</span>
+            <span>6+ Years Remote &bull; n8n, AI &amp; Next.js</span>
           </div>
         </div>
 
@@ -95,7 +95,7 @@ export default function OpenGraphImage() {
               lineHeight: 1.4,
             }}
           >
-            Helping startups &amp; agencies cut manual ops by 80% with n8n workflows, high-converting Next.js apps, Klaviyo flows &amp; CRM automation.
+            End-to-end n8n &amp; AI automation systems (Claude, OpenAI, Mistral), fast Next.js apps, and reliable CRM integrations.
           </div>
         </div>
 
@@ -103,9 +103,9 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", gap: "14px", flexWrap: "wrap" }}>
           {[
             "n8n & AI Agents",
+            "Claude & LLMs",
             "Next.js & Supabase",
-            "Klaviyo Flows",
-            "CRM Sales Ops",
+            "CRM Sync",
             "TypeScript",
           ].map(
             (tag) => (

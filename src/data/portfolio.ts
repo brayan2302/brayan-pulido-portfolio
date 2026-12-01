@@ -59,43 +59,43 @@ export const CLIENTS_SOCIAL_PROOF: Array<{
 ];
 
 export const HERO_METRICS = [
-  { label: "+6 Años Remoto", highlight: "+6 Años" },
-  { label: "Garantía Zero-Downtime", highlight: "Zero-Downtime" },
-  { label: "Experto en n8n, APIs & LLMs", highlight: "n8n, APIs & LLMs" },
+  { label: "6+ años trabajando en remoto", highlight: "6+ años" },
+  { label: "Respaldo UPS + Dual ISP", highlight: "UPS + Dual ISP" },
+  { label: "Especialista en n8n, APIs & LLMs", highlight: "n8n, APIs & LLMs" },
 ];
 
 export const SERVICES = [
   {
     id: "ai-automation",
-    title: "AI Automation & n8n",
+    title: "Automatización n8n & Agentes IA",
     description:
-      "Conecto tus herramientas, CRMs y canales de WhatsApp con flujos avanzados en n8n e integraciones LLM (OpenAI, Mistral). Construyo sistemas autónomos para captación, enriquecimiento de datos y gestión de pipelines 24/7.",
-    tags: ["n8n", "OpenAI", "Webhooks", "REST APIs"],
-    metric: "-80% Ops Manuales",
-  },
-  {
-    id: "klaviyo-email",
-    title: "Klaviyo & Lifecycle Marketing",
-    description:
-      "Actúo como tu especialista en Email Marketing y Automatización. Construyo y optimizo flujos clave (Bienvenida, Carrito Abandonado, Post-Compra, Win-back) y campañas de lanzamientos, cuidando entregabilidad y ROI.",
-    tags: ["Klaviyo", "Email Flows", "Lifecycle Mkt", "Shopify"],
-    metric: "Alta Retención & ROI",
+      "Mi enfoque principal: diseño e implemento sistemas autónomos con n8n, webhooks y LLMs (Claude, OpenAI, Mistral) para captar, calificar y procesar datos 24/7 sin fricción operativa.",
+    tags: ["n8n", "Claude", "OpenAI", "Webhooks", "REST APIs"],
+    metric: "Especialidad Principal",
   },
   {
     id: "web-dev",
-    title: "Web Dev & eCommerce Landings",
+    title: "Interfaces & Landings en Next.js",
     description:
-      "Desarrollo web de alto rendimiento para eCommerce y SaaS. Diseño y programo landing pages mobile-first y MVPs ultrarrápidos con Next.js, Tailwind y Supabase, integrados a tu CRM para convertir tráfico en ventas.",
-    tags: ["Next.js", "React", "Shopify", "Figma", "Tailwind"],
-    metric: "+98 Lighthouse Score",
+      "Complemento técnico para tus automatizaciones: paneles administrativos, dashboards en Supabase y landing pages rápidas en Next.js y Tailwind integradas directo a tu backend.",
+    tags: ["Next.js", "React", "Supabase", "Figma", "Tailwind"],
+    metric: "Complemento Web",
   },
   {
     id: "crm-ops",
-    title: "CRM Management & Sales Ops",
+    title: "Sincronización CRM & Sales Ops",
     description:
-      "Configuro y gestiono tu infraestructura CRM (HubSpot, Pipedrive, Kommo). Mantengo tu pipeline limpio con lead scoring automático, validación de datos y sincronización directa desde formularios web sin duplicados.",
-    tags: ["CRM Setup", "HubSpot", "Pipedrive", "Lead Scoring", "Data Sync"],
-    metric: "Datos & Pipeline Limpios",
+      "Complemento de datos: conecto formularios, WhatsApp y webhooks hacia HubSpot, Pipedrive o Supabase con validación de entrada, deduplicación y trazabilidad limpia.",
+    tags: ["CRM Setup", "HubSpot", "Pipedrive", "Data Sync"],
+    metric: "Complemento CRM",
+  },
+  {
+    id: "klaviyo-email",
+    title: "Flujos Lifecycle & Klaviyo",
+    description:
+      "Complemento de retención: configuración de secuencias automatizadas (Bienvenida, Carrito Abandonado, Post-Compra) conectadas a eventos reales de tu tienda o CRM.",
+    tags: ["Klaviyo", "Email Flows", "Lifecycle Mkt", "Shopify"],
+    metric: "Complemento Lifecycle",
   },
 ];
 
@@ -115,43 +115,42 @@ export interface BentoProject {
 export const BENTO_PROJECTS: BentoProject[] = [
   {
     id: "widestep",
-    title: "Pipeline de Captación con IA",
-    category: "Admin Tool + Pipeline n8n",
-    format: "Fullstack + n8n AI",
+    title: "AI-Driven Listicle Generation",
+    category: "Next.js + n8n + Claude",
+    format: "Demo & Repo Público",
     subtitle:
-      "Arquitectura sobre n8n Cloud para automatizar descubrimiento de leads, scoring con IA y sincronización en Supabase con manejo robusto de errores.",
+      "Aplicación en Next.js y Supabase conectada a flujos con IA para generar listicles HTML listos para producción, con blindaje UTF-8 y vista previa vía proxy.",
     description:
-      "Aplicación web administrativa interna desarrollada en Next.js para Elevate Group / WideStep. Orquesta la carga de investigaciones de mercado en JSON, dispara webhooks al motor n8n con IA para redactar y compilar listicles HTML estáticos, y gestiona el callback con doble blindaje UTF-8 hacia Supabase Storage, con proxy seguro /api/preview y monitoreo en tiempo real.",
+      "Sistema end-to-end desarrollado para automatizar la generación de pre-landing listicles a partir de briefs estructurados en JSON. Procesa la redacción con IA, compila HTML estático con validación binaria UTF-8 en Supabase Storage y expone un panel administrativo con previsualización segura sin CORS.",
     stack: [
       "Next.js",
       "n8n",
       "Supabase",
-      "Mistral AI / LLMs",
-      "PrismJS",
+      "Claude",
+      "Mistral AI",
       "Tailwind CSS",
     ],
     results: [
-      "Orquestación completa con n8n, webhooks y Supabase en tiempo real",
-      "Doble blindaje UTF-8 (Buffer binario) que garantiza integridad de caracteres (★, ✓, ’, —)",
-      "Proxy seguro /api/preview para previsualizar iframes sin CORS y descarga directa",
-      "Dashboard en tiempo real con polling cada 8s y eliminación en cascada",
+      "Demo desplegada en Vercel y código fuente público en GitHub",
+      "Validación binaria UTF-8 que protege tildes y caracteres especiales",
+      "Proxy seguro /api/preview para previsualizar HTML sin bloqueos CORS",
     ],
     size: "featured",
     accent: "from-purple-600/30 via-violet-600/10 to-transparent",
   },
   {
     id: "kimmon",
-    title: "Interfaz B2B & Outreach de Alta Conversión",
+    title: "Interfaz B2B & Flujo de Outreach",
     category: "UI/UX + B2B LinkedIn",
     format: "Producto & Growth",
     subtitle:
-      "Rediseño UI/UX con sistema modular y arquitectura frontend optimizada para prospección en LinkedIn, logrando +42% en leads B2B calificados.",
+      "Rediseño de interfaz B2B con sistema modular de componentes y arquitectura frontend optimizada para campañas de prospección en LinkedIn.",
     description:
-      "Rediseñé la interfaz de usuario e implementé un sistema de diseño modular. Optimicé la arquitectura frontend para soportar prospección automatizada en LinkedIn, aumentando en un +42% los leads B2B calificados.",
+      "Rediseñé la interfaz de usuario e implementé un sistema de diseño modular en Figma y Next.js para soportar campañas de prospección B2B en LinkedIn con aterrizaje claro y sin fricción.",
     stack: ["Figma", "Next.js", "Framer Motion", "LinkedIn B2B"],
     results: [
-      "+42% de incremento en leads B2B calificados",
-      "Sistema visual modular consistente para campañas B2B",
+      "Sistema visual modular reutilizable para campañas B2B",
+      "Flujo de conversión alineado con outreach en LinkedIn",
     ],
     size: "medium",
     accent: "from-fuchsia-600/20 via-purple-900/10 to-transparent",
@@ -162,28 +161,28 @@ export const BENTO_PROJECTS: BentoProject[] = [
     category: "Landing Page + Assets IA",
     format: "Web High-Conversion",
     subtitle:
-      "Página en Next.js con 99 en Lighthouse potenciada por visuales IA, impulsando reservas directas por WhatsApp y mayor tasa de conversión.",
+      "Landing page en Next.js optimizada con ImageKit CDN y visuales generados con IA, orientada a captar consultas directas por WhatsApp.",
     description:
-      "Construí una landing page en Next.js con puntuación 99 en Lighthouse y activos visuales generados con IA, aumentando directamente las citas por WhatsApp y mejorando la conversión global.",
+      "Construí una landing page estática en Next.js con activos visuales optimizados mediante ImageKit CDN y embudo directo hacia reservas por WhatsApp.",
     stack: ["Next.js", "Tailwind CSS", "ImageKit", "AI Assets"],
     results: [
-      "99 Lighthouse Performance con CDN global de ImageKit y AVIF",
-      "Incremento directo en agendamientos por WhatsApp",
+      "Entrega optimizada de imágenes WebP/AVIF mediante ImageKit CDN",
+      "Flujo directo hacia agendamiento por WhatsApp",
     ],
     size: "medium",
     accent: "from-indigo-600/20 via-violet-900/10 to-transparent",
   },
   {
     id: "reels-tiktok",
-    title: "Media de Alto CTR & Automatización de Video",
+    title: "Media Vertical & Guionización de Retención",
     category: "Video Vertical",
     format: "Reels / TikTok",
     subtitle:
-      "Hooks visuales, subtítulos dinámicos y ritmo basado en retención. Diseñado para frenar el scroll y generar acción directa.",
+      "Ganchos visuales en los primeros 3 segundos, subtítulos dinámicos y ritmo editado para campañas de adquisición.",
     description:
-      "Paquete de piezas verticales editadas en CapCut y DaVinci Resolve con diseño sonoro, B-roll estratégico y ganchos en los primeros 3 segundos para maximizar retención y CTR.",
+      "Piezas verticales editadas en CapCut y DaVinci Resolve con diseño sonoro, B-roll estratégico y ganchos iniciales pensados para retener atención y dirigir a oferta.",
     stack: ["CapCut", "DaVinci Resolve", "Sound Design"],
-    results: ["Mayor retención promedio y CTR en los primeros 3 segundos"],
+    results: ["Estructura visual enfocada en los primeros 3 segundos"],
     size: "small",
     accent: "from-purple-500/20 to-transparent",
   },
@@ -193,25 +192,25 @@ export const BENTO_PROJECTS: BentoProject[] = [
     category: "Automatización",
     format: "Workflows B2B",
     subtitle:
-      "Calificación de leads por WhatsApp, resúmenes de llamadas y sincronización CRM 24/7 para minimizar costos de API y eliminar carga manual.",
+      "Calificación de leads por WhatsApp, extracción estructurada con LLMs y sincronización bidireccional con CRM sin duplicados.",
     description:
-      "Workflows modulares en n8n conectados a OpenAI/Mistral para responder consultas, extraer datos estructurados y sincronizar CRM 24/7 reduciendo costos de API.",
-    stack: ["n8n", "Mistral", "OpenAI", "WhatsApp API"],
-    results: ["Respuesta instantánea en <10s y cero carga manual en CRM"],
+      "Workflows modulares en n8n conectados a Claude/OpenAI para responder consultas, validar datos entrantes y sincronizar CRM 24/7 con control anti-duplicados.",
+    stack: ["n8n", "Claude", "OpenAI", "WhatsApp API"],
+    results: ["Validación automática y sincronización limpia sin carga manual"],
     size: "small",
     accent: "from-violet-500/20 to-transparent",
   },
   {
     id: "saas-landing",
-    title: "Arquitectura Modular React Bits",
+    title: "Sistema Web B2B & UI Modular",
     category: "Desarrollo Web",
     format: "Next.js + Motion",
     subtitle:
-      "Animaciones aceleradas por GPU y desarrollo web de alto rendimiento. Construido para velocidad y conversión.",
+      "Arquitectura frontend modular en Next.js y TypeScript con cambio de tema claro/oscuro y protección anti-spam.",
     description:
-      "Interfaces modulares con animaciones aceleradas por GPU, glassmorphism y formularios optimizados para velocidad y captura de demanda B2B.",
+      "Interfaces modulares en TypeScript y Tailwind CSS con micro-interacciones fluidas, cambio de tema sin parpadeos y formularios protegidos con reCAPTCHA v3.",
     stack: ["Next.js", "TypeScript", "Framer Motion"],
-    results: ["Experiencia fluida a 60fps en móvil y escritorio"],
+    results: ["Arquitectura modular lista para producción"],
     size: "small",
     accent: "from-blue-500/20 to-transparent",
   },
@@ -225,6 +224,7 @@ export interface TechStackItem {
 
 export const TECH_STACK_ITEMS: TechStackItem[] = [
   { name: "n8n", slug: "n8n" },
+  { name: "Claude", slug: "claude" },
   { name: "Next.js", slug: "nextdotjs", invertInDark: true },
   { name: "React", slug: "react" },
   { name: "TypeScript", slug: "typescript" },
@@ -242,6 +242,7 @@ export const TECH_STACK_ITEMS: TechStackItem[] = [
 
 export const TOOLS_STACK = [
   "n8n",
+  "Claude",
   "Next.js",
   "React",
   "Supabase",

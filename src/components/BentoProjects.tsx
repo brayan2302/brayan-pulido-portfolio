@@ -9,6 +9,7 @@ import {
   CheckCircle2,
   Sparkles,
   Star,
+  Video,
   Workflow,
   X,
   Zap,
@@ -39,27 +40,27 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
         <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-slate-200/90 dark:border-white/15 shadow-md flex items-center justify-between gap-2">
           <div className="flex items-center gap-2 min-w-0">
             <span className="w-7 h-7 rounded-lg bg-purple-600 text-white flex items-center justify-center text-[10px] font-bold shrink-0">
-              n8n
+              AI
             </span>
             <div className="min-w-0">
               <p className="text-[11px] font-bold text-slate-900 dark:text-white truncate">
-                Listicle #1042
+                {isEs ? "Generador de Listicles" : "AI Listicle Engine"}
               </p>
               <p className="text-[10px] text-slate-500 dark:text-slate-400 truncate">
-                JSON &rarr; UTF-8 HTML
+                {isEs ? "Next.js + Supabase + Claude" : "Next.js + Supabase + Claude"}
               </p>
             </div>
           </div>
           <span className="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-[10px] font-semibold shrink-0">
-            {isEs ? "Listo ✓" : "Done ✓"}
+            Vercel
           </span>
         </div>
-        <div className="ml-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-emerald-500/35 shadow-sm flex items-center justify-between">
+        <div className="ml-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-purple-400/35 shadow-sm flex items-center justify-between gap-2">
           <span className="text-[10px] font-medium text-slate-700 dark:text-slate-300">
-            /api/preview &bull; Proxy
+            {isEs ? "Demo en vivo y código" : "Live demo & repo"}
           </span>
-          <span className="text-[10px] font-bold text-emerald-600 dark:text-emerald-400">
-            200 OK
+          <span className="text-[10px] font-bold text-purple-600 dark:text-purple-400">
+            GitHub
           </span>
         </div>
       </div>
@@ -79,17 +80,17 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
             </span>
           ))}
         </div>
-        <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-emerald-500/35 shadow-md flex items-center justify-between">
+        <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-emerald-500/35 shadow-md flex items-center justify-between gap-2">
           <div>
             <p className="text-[11px] font-bold text-slate-900 dark:text-white">
-              {isEs ? "Conversión B2B +42%" : "B2B Conversion +42%"}
+              {isEs ? "Sistema Modular B2B" : "Modular B2B System"}
             </p>
             <p className="text-[10px] text-slate-500 dark:text-slate-400">
-              {isEs ? "Prospección automatizada" : "Automated outreach"}
+              {isEs ? "Embudos LinkedIn" : "LinkedIn outreach"}
             </p>
           </div>
           <span className="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-[10px] font-semibold">
-            Verified ✓
+            Live
           </span>
         </div>
       </div>
@@ -99,12 +100,12 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
   if (id === "creandovisual") {
     return (
       <div className="w-full max-w-[260px] space-y-2 -rotate-1 group-hover:rotate-0 transition-transform duration-300">
-        <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-purple-400/30 shadow-md flex items-center justify-between">
+        <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-purple-400/30 shadow-md flex items-center justify-between gap-2">
           <div className="flex items-center gap-2">
             <Sparkles className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0" />
             <div>
               <p className="text-[11px] font-bold text-slate-900 dark:text-white">
-                99 Lighthouse Score
+                {isEs ? "Landing Next.js + IA" : "Next.js + AI Landing"}
               </p>
               <p className="text-[10px] text-slate-500 dark:text-slate-400">
                 ImageKit CDN &bull; AVIF
@@ -115,7 +116,7 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
             Fast
           </span>
         </div>
-        <div className="mr-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-emerald-500/35 shadow-sm flex items-center justify-between">
+        <div className="mr-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-emerald-500/35 shadow-sm flex items-center justify-between gap-2">
           <span className="text-[10px] font-medium text-slate-700 dark:text-slate-300">
             {isEs ? "Agenda directa WhatsApp" : "Direct WhatsApp booking"}
           </span>
@@ -142,12 +143,12 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
             </div>
           ))}
         </div>
-        <div className="p-2.5 rounded-xl bg-white dark:bg-[#14141e] border border-emerald-500/35 shadow-md flex items-center justify-between">
+        <div className="p-2.5 rounded-xl bg-white dark:bg-[#14141e] border border-emerald-500/35 shadow-md flex items-center justify-between gap-2">
           <span className="text-[11px] font-bold text-slate-900 dark:text-white">
             {isEs ? "Retención 3 primeros seg." : "First 3s Retention"}
           </span>
           <span className="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-[10px] font-semibold">
-            High CTR ✓
+            9:16
           </span>
         </div>
       </div>
@@ -157,18 +158,18 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
   if (id === "n8n-flows") {
     return (
       <div className="w-full max-w-[260px] space-y-2 -rotate-1 group-hover:rotate-0 transition-transform duration-300">
-        <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-purple-400/30 shadow-md flex items-center justify-between">
+        <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-purple-400/30 shadow-md flex items-center justify-between gap-2">
           <div className="flex items-center gap-2">
             <Workflow className="w-4 h-4 text-[#ea4b71] shrink-0" />
             <span className="text-[11px] font-bold text-slate-900 dark:text-white">
-              WhatsApp &rarr; OpenAI
+              WhatsApp &rarr; Claude
             </span>
           </div>
           <span className="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-[10px] font-semibold">
-            &lt; 10s ✓
+            n8n
           </span>
         </div>
-        <div className="ml-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-slate-200 dark:border-white/15 shadow-sm flex items-center justify-between">
+        <div className="ml-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-slate-200 dark:border-white/15 shadow-sm flex items-center justify-between gap-2">
           <span className="text-[10px] font-medium text-slate-700 dark:text-slate-300">
             {isEs ? "Sync CRM automático 24/7" : "24/7 Auto CRM Sync"}
           </span>
@@ -180,20 +181,20 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
 
   return (
     <div className="w-full max-w-[260px] space-y-2 rotate-1 group-hover:rotate-0 transition-transform duration-300">
-      <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-purple-400/30 shadow-md flex items-center justify-between">
+      <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-purple-400/30 shadow-md flex items-center justify-between gap-2">
         <span className="text-[11px] font-bold text-slate-900 dark:text-white">
-          Next.js 16 + Motion
+          Next.js + TypeScript
         </span>
         <span className="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-[10px] font-semibold">
-          60 FPS ✓
+          SSR
         </span>
       </div>
-      <div className="mr-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-slate-200 dark:border-white/15 shadow-sm flex items-center justify-between">
+      <div className="mr-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-slate-200 dark:border-white/15 shadow-sm flex items-center justify-between gap-2">
         <span className="text-[10px] font-medium text-slate-700 dark:text-slate-300">
-          {isEs ? "UI Modular & Dark Mode" : "Modular UI & Dark Mode"}
+          {isEs ? "Tema Claro / Oscuro" : "Light / Dark Theme"}
         </span>
         <span className="text-[10px] font-mono font-bold text-purple-600 dark:text-purple-400">
-          Ready
+          ES / EN
         </span>
       </div>
     </div>
@@ -304,45 +305,92 @@ export function BentoProjects() {
 
         {/* Clean SaaS-Style Cards Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {projects.map((project) => (
-            <button
-              key={project.id}
-              type="button"
-              onClick={() => {
-                setSelectedId(project.id);
-                setShowPipeline(false);
-              }}
-              className="group text-left rounded-3xl bg-white dark:bg-[#0e0e14] border border-slate-200/90 dark:border-white/10 shadow-[0_8px_30px_rgba(15,23,42,0.04)] dark:shadow-none hover:shadow-[0_16px_40px_rgba(139,92,246,0.12)] hover:border-purple-400/50 transition-all duration-300 overflow-hidden flex flex-col cursor-pointer"
-            >
-              {/* Soft Purple Top Visual Container */}
-              <div className="h-44 sm:h-48 px-5 py-4 bg-gradient-to-br from-purple-100/90 via-violet-50 to-indigo-100/60 dark:from-purple-950/50 dark:via-[#141422] dark:to-indigo-950/40 flex items-center justify-center border-b border-slate-100 dark:border-white/10 overflow-hidden w-full">
-                <ProjectCardVisual id={project.id} isEs={isEs} />
-              </div>
+          {projects.map((project) => {
+            const cardDrawer = getProjectDrawer(project.id, lang);
+            const openProject = () => {
+              setSelectedId(project.id);
+              setShowPipeline(false);
+            };
 
-              {/* Bottom Body */}
-              <div className="p-6 flex-1 flex flex-col justify-between w-full">
-                <div>
-                  <span className="block text-[11px] font-mono uppercase tracking-wider text-purple-600 dark:text-purple-400 font-semibold mb-2">
-                    {project.category}
-                  </span>
+            return (
+              <article
+                key={project.id}
+                className="group text-left rounded-3xl bg-white dark:bg-[#0e0e14] border border-slate-200/90 dark:border-white/10 shadow-[0_8px_30px_rgba(15,23,42,0.04)] dark:shadow-none hover:shadow-[0_16px_40px_rgba(139,92,246,0.12)] hover:border-purple-400/50 transition-all duration-300 overflow-hidden flex flex-col"
+              >
+                {/* Soft Purple Top Visual Container */}
+                <button
+                  type="button"
+                  onClick={openProject}
+                  aria-label={
+                    isEs
+                      ? `Abrir caso de estudio: ${project.title}`
+                      : `Open case study: ${project.title}`
+                  }
+                  className="h-44 sm:h-48 px-5 py-4 bg-gradient-to-br from-purple-100/90 via-violet-50 to-indigo-100/60 dark:from-purple-950/50 dark:via-[#141422] dark:to-indigo-950/40 flex items-center justify-center border-b border-slate-100 dark:border-white/10 overflow-hidden w-full cursor-pointer"
+                >
+                  <ProjectCardVisual id={project.id} isEs={isEs} />
+                </button>
 
-                  <h3 className="text-xl font-bold text-slate-900 dark:text-white leading-snug mb-2.5 group-hover:text-purple-600 dark:group-hover:text-purple-300 transition-colors">
-                    {project.title}
-                  </h3>
+                {/* Bottom Body */}
+                <div className="p-6 flex-1 flex flex-col justify-between w-full">
+                  <div>
+                    <span className="block text-[11px] font-mono uppercase tracking-wider text-purple-600 dark:text-purple-400 font-semibold mb-2">
+                      {project.category}
+                    </span>
 
-                  <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
-                    {project.subtitle}
-                  </p>
+                    <h3 className="text-xl font-bold text-slate-900 dark:text-white leading-snug mb-2.5">
+                      <button
+                        type="button"
+                        onClick={openProject}
+                        className="text-left group-hover:text-purple-600 dark:group-hover:text-purple-300 transition-colors cursor-pointer"
+                      >
+                        {project.title}
+                      </button>
+                    </h3>
+
+                    <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
+                      {project.subtitle}
+                    </p>
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={openProject}
+                      className="inline-flex items-center justify-center px-4 py-2 rounded-full text-xs font-medium border border-slate-300 dark:border-white/15 text-slate-800 dark:text-slate-200 hover:bg-purple-600 hover:text-white hover:border-purple-600 transition-all cursor-pointer"
+                    >
+                      {isEs ? "Leer caso de estudio" : "Read case study"}
+                    </button>
+
+                    {cardDrawer.repoUrl && (
+                      <>
+                        <a
+                          href={cardDrawer.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`${project.title} Live Demo`}
+                          className="inline-flex items-center gap-1 px-3 py-2 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 hover:bg-emerald-500/20 transition-colors cursor-pointer"
+                        >
+                          <span>Demo</span>
+                          <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                        </a>
+                        <a
+                          href={cardDrawer.repoUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`${project.title} GitHub Repository`}
+                          className="inline-flex items-center gap-1 px-3 py-2 rounded-full text-xs font-medium bg-slate-900/[0.04] dark:bg-white/[0.06] text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-white/15 hover:border-purple-400/50 transition-colors cursor-pointer"
+                        >
+                          <span>GitHub</span>
+                          <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                        </a>
+                      </>
+                    )}
+                  </div>
                 </div>
-
-                <div>
-                  <span className="inline-flex items-center justify-center px-4 py-2 rounded-full text-xs font-medium border border-slate-300 dark:border-white/15 text-slate-800 dark:text-slate-200 group-hover:bg-purple-600 group-hover:text-white group-hover:border-purple-600 transition-all">
-                    {isEs ? "Leer caso de estudio" : "Read case study"}
-                  </span>
-                </div>
-              </div>
-            </button>
-          ))}
+              </article>
+            );
+          })}
         </div>
       </div>
 
@@ -463,29 +511,35 @@ export function BentoProjects() {
                   </div>
                 </section>
 
-                {/* Optional Interactive n8n Pipeline & Video Toggle for WideStep */}
-                {activeDrawer.id === "widestep" && (
+                {/* Explanatory Walkthrough Video (Claude) */}
+                {activeDrawer.hasWalkthrough && (
                   <section className="space-y-3">
                     <button
                       type="button"
                       onClick={() => setShowPipeline((prev) => !prev)}
                       className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-purple-500/10 text-purple-700 dark:text-purple-300 border border-purple-500/25 hover:bg-purple-500/20 transition-colors cursor-pointer"
                     >
-                      <Workflow className="w-4 h-4" />
+                      <Video className="w-4 h-4" aria-hidden="true" />
                       <span>
                         {showPipeline
                           ? isEs
-                            ? "Ocultar Workflow n8n & Video"
-                            : "Hide n8n Workflow & Video"
+                            ? "Ocultar Video Explicativo"
+                            : "Hide Walkthrough Video"
                           : isEs
-                          ? "Ver Workflow n8n en Vivo & Video Demo"
-                          : "View Live n8n Workflow & Video Demo"}
+                          ? "Ver Video Explicativo (Claude)"
+                          : "Watch Walkthrough Video (Claude)"}
                       </span>
                     </button>
 
                     {showPipeline && (
                       <div className="pt-2">
-                        <Pipeline />
+                        <Pipeline
+                          title={
+                            isEs
+                              ? "Video Explicativo: AI-Driven Listicle Generation"
+                              : "Walkthrough Video: AI-Driven Listicle Generation"
+                          }
+                        />
                       </div>
                     )}
                   </section>
@@ -553,16 +607,32 @@ export function BentoProjects() {
               </div>
 
               {/* Drawer Sticky Footer Actions */}
-              <div className="px-6 sm:px-8 py-4 border-t border-slate-200 dark:border-white/10 bg-white/95 dark:bg-[#0b0b12]/95 backdrop-blur-md grid grid-cols-2 gap-3 shrink-0">
+              <div
+                className={`px-6 sm:px-8 py-4 border-t border-slate-200 dark:border-white/10 bg-white/95 dark:bg-[#0b0b12]/95 backdrop-blur-md grid gap-3 shrink-0 ${
+                  activeDrawer.repoUrl ? "grid-cols-1 sm:grid-cols-3" : "grid-cols-2"
+                }`}
+              >
                 <a
                   href={activeDrawer.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl text-sm font-semibold text-slate-900 dark:text-white bg-white dark:bg-white/[0.04] border border-slate-200 dark:border-white/15 hover:border-purple-400 transition-colors cursor-pointer"
                 >
-                  <span>{isEs ? "Ver en vivo" : "Live Preview"}</span>
-                  <ArrowUpRight className="w-4 h-4" />
+                  <span>{isEs ? "Demo en vivo" : "Live Demo"}</span>
+                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                 </a>
+
+                {activeDrawer.repoUrl && (
+                  <a
+                    href={activeDrawer.repoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl text-sm font-semibold text-slate-900 dark:text-white bg-white dark:bg-white/[0.04] border border-slate-200 dark:border-white/15 hover:border-purple-400 transition-colors cursor-pointer"
+                  >
+                    <span>GitHub Repo</span>
+                    <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                  </a>
+                )}
 
                 <a
                   href={CONTACT_INFO.whatsappUrl}

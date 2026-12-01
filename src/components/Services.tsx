@@ -62,7 +62,13 @@ export function Services() {
                       <Sparkles className="w-6 h-6 text-purple-600 dark:text-purple-400" />
                     )}
                   </div>
-                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">
+                  <span
+                    className={`px-3 py-1 rounded-full text-xs font-mono border ${
+                      service.id === "ai-automation"
+                        ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/35 font-semibold"
+                        : "bg-slate-900/[0.04] dark:bg-white/[0.05] text-slate-600 dark:text-slate-300 border-slate-200 dark:border-white/10"
+                    }`}
+                  >
                     {service.metric}
                   </span>
                 </div>

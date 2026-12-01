@@ -23,10 +23,10 @@ export const UI_COPY = {
       pill: "Disponible para proyectos B2B",
       exClients: "Clientes y colaboraciones:",
       headlinePrefix: "Ingeniería en Automatización IA & Next.js para",
-      headlineAccent: "Escalar.",
+      headlineAccent: "escalar.",
       subtitleStart: "",
       subtitleBody:
-        "Ayudo a startups y agencias a eliminar operaciones manuales y aumentar conversiones. Me especializo en completar y optimizar arquitecturas n8n existentes, construir web apps ultrarrápidas en Next.js y producir contenido de alta retención.",
+        "Diseño y construyo sistemas de automatización con n8n e IA de punta a punta — desde flujos nuevos hasta optimización en producción — acompañados de aplicaciones web rápidas en Next.js.",
       ctaPrimary: "Ver portafolio",
       ctaSecondary: "Hablemos",
       copy: "Copiar",
@@ -37,7 +37,7 @@ export const UI_COPY = {
       titleStart: "Proyectos &",
       titleAccent: "casos reales.",
       subtitle:
-        "Haz clic en cualquier tarjeta para explorar la arquitectura, el stack técnico y los resultados obtenidos.",
+        "Haz clic en cualquier tarjeta para explorar la arquitectura, el stack técnico, video explicativo y enlaces en vivo.",
       cta: "Cotizar un caso similar",
       featuredImpact: "Impacto destacado",
       modalResults: "Resultados clave",
@@ -46,10 +46,10 @@ export const UI_COPY = {
     },
     services: {
       badge: "02 / Especialidades",
-      titleStart: "Sistemas de crecimiento integral:",
-      titleAccent: "Automatización, Email, Web & CRM.",
+      titleStart: "Automatización n8n & IA",
+      titleAccent: "como núcleo.",
       subtitle:
-        "Conecto todo tu stack tecnológico. Desde eliminar operaciones manuales con IA hasta construir landings eCommerce de alta conversión y gestionar flujos de email que generan ingresos.",
+        "Mi especialidad principal es construir flujos autónomos con n8n e IA. Como complemento, integro interfaces en Next.js, CRM y automatización lifecycle para cerrar el sistema completo.",
     },
     about: {
       badge: "03 / Trayectoria",
@@ -57,7 +57,7 @@ export const UI_COPY = {
       titleAccent: "crecimiento del negocio.",
       bioStart: "",
       bioBody:
-        "No solo construyo desde cero; entro en arquitecturas existentes, identifico cuellos de botella, resuelvo integraciones complejas y llevo sistemas a producción confiable. Con más de 6 años de experiencia remota para equipos en USA y Europa, conecto la ingeniería técnica con el ROI de negocio.",
+        "Diseño y llevo sistemas completos con n8n, IA y Next.js a producción confiable, integrando APIs y bases de datos sin fricción operativa. Con más de 6 años trabajando en remoto para equipos en USA, Europa y LatAm, conecto la ingeniería con objetivos reales de negocio.",
       stackTitle: "Stack & Herramientas",
       stackCount: "tecnologías",
       highlights: [
@@ -66,12 +66,12 @@ export const UI_COPY = {
           desc: "Operando 100% asíncrono con comunicación clara (Slack, WhatsApp, Loom) para equipos en USA, España y LatAm.",
         },
         {
-          title: "Continuidad garantizada (Zero-Downtime)",
-          desc: "Doble conexión de internet y respaldo eléctrico dedicado (UPS) para garantizar operación sin interrupciones.",
+          title: "Continuidad operativa (UPS + Dual ISP)",
+          desc: "Doble conexión de internet y respaldo eléctrico dedicado (UPS) para mantener disponibilidad continua en horario remoto.",
         },
         {
           title: "Enfoque en ROI",
-          desc: "Cada línea de código, automatización o reel está diseñada para ahorrar horas, reducir costos de API o generar ingresos.",
+          desc: "Cada flujo, API o interfaz está pensada para eliminar tareas repetitivas, validar datos y facilitar la operación del equipo.",
         },
       ],
     },
@@ -169,10 +169,10 @@ export const UI_COPY = {
       pill: "Available for new B2B projects",
       exClients: "Clients & collaborations:",
       headlinePrefix: "Engineering AI Automation & Next.js Systems for",
-      headlineAccent: "Scalable Growth.",
+      headlineAccent: "scalable growth.",
       subtitleStart: "",
       subtitleBody:
-        "I help startups and agencies eliminate manual operations and increase conversions. I specialize in completing and optimizing existing n8n architectures, building ultra-fast Next.js web apps, and producing retention-driven media.",
+        "I design and build end-to-end n8n and AI automation systems — from greenfield workflows to production optimization — backed by fast Next.js web applications.",
       ctaPrimary: "View portfolio",
       ctaSecondary: "Let's talk",
       copy: "Copy",
@@ -183,7 +183,7 @@ export const UI_COPY = {
       titleStart: "Projects &",
       titleAccent: "Real Case Studies.",
       subtitle:
-        "Click any card to explore the challenge, architecture, tech stack, and measurable results.",
+        "Click any card to explore the challenge, architecture, walkthrough video, and live links.",
       cta: "Quote a similar project",
       featuredImpact: "Key impact",
       modalResults: "Key results",
@@ -192,10 +192,10 @@ export const UI_COPY = {
     },
     services: {
       badge: "02 / Capabilities",
-      titleStart: "End-to-end growth systems:",
-      titleAccent: "Automation, Email, Web & CRM.",
+      titleStart: "n8n & AI Automation",
+      titleAccent: "at the core.",
       subtitle:
-        "I connect your entire tech stack. From eliminating manual operations with AI to building high-converting eCommerce landing pages and managing revenue-driving email flows, I engineer systems built to scale.",
+        "My primary focus is architecting autonomous n8n workflows and AI agents. As a complement, I build Next.js interfaces, CRM sync, and lifecycle email flows so everything works as one system.",
     },
     about: {
       badge: "03 / Background",
@@ -203,7 +203,7 @@ export const UI_COPY = {
       titleAccent: "business growth.",
       bioStart: "",
       bioBody:
-        "I don’t just build from scratch; I step into existing architectures, identify bottlenecks, fix complex integration issues, and bring systems into reliable production. With over 6 years of remote experience for US and EU teams, I bridge the gap between technical engineering and business ROI.",
+        "I design and ship full n8n, AI, and Next.js systems into reliable production, connecting APIs and databases cleanly. With 6+ years working remotely for teams in the US, Europe, and LatAm, I connect technical engineering with practical business outcomes.",
       stackTitle: "Stack & Tools",
       stackCount: "technologies",
       highlights: [
@@ -212,12 +212,12 @@ export const UI_COPY = {
           desc: "Operating 100% asynchronously with clear communication (Slack, WhatsApp, Loom) for teams in the US, Spain, and LatAm.",
         },
         {
-          title: "Guaranteed Uptime (Zero-Downtime)",
-          desc: "Dual internet connections and dedicated power backups (UPS) to guarantee your systems operate without interruptions.",
+          title: "Operational Continuity (UPS + Dual ISP)",
+          desc: "Dual internet providers and dedicated UPS backup power to maintain consistent remote availability.",
         },
         {
           title: "ROI-focused",
-          desc: "Every line of code, automation, or reel is engineered to save hours, reduce API costs, or drive revenue.",
+          desc: "Every workflow, API integration, or interface is engineered to remove repetitive work and keep data clean.",
         },
       ],
     },
@@ -306,9 +306,9 @@ export const UI_COPY = {
 export function getHeroMetrics(lang: Lang) {
   if (lang === "es") return HERO_METRICS;
   return [
-    { label: "+6 Years Remote Delivery", highlight: "+6 Years" },
-    { label: "Zero-Downtime Guarantee", highlight: "Zero-Downtime" },
-    { label: "Expert in n8n, APIs & LLMs", highlight: "n8n, APIs & LLMs" },
+    { label: "6+ years working remotely", highlight: "6+ years" },
+    { label: "UPS Backup & Dual ISP", highlight: "UPS & Dual ISP" },
+    { label: "n8n, APIs & LLM Systems", highlight: "n8n, APIs & LLMs" },
   ];
 }
 
@@ -317,35 +317,35 @@ export function getServices(lang: Lang) {
   return [
     {
       id: "ai-automation",
-      title: "AI Automation & n8n",
+      title: "n8n Automation & AI Agents",
       description:
-        "I connect your tools, CRMs, and WhatsApp channels using advanced n8n workflows and LLM integrations (OpenAI, Mistral). I build autonomous systems for lead generation, data enrichment, and pipeline management that run 24/7.",
-      tags: ["n8n", "OpenAI", "Webhooks", "REST APIs"],
-      metric: "-80% Manual Ops",
-    },
-    {
-      id: "klaviyo-email",
-      title: "Klaviyo & Lifecycle Marketing",
-      description:
-        "I act as your Email Marketing & Automation Specialist. I build and optimize core flows (Welcome, Abandoned Cart, Post-Purchase, Win-back) and manage strategic campaigns for product drops and Black Friday. Focused on list hygiene, deliverability, and tracking email revenue to align with your media buyers.",
-      tags: ["Klaviyo", "Email Flows", "Lifecycle Mkt", "Shopify"],
-      metric: "High Retention & Revenue",
+        "My core specialty: designing and shipping autonomous n8n workflows, webhooks, and LLM pipelines (Claude, OpenAI, Mistral) for lead routing, scoring, and 24/7 data processing.",
+      tags: ["n8n", "Claude", "OpenAI", "Webhooks", "REST APIs"],
+      metric: "Core Specialty",
     },
     {
       id: "web-dev",
-      title: "Web Dev & eCommerce Landings",
+      title: "Next.js Interfaces & Landings",
       description:
-        "High-performance web development for eCommerce and SaaS. I design and code ultra-fast, mobile-first landing pages and MVPs with Next.js, Tailwind, and Supabase. Built to seamlessly integrate with your CRM and convert traffic into sales.",
-      tags: ["Next.js", "React", "Shopify", "Figma", "Tailwind"],
-      metric: "+98 Lighthouse Score",
+        "Technical complement for your automations: internal admin panels, Supabase dashboards, and fast Next.js + Tailwind landing pages wired directly to your backend.",
+      tags: ["Next.js", "React", "Supabase", "Figma", "Tailwind"],
+      metric: "Web Complement",
     },
     {
       id: "crm-ops",
-      title: "CRM Management & Sales Ops",
+      title: "CRM Sync & Sales Ops",
       description:
-        "I set up and manage your CRM infrastructure (HubSpot, Pipedrive, Kommo). I ensure your sales team has a clean pipeline by implementing automated lead scoring, data validation, and syncing your web forms directly to your CRM without duplicates.",
-      tags: ["CRM Setup", "HubSpot", "Pipedrive", "Lead Scoring", "Data Sync"],
-      metric: "Clean Data & Pipeline",
+        "Data complement: connecting forms, WhatsApp, and webhooks to HubSpot, Pipedrive, or Supabase with strict schema validation and zero-duplicate records.",
+      tags: ["CRM Setup", "HubSpot", "Pipedrive", "Data Sync"],
+      metric: "CRM Complement",
+    },
+    {
+      id: "klaviyo-email",
+      title: "Klaviyo & Lifecycle Flows",
+      description:
+        "Retention complement: configuring automated email sequences (Welcome, Abandoned Cart, Post-Purchase) triggered by real store and CRM events.",
+      tags: ["Klaviyo", "Email Flows", "Lifecycle Mkt", "Shopify"],
+      metric: "Lifecycle Complement",
     },
   ];
 }
@@ -355,75 +355,74 @@ export function getBentoProjects(lang: Lang): BentoProject[] {
   return [
     {
       id: "widestep",
-      title: "AI-Powered Lead Generation Pipeline",
-      category: "WideStep / Elevate Group",
-      format: "Fullstack + n8n AI",
+      title: "AI-Driven Listicle Generation",
+      category: "Next.js + n8n + Claude",
+      format: "Live Demo & Repo",
       subtitle:
-        "Architecting an existing n8n Cloud workflow to automate lead discovery, integrate Mistral AI for scoring, and sync structured data into Supabase. Optimized error handling for reliable production execution.",
+        "Next.js and Supabase system wired to AI workflows to compile production HTML listicles from JSON briefs with strict UTF-8 shielding and a CORS-free preview proxy.",
       description:
-        "Internal Next.js admin tool built for Elevate Group / WideStep. Orchestrates JSON market research uploads, triggers webhooks to an n8n AI engine to draft and compile static HTML listicles, and handles callback with strict UTF-8 binary shielding to Supabase Storage with secure /api/preview proxy and real-time polling.",
+        "End-to-end admin application built with Next.js and Supabase. Orchestrates JSON market research uploads, triggers AI workflows to draft and compile static HTML listicles, and protects character integrity with strict UTF-8 binary buffering and a secure /api/preview proxy.",
       stack: [
         "Next.js",
         "n8n",
         "Supabase",
-        "Mistral AI / LLMs",
-        "PrismJS",
+        "Claude",
+        "Mistral AI",
         "Tailwind CSS",
       ],
       results: [
-        "End-to-end orchestration with n8n, webhooks, and Supabase in real-time",
-        "Strict UTF-8 binary shielding preventing special character distortion (★, ✓, ’, —)",
-        "Secure /api/preview proxy for CORS-free iframe previews & direct download",
-        "Real-time dashboard with 8-second polling and cascading deletion",
+        "Live demo deployed on Vercel with public source code on GitHub",
+        "Strict UTF-8 binary buffering protecting special characters (★, ✓, —)",
+        "Secure /api/preview proxy for CORS-free iframe previews and HTML download",
       ],
       size: "featured",
       accent: "from-purple-600/30 via-violet-600/10 to-transparent",
     },
     {
       id: "kimmon",
-      title: "High-Conversion B2B Interface & Outreach",
+      title: "B2B Interface & Outreach Architecture",
       category: "Kimmon Case Study",
       format: "Product & Growth",
       subtitle:
-        "Redesigned the UI/UX and implemented a modular design system. Optimized frontend architecture to support automated LinkedIn outreach, resulting in a +42% increase in qualified B2B leads.",
+        "UI/UX redesign with a modular component system and frontend architecture tailored to automated LinkedIn outreach campaigns.",
       description:
-        "Redesigned the UI/UX and implemented a modular design system. Optimized frontend architecture to support automated LinkedIn outreach, resulting in a +42% increase in qualified B2B leads.",
+        "Redesigned the B2B interface in Figma and implemented a modular Next.js component system aligned with LinkedIn B2B prospecting funnels.",
       stack: ["Figma", "Next.js", "Framer Motion", "LinkedIn B2B"],
       results: [
-        "+42% increase in qualified B2B leads",
         "Consistent modular visual system for B2B campaigns",
+        "Landing experience aligned with LinkedIn outreach flows",
       ],
       size: "medium",
       accent: "from-fuchsia-600/20 via-purple-900/10 to-transparent",
     },
     {
       id: "creandovisual",
-      title: "High-Performance Landing Page & AI Assets",
+      title: "High-Speed Landing Page & AI Assets",
       category: "Creandovisual Case Study",
       format: "Web High-Conversion",
       subtitle:
-        "Built a 99 Lighthouse-score Next.js page powered by AI-generated visual assets, driving a direct increase in WhatsApp bookings and improving overall conversion rates.",
+        "Static-first Next.js landing page optimized with ImageKit CDN and custom AI visuals to route social traffic into WhatsApp bookings.",
       description:
-        "Built a 99 Lighthouse-score Next.js page powered by AI-generated visual assets, driving a direct increase in WhatsApp bookings and improving overall conversion rates.",
+        "Built a fast static-first Next.js landing page paired with ImageKit WebP/AVIF delivery and AI visual assets driving direct WhatsApp consultations.",
       stack: ["Next.js", "Tailwind CSS", "ImageKit", "AI Assets"],
       results: [
-        "99 Lighthouse Performance with ImageKit CDN and WebP/AVIF",
-        "Direct increase in WhatsApp bookings and conversion rates",
+        "Automatic WebP/AVIF media optimization via ImageKit CDN",
+        "Direct consultation booking funnel via WhatsApp",
       ],
       size: "medium",
       accent: "from-indigo-600/20 via-violet-900/10 to-transparent",
     },
     {
       id: "reels-tiktok",
-      title: "High-CTR Media & Video Automation",
+      title: "Vertical Video & Retention Editing",
       category: "Vertical Video",
       format: "Reels / TikTok",
       subtitle:
-        "Visual hooks, dynamic captions, and retention-driven pacing. Engineered to stop the scroll and drive direct action.",
+        "Visual 3-second hooks, dynamic kinetic captions, and retention-driven pacing tailored for acquisition campaigns.",
       description:
-        "Vertical video package edited in CapCut and DaVinci Resolve with sound design, strategic B-roll, and 3-second hooks engineered to maximize retention and CTR.",
+        "Vertical video package edited in CapCut and DaVinci Resolve with sound design, strategic B-roll, and 3-second visual hooks.",
       stack: ["CapCut", "DaVinci Resolve", "Sound Design"],
-      results: ["Higher average retention and CTR in the first 3 seconds"],
+      results: ["Hook-first pacing engineered for the opening 3 seconds"],
       size: "small",
       accent: "from-purple-500/20 to-transparent",
     },
@@ -433,25 +432,25 @@ export function getBentoProjects(lang: Lang): BentoProject[] {
       category: "AI Agents & n8n",
       format: "B2B Workflows",
       subtitle:
-        "WhatsApp lead qualification, call summaries, and 24/7 CRM syncing designed to minimize API costs and eliminate manual data entry.",
+        "WhatsApp lead qualification, structured LLM extraction, and two-way CRM syncing with strict duplicate prevention.",
       description:
-        "Modular n8n workflows connected to OpenAI/Mistral to qualify WhatsApp leads, summarize calls, and sync CRM data 24/7 while minimizing API costs.",
-      stack: ["n8n", "Mistral", "OpenAI", "WhatsApp API"],
-      results: ["Instant lead response under 10s & zero manual CRM entry"],
+        "Modular n8n workflows connected to Claude/OpenAI to qualify WhatsApp leads, validate payloads, and sync CRM data cleanly 24/7.",
+      stack: ["n8n", "Claude", "OpenAI", "WhatsApp API"],
+      results: ["Automated schema validation & zero-duplicate CRM sync"],
       size: "small",
       accent: "from-violet-500/20 to-transparent",
     },
     {
       id: "saas-landing",
-      title: "Modular React Bits Architecture",
+      title: "B2B SaaS UI Architecture",
       category: "SaaS Dark UI",
       format: "Next.js + Motion",
       subtitle:
-        "GPU-accelerated motion and high-performance web development. Built for speed and conversion.",
+        "Modular TypeScript frontend architecture with flicker-free light/dark theming, ES/EN localization, and reCAPTCHA v3 protection.",
       description:
-        "High-contrast modular interfaces with GPU-accelerated motion, glassmorphism, and conversion-focused forms built for speed.",
+        "High-contrast modular interfaces in Next.js and TypeScript with smooth micro-interactions, bilingual support, and anti-spam API routes.",
       stack: ["Next.js", "TypeScript", "Framer Motion"],
-      results: ["Smooth 60fps experience across mobile and desktop"],
+      results: ["Production-ready modular UI across mobile and desktop"],
       size: "small",
       accent: "from-blue-500/20 to-transparent",
     },
