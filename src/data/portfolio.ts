@@ -1,6 +1,6 @@
 export const CONTACT_INFO = {
   name: "Brayan Pulido",
-  email: "brayanelcrack2302@gmail.com",
+  email: "hola@brayanantonio.lat",
   whatsappNumber: "584124032728",
   whatsappUrl:
     "https://wa.me/584124032728?text=Hola%20Brayan%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20cotizar%20un%20proyecto.",
