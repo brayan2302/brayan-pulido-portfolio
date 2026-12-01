@@ -21,7 +21,7 @@ export const UI_COPY = {
     themeDark: "Modo oscuro",
     hero: {
       pill: "Disponible para proyectos B2B",
-      exClients: "Ex-clientes:",
+      exClients: "Clientes y colaboraciones:",
       headlinePrefix: "Ingeniería en Automatización IA & Next.js para",
       headlineAccent: "Escalar.",
       subtitleStart: "",
@@ -167,7 +167,7 @@ export const UI_COPY = {
     themeDark: "Dark mode",
     hero: {
       pill: "Available for new B2B projects",
-      exClients: "Past clients:",
+      exClients: "Clients & collaborations:",
       headlinePrefix: "Engineering AI Automation & Next.js Systems for",
       headlineAccent: "Scalable Growth.",
       subtitleStart: "",
