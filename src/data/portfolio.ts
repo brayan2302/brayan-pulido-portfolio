@@ -256,7 +256,22 @@ export const TOOLS_STACK = [
   "ImageKit",
 ];
 
-export const TESTIMONIALS = [
+export interface TestimonialItem {
+  id: string;
+  author: string;
+  role: string;
+  countryCode: string;
+  flag: string;
+  country: string;
+  channel: string;
+  time: string;
+  avatarInitials: string;
+  avatarUrl?: string;
+  avatarGradient: string;
+  quote: string;
+}
+
+export const TESTIMONIALS: TestimonialItem[] = [
   {
     id: "t1",
     author: "Carlos M.",
@@ -267,7 +282,6 @@ export const TESTIMONIALS = [
     channel: "#widestep-mvp",
     time: "10:42 AM",
     avatarInitials: "CM",
-    avatarUrl: "https://whataform.com/assets/web-site/images/testimonios/italo-leiva.webp",
     avatarGradient: "from-purple-500 to-indigo-600",
     quote:
       "Brayan resolvió en semanas lo que nos habría tomado meses con una agencia tradicional. Conectó nuestro panel en Supabase con flujos en n8n y la operación pasó a correr sola. Autonomía total, cero caídas y entregas impecables.",
@@ -282,7 +296,6 @@ export const TESTIMONIALS = [
     channel: "#producto-b2b",
     time: "04:15 PM",
     avatarInitials: "LR",
-    avatarUrl: "https://whataform.com/assets/web-site/images/testimonios/daniela-jijon.webp",
     avatarGradient: "from-fuchsia-500 to-purple-600",
     quote:
       "Su perfil híbrido es una ventaja injusta. Entiende tanto de UI/UX como de código y automatización. Elevó nuestra prospección B2B en LinkedIn con una velocidad de ejecución impresionante y foco en resultados medibles.",
@@ -297,7 +310,6 @@ export const TESTIMONIALS = [
     channel: "#lanzamientos",
     time: "06:30 PM",
     avatarInitials: "AV",
-    avatarUrl: "https://whataform.com/assets/web-site/images/testimonios/markafacil.webp",
     avatarGradient: "from-violet-500 to-blue-600",
     quote:
       "Trabajar de forma asíncrona con Brayan es súper fluido. Siempre responde a tiempo, propone mejoras técnicas que no habíamos pensado y la landing vuela tanto en rendimiento (99 Lighthouse) como en diseño.",

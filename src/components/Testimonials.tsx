@@ -44,7 +44,7 @@ export function Testimonials() {
                   <div
                     className={`w-11 h-11 rounded-full bg-gradient-to-br ${item.avatarGradient} flex items-center justify-center text-xs font-bold text-white shrink-0 shadow-sm overflow-hidden border border-slate-200 dark:border-white/15`}
                   >
-                    {"avatarUrl" in item && item.avatarUrl ? (
+                    {item.avatarUrl ? (
                       /* eslint-disable-next-line @next/next/no-img-element */
                       <img
                         src={item.avatarUrl}

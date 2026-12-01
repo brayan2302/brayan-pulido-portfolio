@@ -4,7 +4,7 @@ const cspReportOnly = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.google.com https://www.gstatic.com https://va.vercel-scripts.com https://assets.calendly.com",
   "style-src 'self' 'unsafe-inline' https://assets.calendly.com",
-  "img-src 'self' data: blob: https://ik.imagekit.io https://circle-flags.cdn.skk.moe https://cdn.simpleicons.org https://a.favicon.im https://whataform.com",
+  "img-src 'self' data: blob: https://ik.imagekit.io https://circle-flags.cdn.skk.moe https://cdn.simpleicons.org https://a.favicon.im",
   "media-src 'self' https://ik.imagekit.io",
   "font-src 'self' data:",
   "connect-src 'self' https://www.google.com https://vitals.vercel-insights.com https://va.vercel-scripts.com https://calendly.com",
