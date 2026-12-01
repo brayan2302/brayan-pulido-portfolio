@@ -11,9 +11,7 @@ import {
   Moon,
   ChevronDown,
   Check,
-  Calendar,
 } from "lucide-react";
-import { CONTACT_INFO } from "@/data/portfolio";
 import { usePreferences } from "@/context/PreferencesContext";
 import { UI_COPY } from "@/data/translations";
 import { CircleFlag } from "./CircleFlag";
@@ -88,7 +86,7 @@ export function Header() {
           <span className="w-8 h-8 sm:w-9 sm:h-9 rounded-full overflow-hidden ring-2 ring-purple-500/40 shadow-[0_0_20px_rgba(168,85,247,0.3)] group-hover:scale-105 transition-transform shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="https://media.licdn.com/dms/image/v2/D4E03AQH6BCzDrTr0zA/profile-displayphoto-crop_800_800/B4EZ4FKOr5HQAI-/0/1778203029773?e=1796860800&v=beta&t=ha_E1Np4h279BtpFR5xNriUsx6eta1ZvjDR0KJ84794"
+              src="/brayan-avatar.jpg"
               alt="Brayan Pulido"
               width={36}
               height={36}
@@ -263,24 +261,15 @@ export function Header() {
             </AnimatePresence>
           </div>
 
-          {/* Schedule 30-min button (/schedule) */}
+          {/* Unified High-Impact Primary CTA */}
           <Link
-            href="/schedule"
-            className="hidden md:inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium glass-card text-slate-800 dark:text-slate-200 hover:text-purple-600 dark:hover:text-purple-300 border border-slate-200 dark:border-white/15 hover:border-purple-400/40 transition-all cursor-pointer"
+            href="/#contacto"
+            onClick={(e) => handleNavClick(e, "/#contacto")}
+            className="hidden sm:inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-violet-600 hover:from-purple-500 hover:to-violet-500 border border-purple-400/30 shadow-[0_6px_22px_rgba(139,92,246,0.32)] hover:shadow-[0_8px_28px_rgba(168,85,247,0.5)] hover:-translate-y-0.5 active:translate-y-0 transition-all cursor-pointer"
           >
-            <Calendar className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
-            <span>{isEs ? "Contáctame" : "Let's Talk"}</span>
-          </Link>
-
-          <a
-            href={CONTACT_INFO.whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-medium text-white bg-gradient-to-r from-purple-600 to-violet-600 hover:from-purple-500 hover:to-violet-500 border border-purple-400/30 shadow-[0_0_24px_rgba(139,92,246,0.35)] hover:shadow-[0_0_32px_rgba(168,85,247,0.55)] transition-all cursor-pointer"
-          >
-            {copy.headerCta}
+            <span>{copy.headerCta}</span>
             <ArrowUpRight className="w-4 h-4" />
-          </a>
+          </Link>
 
           {/* Mobile menu toggle */}
           <button
@@ -312,24 +301,16 @@ export function Header() {
           ))}
 
           <Link
-            href="/schedule"
-            onClick={() => setMobileOpen(false)}
-            className="flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-xl text-sm font-medium glass-card text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-white/15"
+            href="/#contacto"
+            onClick={(e) => {
+              setMobileOpen(false);
+              handleNavClick(e, "/#contacto");
+            }}
+            className="flex items-center justify-center gap-2 w-full mt-2 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-violet-600 shadow-[0_4px_20px_rgba(139,92,246,0.35)]"
           >
-            <Calendar className="w-4 h-4 text-purple-500" />
-            <span>{isEs ? "Agendar videollamada (30 min)" : "Schedule 30-min call"}</span>
-          </Link>
-
-          <a
-            href={CONTACT_INFO.whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => setMobileOpen(false)}
-            className="flex items-center justify-center gap-2 w-full mt-2 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-violet-600 shadow-[0_0_20px_rgba(139,92,246,0.4)]"
-          >
-            {copy.headerCta}
+            <span>{copy.headerCta}</span>
             <ArrowUpRight className="w-4 h-4" />
-          </a>
+          </Link>
         </div>
       )}
       </header>

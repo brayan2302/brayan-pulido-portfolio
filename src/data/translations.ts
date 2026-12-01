@@ -15,9 +15,8 @@ export const UI_COPY = {
       { label: "Servicios", href: "/#servicios" },
       { label: "Sobre mí", href: "/about" },
       { label: "FAQ", href: "/#faq" },
-      { label: "Contacto", href: "/#contacto" },
     ],
-    headerCta: "Contáctame ahora",
+    headerCta: "Hablemos",
     themeLight: "Modo claro",
     themeDark: "Modo oscuro",
     hero: {
@@ -162,9 +161,8 @@ export const UI_COPY = {
       { label: "Services", href: "/#servicios" },
       { label: "About", href: "/about" },
       { label: "FAQ", href: "/#faq" },
-      { label: "Contact", href: "/#contacto" },
     ],
-    headerCta: "Contact me",
+    headerCta: "Let's Talk",
     themeLight: "Light mode",
     themeDark: "Dark mode",
     hero: {

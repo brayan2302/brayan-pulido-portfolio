@@ -72,57 +72,53 @@ export function Hero() {
           <span>{copy.pill}</span>
         </div>
 
-        {/* Social Proof Row */}
-        <div className="flex flex-wrap items-center justify-center gap-3 mb-6">
-          <div className="flex -space-x-2.5">
+        {/* Social Proof Row (clean spacing, crisp contrast, no visual clutter) */}
+        <div className="flex flex-wrap items-center justify-center gap-3.5 mb-7">
+          <div className="flex -space-x-2">
             {CLIENTS_SOCIAL_PROOF.map((client) => (
               <a
                 key={client.name}
                 href={client.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                title={`${client.name} (visitar)`}
+                title={client.name}
                 aria-label={`Visitar sitio de ${client.name}`}
-                className="group relative w-8 h-8 sm:w-9 sm:h-9 rounded-full ring-2 ring-white dark:ring-[#050505] hover:ring-purple-500 bg-white dark:bg-[#111118] flex items-center justify-center shadow-md hover:scale-125 hover:z-20 transition-all duration-200 cursor-pointer"
+                className="group relative w-8 h-8 rounded-full ring-2 ring-[var(--background)] hover:ring-purple-500/80 bg-white dark:bg-[#111118] flex items-center justify-center overflow-hidden hover:-translate-y-0.5 hover:z-20 transition-all duration-200 cursor-pointer"
               >
-                <span className="w-full h-full rounded-full overflow-hidden block">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={client.logo}
-                    alt={client.name}
-                    width={36}
-                    height={36}
-                    className="w-full h-full object-cover group-hover:brightness-105 transition-all"
-                    loading="eager"
-                  />
-                </span>
-                {client.verified && (
-                  <span
-                    title="Verified"
-                    className="absolute -bottom-0.5 -right-0.5 w-4 h-4 rounded-full bg-[#0095F6] border-[1.5px] border-white dark:border-[#050505] flex items-center justify-center shadow-xs"
-                  >
-                    <svg viewBox="0 0 24 24" className="w-2.5 h-2.5 text-white fill-none stroke-current" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                      <polyline points="20 6 9 17 4 12" />
-                    </svg>
-                  </span>
-                )}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={client.logo}
+                  alt={client.name}
+                  width={32}
+                  height={32}
+                  className="w-full h-full object-cover"
+                  loading="eager"
+                />
               </a>
             ))}
           </div>
-          <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
-            {copy.exClients}{" "}
-            <span className="font-medium text-slate-900 dark:text-slate-200">
+          <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 tracking-tight">
+            <span className="text-slate-500 dark:text-slate-400 mr-1.5">
+              {copy.exClients}
+            </span>
+            <span className="font-semibold text-slate-900 dark:text-white">
               {CLIENTS_SOCIAL_PROOF.map((client, idx) => (
                 <React.Fragment key={client.name}>
                   <a
                     href={client.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-slate-900 dark:text-slate-200 hover:text-purple-600 dark:hover:text-purple-400 underline decoration-slate-300 dark:decoration-white/20 hover:decoration-purple-500 transition-colors cursor-pointer"
+                    className="hover:text-purple-600 dark:hover:text-purple-400 hover:underline underline-offset-4 transition-colors cursor-pointer"
                   >
                     {client.name}
                   </a>
-                  {idx < CLIENTS_SOCIAL_PROOF.length - 1 ? ", " : ""}
+                  {idx < CLIENTS_SOCIAL_PROOF.length - 1 ? (
+                    <span className="text-slate-400 dark:text-slate-500 font-normal mx-1.5">
+                      &middot;
+                    </span>
+                  ) : (
+                    ""
+                  )}
                 </React.Fragment>
               ))}
             </span>
@@ -156,24 +152,29 @@ export function Hero() {
           {copy.subtitleBody}
         </p>
 
-        {/* Metrics Row */}
-        <div className="mt-7 flex flex-wrap items-center justify-center gap-3 sm:gap-5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+        {/* Metrics Row (pill-free high-contrast spec strip) */}
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-2.5 text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-100">
           {metrics.map((metric, idx) => (
-            <div
-              key={metric.label}
-              className="flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-card border border-slate-200 dark:border-white/10"
-            >
-              {idx === 0 && (
-                <Clock className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
+            <React.Fragment key={metric.label}>
+              <div className="inline-flex items-center gap-2 tracking-tight">
+                {idx === 0 && (
+                  <Clock className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0" />
+                )}
+                {idx === 1 && (
+                  <Zap className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0" />
+                )}
+                {idx === 2 && (
+                  <Globe className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0" />
+                )}
+                <span>{metric.label}</span>
+              </div>
+              {idx < metrics.length - 1 && (
+                <span
+                  aria-hidden="true"
+                  className="hidden sm:inline-block h-3.5 w-px bg-slate-300 dark:bg-white/15"
+                />
               )}
-              {idx === 1 && (
-                <Zap className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
-              )}
-              {idx === 2 && (
-                <Globe className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
-              )}
-              <span>{metric.label}</span>
-            </div>
+            </React.Fragment>
           ))}
         </div>
 
