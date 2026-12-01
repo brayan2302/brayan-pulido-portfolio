@@ -71,22 +71,22 @@ export function Header() {
     <div className="fixed top-0 inset-x-0 z-50 flex flex-col">
       <PromoBanner />
       <header
-        className={`w-full transition-all duration-300 ${
-          scrolled
-            ? "py-3 bg-white/85 dark:bg-[#050505]/85 backdrop-blur-xl border-b border-slate-200 dark:border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.06)] dark:shadow-[0_4px_30px_rgba(0,0,0,0.5)]"
-            : "py-4 bg-transparent"
-        }`}
+        className={`w-full transition-all duration-300 ${scrolled
+          ? "py-3 bg-white/85 dark:bg-[#050505]/85 backdrop-blur-xl border-b border-slate-200 dark:border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.06)] dark:shadow-[0_4px_30px_rgba(0,0,0,0.5)]"
+          : "py-4 bg-transparent"
+          }`}
       >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
         {/* Left: Profile Photo Logo */}
         <Link
           href="/"
+          aria-label={isEs ? "Ir al inicio - Brayan Pulido" : "Go to home - Brayan Pulido"}
           className="flex items-center gap-2 sm:gap-2.5 group focus:outline-none min-w-0 shrink"
         >
           <span className="w-8 h-8 sm:w-9 sm:h-9 rounded-full overflow-hidden ring-2 ring-purple-500/40 shadow-[0_0_20px_rgba(168,85,247,0.3)] group-hover:scale-105 transition-transform shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/brayan-avatar.jpg"
+              src="https://ik.imagekit.io/ns9uknww8b/1778203029773.png"
               alt="Brayan Pulido"
               width={36}
               height={36}
@@ -98,221 +98,224 @@ export function Header() {
           </span>
         </Link>
 
-        {/* Center: Navigation Links (Desktop) */}
-        <nav className="hidden lg:flex items-center gap-1 px-2 py-1.5 rounded-full glass-card">
-          {copy.nav.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              onClick={(e) => handleNavClick(e, item.href)}
-              className="px-4 py-1.5 text-sm text-slate-600 hover:text-slate-950 dark:text-slate-300 dark:hover:text-white rounded-full hover:bg-slate-900/[0.05] dark:hover:bg-white/[0.06] transition-colors"
-            >
-              {item.label}
-            </a>
-          ))}
-        </nav>
+          {/* Center: Navigation Links (Desktop) */}
+          <nav className="hidden lg:flex items-center gap-1 px-2 py-1.5 rounded-full glass-card">
+            {copy.nav.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                onClick={(e) => handleNavClick(e, item.href)}
+                className="px-4 py-1.5 text-sm text-slate-600 hover:text-slate-950 dark:text-slate-300 dark:hover:text-white rounded-full hover:bg-slate-900/[0.05] dark:hover:bg-white/[0.06] transition-colors"
+              >
+                {item.label}
+              </a>
+            ))}
+          </nav>
 
-        {/* Right: Language Submenu + Theme Submenu + Schedule + CTA */}
-        <div className="flex items-center gap-2">
-          {/* Language Submenu Dropdown */}
-          <div ref={langMenuRef} className="relative">
+          {/* Right: Language Submenu + Theme Submenu + Schedule + CTA */}
+          <div className="flex items-center gap-2">
+            {/* Language Submenu Dropdown */}
+            <div ref={langMenuRef} className="relative">
+              <button
+                type="button"
+                onClick={() => {
+                  setLangMenuOpen((prev) => !prev);
+                  setThemeMenuOpen(false);
+                }}
+                aria-expanded={langMenuOpen}
+                aria-label={isEs ? "Seleccionar idioma" : "Select language"}
+                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-full glass-card text-xs font-semibold text-slate-700 hover:text-slate-950 dark:text-slate-200 dark:hover:text-white hover:border-purple-400/40 transition-colors cursor-pointer"
+              >
+                <CircleFlag countryCode={isEs ? "es" : "us"} size={16} />
+                <span>{isEs ? "ES" : "EN"}</span>
+                <ChevronDown
+                  className={`w-3 h-3 text-slate-400 transition-transform duration-200 ${langMenuOpen ? "rotate-180" : ""
+                    }`}
+                />
+              </button>
+
+              <AnimatePresence>
+                {langMenuOpen && (
+                  <motion.div
+                    initial={{ opacity: 0, y: 6, scale: 0.96 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    exit={{ opacity: 0, y: 6, scale: 0.96 }}
+                    transition={{ duration: 0.15 }}
+                    className="absolute right-0 mt-2 w-40 rounded-2xl p-1.5 bg-white/95 dark:bg-[#0e0e14]/95 backdrop-blur-xl border border-slate-200 dark:border-white/15 shadow-2xl z-50"
+                  >
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setLang("es");
+                        setLangMenuOpen(false);
+                      }}
+                      className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${isEs
+                        ? "bg-purple-500/15 text-purple-700 dark:text-purple-300"
+                        : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/[0.06]"
+                        }`}
+                    >
+                      <span className="flex items-center gap-2">
+                        <CircleFlag countryCode="es" size={16} />
+                        <span>Español</span>
+                      </span>
+                      {isEs && <Check className="w-3.5 h-3.5 text-purple-500" />}
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setLang("en");
+                        setLangMenuOpen(false);
+                      }}
+                      className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${!isEs
+                        ? "bg-purple-500/15 text-purple-700 dark:text-purple-300"
+                        : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/[0.06]"
+                        }`}
+                    >
+                      <span className="flex items-center gap-2">
+                        <CircleFlag countryCode="us" size={16} />
+                        <span>English</span>
+                      </span>
+                      {!isEs && <Check className="w-3.5 h-3.5 text-purple-500" />}
+                    </button>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+
+            {/* Theme Submenu Dropdown */}
+            <div ref={themeMenuRef} className="relative">
+              <button
+                type="button"
+                onClick={() => {
+                  setThemeMenuOpen((prev) => !prev);
+                  setLangMenuOpen(false);
+                }}
+                aria-expanded={themeMenuOpen}
+                aria-label={isEs ? "Seleccionar tema" : "Select theme"}
+                className="inline-flex items-center gap-1 p-2.5 rounded-full glass-card text-slate-700 hover:text-slate-950 dark:text-slate-200 dark:hover:text-white hover:border-purple-400/40 transition-colors cursor-pointer"
+              >
+                {theme === "dark" ? (
+                  <Moon className="w-4 h-4 text-purple-400" />
+                ) : (
+                  <Sun className="w-4 h-4 text-amber-500" />
+                )}
+                <ChevronDown
+                  className={`w-3 h-3 text-slate-400 transition-transform duration-200 ${themeMenuOpen ? "rotate-180" : ""
+                    }`}
+                />
+              </button>
+
+              <AnimatePresence>
+                {themeMenuOpen && (
+                  <motion.div
+                    initial={{ opacity: 0, y: 6, scale: 0.96 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    exit={{ opacity: 0, y: 6, scale: 0.96 }}
+                    transition={{ duration: 0.15 }}
+                    className="absolute right-0 mt-2 w-40 rounded-2xl p-1.5 bg-white/95 dark:bg-[#0e0e14]/95 backdrop-blur-xl border border-slate-200 dark:border-white/15 shadow-2xl z-50"
+                  >
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setTheme("light");
+                        setThemeMenuOpen(false);
+                      }}
+                      className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${theme === "light"
+                        ? "bg-purple-500/15 text-purple-700 dark:text-purple-300"
+                        : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/[0.06]"
+                        }`}
+                    >
+                      <span className="flex items-center gap-2">
+                        <Sun className="w-3.5 h-3.5 text-amber-500" />
+                        <span>{copy.themeLight}</span>
+                      </span>
+                      {theme === "light" && <Check className="w-3.5 h-3.5 text-purple-500" />}
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setTheme("dark");
+                        setThemeMenuOpen(false);
+                      }}
+                      className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${theme === "dark"
+                        ? "bg-purple-500/15 text-purple-700 dark:text-purple-300"
+                        : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/[0.06]"
+                        }`}
+                    >
+                      <span className="flex items-center gap-2">
+                        <Moon className="w-3.5 h-3.5 text-purple-400" />
+                        <span>{copy.themeDark}</span>
+                      </span>
+                      {theme === "dark" && <Check className="w-3.5 h-3.5 text-purple-500" />}
+                    </button>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+
+            {/* Unified High-Impact Primary CTA */}
+            <Link
+              href="/#contacto"
+              onClick={(e) => handleNavClick(e, "/#contacto")}
+              className="hidden sm:inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-violet-600 hover:from-purple-500 hover:to-violet-500 border border-purple-400/30 shadow-[0_6px_22px_rgba(139,92,246,0.32)] hover:shadow-[0_8px_28px_rgba(168,85,247,0.5)] hover:-translate-y-0.5 active:translate-y-0 transition-all cursor-pointer"
+            >
+              <span>{copy.headerCta}</span>
+              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+
+            {/* Mobile menu toggle */}
             <button
               type="button"
-              onClick={() => {
-                setLangMenuOpen((prev) => !prev);
-                setThemeMenuOpen(false);
-              }}
-              aria-expanded={langMenuOpen}
-              aria-label={isEs ? "Seleccionar idioma" : "Select language"}
-              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-full glass-card text-xs font-semibold text-slate-700 hover:text-slate-950 dark:text-slate-200 dark:hover:text-white hover:border-purple-400/40 transition-colors cursor-pointer"
+              aria-expanded={mobileOpen}
+              aria-label={
+                mobileOpen
+                  ? isEs
+                    ? "Cerrar menú de navegación"
+                    : "Close navigation menu"
+                  : isEs
+                  ? "Abrir menú de navegación"
+                  : "Open navigation menu"
+              }
+              onClick={() => setMobileOpen((prev) => !prev)}
+              className="lg:hidden p-2.5 rounded-xl glass-card text-slate-700 dark:text-slate-200 hover:text-slate-950 dark:hover:text-white cursor-pointer"
             >
-              <CircleFlag countryCode={isEs ? "es" : "us"} size={16} />
-              <span>{isEs ? "ES" : "EN"}</span>
-              <ChevronDown
-                className={`w-3 h-3 text-slate-400 transition-transform duration-200 ${
-                  langMenuOpen ? "rotate-180" : ""
-                }`}
-              />
+              {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
-
-            <AnimatePresence>
-              {langMenuOpen && (
-                <motion.div
-                  initial={{ opacity: 0, y: 6, scale: 0.96 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  exit={{ opacity: 0, y: 6, scale: 0.96 }}
-                  transition={{ duration: 0.15 }}
-                  className="absolute right-0 mt-2 w-40 rounded-2xl p-1.5 bg-white/95 dark:bg-[#0e0e14]/95 backdrop-blur-xl border border-slate-200 dark:border-white/15 shadow-2xl z-50"
-                >
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setLang("es");
-                      setLangMenuOpen(false);
-                    }}
-                    className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${
-                      isEs
-                        ? "bg-purple-500/15 text-purple-700 dark:text-purple-300"
-                        : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/[0.06]"
-                    }`}
-                  >
-                    <span className="flex items-center gap-2">
-                      <CircleFlag countryCode="es" size={16} />
-                      <span>Español</span>
-                    </span>
-                    {isEs && <Check className="w-3.5 h-3.5 text-purple-500" />}
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setLang("en");
-                      setLangMenuOpen(false);
-                    }}
-                    className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${
-                      !isEs
-                        ? "bg-purple-500/15 text-purple-700 dark:text-purple-300"
-                        : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/[0.06]"
-                    }`}
-                  >
-                    <span className="flex items-center gap-2">
-                      <CircleFlag countryCode="us" size={16} />
-                      <span>English</span>
-                    </span>
-                    {!isEs && <Check className="w-3.5 h-3.5 text-purple-500" />}
-                  </button>
-                </motion.div>
-              )}
-            </AnimatePresence>
           </div>
-
-          {/* Theme Submenu Dropdown */}
-          <div ref={themeMenuRef} className="relative">
-            <button
-              type="button"
-              onClick={() => {
-                setThemeMenuOpen((prev) => !prev);
-                setLangMenuOpen(false);
-              }}
-              aria-expanded={themeMenuOpen}
-              aria-label={isEs ? "Seleccionar tema" : "Select theme"}
-              className="inline-flex items-center gap-1 p-2.5 rounded-full glass-card text-slate-700 hover:text-slate-950 dark:text-slate-200 dark:hover:text-white hover:border-purple-400/40 transition-colors cursor-pointer"
-            >
-              {theme === "dark" ? (
-                <Moon className="w-4 h-4 text-purple-400" />
-              ) : (
-                <Sun className="w-4 h-4 text-amber-500" />
-              )}
-              <ChevronDown
-                className={`w-3 h-3 text-slate-400 transition-transform duration-200 ${
-                  themeMenuOpen ? "rotate-180" : ""
-                }`}
-              />
-            </button>
-
-            <AnimatePresence>
-              {themeMenuOpen && (
-                <motion.div
-                  initial={{ opacity: 0, y: 6, scale: 0.96 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  exit={{ opacity: 0, y: 6, scale: 0.96 }}
-                  transition={{ duration: 0.15 }}
-                  className="absolute right-0 mt-2 w-40 rounded-2xl p-1.5 bg-white/95 dark:bg-[#0e0e14]/95 backdrop-blur-xl border border-slate-200 dark:border-white/15 shadow-2xl z-50"
-                >
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setTheme("light");
-                      setThemeMenuOpen(false);
-                    }}
-                    className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${
-                      theme === "light"
-                        ? "bg-purple-500/15 text-purple-700 dark:text-purple-300"
-                        : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/[0.06]"
-                    }`}
-                  >
-                    <span className="flex items-center gap-2">
-                      <Sun className="w-3.5 h-3.5 text-amber-500" />
-                      <span>{copy.themeLight}</span>
-                    </span>
-                    {theme === "light" && <Check className="w-3.5 h-3.5 text-purple-500" />}
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setTheme("dark");
-                      setThemeMenuOpen(false);
-                    }}
-                    className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${
-                      theme === "dark"
-                        ? "bg-purple-500/15 text-purple-700 dark:text-purple-300"
-                        : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/[0.06]"
-                    }`}
-                  >
-                    <span className="flex items-center gap-2">
-                      <Moon className="w-3.5 h-3.5 text-purple-400" />
-                      <span>{copy.themeDark}</span>
-                    </span>
-                    {theme === "dark" && <Check className="w-3.5 h-3.5 text-purple-500" />}
-                  </button>
-                </motion.div>
-              )}
-            </AnimatePresence>
-          </div>
-
-          {/* Unified High-Impact Primary CTA */}
-          <Link
-            href="/#contacto"
-            onClick={(e) => handleNavClick(e, "/#contacto")}
-            className="hidden sm:inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-violet-600 hover:from-purple-500 hover:to-violet-500 border border-purple-400/30 shadow-[0_6px_22px_rgba(139,92,246,0.32)] hover:shadow-[0_8px_28px_rgba(168,85,247,0.5)] hover:-translate-y-0.5 active:translate-y-0 transition-all cursor-pointer"
-          >
-            <span>{copy.headerCta}</span>
-            <ArrowUpRight className="w-4 h-4" />
-          </Link>
-
-          {/* Mobile menu toggle */}
-          <button
-            type="button"
-            aria-label="Abrir menú"
-            onClick={() => setMobileOpen((prev) => !prev)}
-            className="lg:hidden p-2.5 rounded-xl glass-card text-slate-700 dark:text-slate-200 hover:text-slate-950 dark:hover:text-white cursor-pointer"
-          >
-            {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-          </button>
         </div>
-      </div>
 
-      {/* Mobile Drawer */}
-      {mobileOpen && (
-        <div className="lg:hidden mt-3 mx-4 p-4 rounded-2xl glass-card border border-slate-200 dark:border-white/10 bg-white/95 dark:bg-[#0a0a0a]/95 space-y-2 shadow-xl">
-          {copy.nav.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
+        {/* Mobile Drawer */}
+        {mobileOpen && (
+          <div className="lg:hidden mt-3 mx-4 p-4 rounded-2xl glass-card border border-slate-200 dark:border-white/10 bg-white/95 dark:bg-[#0a0a0a]/95 space-y-2 shadow-xl">
+            {copy.nav.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                onClick={(e) => {
+                  setMobileOpen(false);
+                  handleNavClick(e, item.href);
+                }}
+                className="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:text-slate-950 dark:text-slate-200 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/[0.06] transition-colors"
+              >
+                {item.label}
+              </a>
+            ))}
+
+            <Link
+              href="/#contacto"
               onClick={(e) => {
                 setMobileOpen(false);
-                handleNavClick(e, item.href);
+                handleNavClick(e, "/#contacto");
               }}
-              className="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:text-slate-950 dark:text-slate-200 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/[0.06] transition-colors"
+              className="flex items-center justify-center gap-2 w-full mt-2 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-violet-600 shadow-[0_4px_20px_rgba(139,92,246,0.35)]"
             >
-              {item.label}
-            </a>
-          ))}
-
-          <Link
-            href="/#contacto"
-            onClick={(e) => {
-              setMobileOpen(false);
-              handleNavClick(e, "/#contacto");
-            }}
-            className="flex items-center justify-center gap-2 w-full mt-2 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-violet-600 shadow-[0_4px_20px_rgba(139,92,246,0.35)]"
-          >
-            <span>{copy.headerCta}</span>
-            <ArrowUpRight className="w-4 h-4" />
-          </Link>
-        </div>
-      )}
+              <span>{copy.headerCta}</span>
+              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </div>
+        )}
       </header>
     </div>
   );

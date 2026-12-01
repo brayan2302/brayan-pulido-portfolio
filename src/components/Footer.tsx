@@ -81,7 +81,8 @@ export function Footer() {
               href={CONTACT_INFO.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="GitHub"
+              aria-label={isEs ? "Perfil de GitHub de Brayan Pulido" : "Brayan Pulido GitHub profile"}
+              title="GitHub"
               className="text-slate-500 hover:text-slate-950 dark:text-slate-400 dark:hover:text-white transition-colors cursor-pointer"
             >
               <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current" aria-hidden="true">
@@ -92,7 +93,8 @@ export function Footer() {
               href={CONTACT_INFO.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="LinkedIn"
+              aria-label={isEs ? "Perfil de LinkedIn de Brayan Pulido" : "Brayan Pulido LinkedIn profile"}
+              title="LinkedIn"
               className="text-slate-500 hover:text-slate-950 dark:text-slate-400 dark:hover:text-white transition-colors cursor-pointer"
             >
               <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current" aria-hidden="true">
@@ -103,17 +105,19 @@ export function Footer() {
               href={CONTACT_INFO.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="WhatsApp"
+              aria-label={isEs ? "Escribir por WhatsApp a Brayan Pulido" : "Message Brayan Pulido on WhatsApp"}
+              title="WhatsApp"
               className="text-slate-500 hover:text-emerald-600 dark:text-slate-400 dark:hover:text-emerald-400 transition-colors cursor-pointer"
             >
-              <MessageSquare className="w-4 h-4" />
+              <MessageSquare className="w-4 h-4" aria-hidden="true" />
             </a>
             <a
               href={`mailto:${CONTACT_INFO.email}`}
-              aria-label="Email"
+              aria-label={isEs ? `Enviar correo a ${CONTACT_INFO.email}` : `Send email to ${CONTACT_INFO.email}`}
+              title={CONTACT_INFO.email}
               className="text-slate-500 hover:text-purple-600 dark:text-slate-400 dark:hover:text-purple-400 transition-colors cursor-pointer"
             >
-              <Mail className="w-4 h-4" />
+              <Mail className="w-4 h-4" aria-hidden="true" />
             </a>
           </div>
 

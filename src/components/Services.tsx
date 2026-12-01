@@ -85,10 +85,15 @@ export function Services() {
 
                 <a
                   href="#contacto"
-                  aria-label={service.title}
+                  aria-label={
+                    lang === "es"
+                      ? `Cotizar servicio de ${service.title}`
+                      : `Inquire about ${service.title}`
+                  }
+                  title={service.title}
                   className="shrink-0 w-9 h-9 rounded-full bg-slate-900/[0.04] dark:bg-white/[0.04] border border-slate-200 dark:border-white/10 flex items-center justify-center text-slate-600 dark:text-slate-300 group-hover:text-purple-700 dark:group-hover:text-white group-hover:bg-purple-500/15 dark:group-hover:bg-purple-600/30 group-hover:border-purple-400/40 transition-all cursor-pointer"
                 >
-                  <ArrowUpRight className="w-4 h-4" />
+                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                 </a>
               </div>
             </article>

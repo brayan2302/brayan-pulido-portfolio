@@ -256,16 +256,18 @@ export function Contact() {
               <div className="mt-7 pt-6 border-t border-slate-200 dark:border-white/10 flex flex-wrap items-center gap-4 text-sm text-slate-600 dark:text-slate-300">
                 <a
                   href={`mailto:${CONTACT_INFO.email}`}
+                  aria-label={`${copy.sendEmail}: ${CONTACT_INFO.email}`}
                   className="inline-flex items-center gap-1.5 hover:text-slate-950 dark:hover:text-white transition-colors cursor-pointer"
                 >
-                  <Mail className="w-4 h-4 text-purple-600 dark:text-purple-400" />
+                  <Mail className="w-4 h-4 text-purple-600 dark:text-purple-400" aria-hidden="true" />
                   {copy.sendEmail}
                 </a>
-                <span className="text-slate-300 dark:text-white/20">•</span>
+                <span className="text-slate-300 dark:text-white/20" aria-hidden="true">•</span>
                 <a
                   href={CONTACT_INFO.linkedinUrl}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label={lang === "es" ? "Perfil de LinkedIn de Brayan Pulido" : "Brayan Pulido LinkedIn profile"}
                   className="inline-flex items-center gap-1.5 hover:text-slate-950 dark:hover:text-white transition-colors cursor-pointer"
                 >
                   <svg
@@ -289,6 +291,7 @@ export function Contact() {
                   href={CONTACT_INFO.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label={lang === "es" ? "Perfil de GitHub de Brayan Pulido" : "Brayan Pulido GitHub profile"}
                   className="inline-flex items-center gap-1.5 hover:text-slate-950 dark:hover:text-white transition-colors cursor-pointer"
                 >
                   <svg
@@ -321,10 +324,15 @@ export function Contact() {
                       href={platform.url}
                       target="_blank"
                       rel="noopener noreferrer"
+                      aria-label={
+                        lang === "es"
+                          ? `Perfil de Brayan Pulido en ${platform.name}`
+                          : `Brayan Pulido profile on ${platform.name}`
+                      }
                       className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-mono bg-slate-900/[0.04] dark:bg-white/[0.05] hover:bg-purple-500/15 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-white/10 hover:border-purple-400/40 transition-colors cursor-pointer"
                     >
                       <span>{platform.name}</span>
-                      <ArrowUpRight className="w-3 h-3 text-purple-600 dark:text-purple-400" />
+                      <ArrowUpRight className="w-3 h-3 text-purple-600 dark:text-purple-400" aria-hidden="true" />
                     </a>
                   ))}
                 </div>

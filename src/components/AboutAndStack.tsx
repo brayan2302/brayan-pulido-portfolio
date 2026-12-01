@@ -80,7 +80,7 @@ export function AboutAndStack() {
                 <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full overflow-hidden border-2 border-emerald-500/70 bg-slate-200 dark:bg-slate-800 shadow-md">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src="/brayan-avatar.jpg"
+                    src="https://ik.imagekit.io/ns9uknww8b/1778203029773.png"
                     alt="Brayan Pulido"
                     width={80}
                     height={80}

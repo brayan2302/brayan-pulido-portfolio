@@ -1,14 +1,12 @@
 "use client";
 
-import React, { useState, useRef } from "react";
+import React from "react";
 import {
   ArrowRight,
   MessageSquare,
   Globe,
   Clock,
   Zap,
-  Play,
-  Video,
 } from "lucide-react";
 import { CLIENTS_SOCIAL_PROOF } from "@/data/portfolio";
 import { usePreferences } from "@/context/PreferencesContext";
@@ -18,21 +16,10 @@ import { TextReveal } from "./TextReveal";
 import ColorBends from "./ColorBends";
 
 export function Hero() {
-  const [videoMissing, setVideoMissing] = useState(false);
-  const [isPlaying, setIsPlaying] = useState(false);
-  const videoRef = useRef<HTMLVideoElement>(null);
   const { lang } = usePreferences();
   const isEs = lang === "es";
   const copy = UI_COPY[lang].hero;
   const metrics = getHeroMetrics(lang);
-
-  const handlePlayClick = () => {
-    if (videoRef.current && !videoMissing) {
-      videoRef.current.muted = false;
-      videoRef.current.play().catch(() => {});
-      setIsPlaying(true);
-    }
-  };
 
   return (
     <section className="relative pt-32 pb-20 sm:pt-36 sm:pb-28 overflow-hidden">
@@ -82,7 +69,7 @@ export function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 title={client.name}
-                aria-label={`Visitar sitio de ${client.name}`}
+                aria-label={isEs ? `Visitar sitio de ${client.name}` : `Visit ${client.name} website`}
                 className="group relative w-8 h-8 rounded-full ring-2 ring-[var(--background)] hover:ring-purple-500/80 bg-white dark:bg-[#111118] flex items-center justify-center overflow-hidden hover:-translate-y-0.5 hover:z-20 transition-all duration-200 cursor-pointer"
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -195,110 +182,6 @@ export function Hero() {
             <MessageSquare className="w-4 h-4 text-purple-600 dark:text-purple-400" />
             {copy.ctaSecondary}
           </a>
-        </div>
-
-        {/* Intro Video Section Container */}
-        <div className="relative w-full max-w-4xl mt-14">
-          <div
-            aria-hidden="true"
-            className="absolute -inset-2 rounded-3xl bg-gradient-to-r from-purple-600/25 via-violet-600/15 to-indigo-600/25 blur-2xl opacity-70"
-          />
-
-          <div className="relative rounded-2xl overflow-hidden border border-slate-800/80 dark:border-white/15 bg-[#09090d]/95 backdrop-blur-2xl shadow-2xl text-left">
-            {/* macOS Window Bar */}
-            <div className="flex items-center justify-between gap-2 px-4 py-3 border-b border-white/10 bg-white/[0.02]">
-              <div className="flex items-center gap-2">
-                <span className="w-3 h-3 rounded-full bg-rose-500/80" />
-                <span className="w-3 h-3 rounded-full bg-amber-400/80" />
-                <span className="w-3 h-3 rounded-full bg-emerald-400/80" />
-              </div>
-
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg text-xs bg-purple-500/20 text-purple-200 border border-purple-500/30 font-mono">
-                <Video className="w-3.5 h-3.5 text-purple-300" />
-                <span>
-                  {isEs ? "intro-brayan-pulido.mp4" : "meet-brayan-intro.mp4"}
-                </span>
-              </div>
-
-              <span className="text-[11px] font-mono text-slate-400 hidden sm:inline">
-                {isEs ? "Demo · Video final pronto" : "Demo · Final video soon"}
-              </span>
-            </div>
-
-            {/* 16:9 Video Stage */}
-            <div className="relative aspect-video w-full bg-gradient-to-br from-[#0e0e16] via-[#131322] to-[#09090d] flex items-center justify-center overflow-hidden">
-              {!videoMissing ? (
-                <>
-                  <video
-                    ref={videoRef}
-                    src="https://ik.imagekit.io/ns9uknww8b/sample-video.mp4"
-                    poster="/brayan-avatar.jpg"
-                    autoPlay
-                    loop
-                    muted={!isPlaying}
-                    controls={isPlaying}
-                    playsInline
-                    preload="metadata"
-                    onError={() => setVideoMissing(true)}
-                    className="w-full h-full object-cover"
-                  />
-
-                  {!isPlaying && (
-                    <button
-                      type="button"
-                      onClick={handlePlayClick}
-                      aria-label={isEs ? "Reproducir video de presentación" : "Play intro video"}
-                      className="group absolute inset-0 flex flex-col items-center justify-center gap-4 bg-black/45 hover:bg-black/35 transition-colors cursor-pointer"
-                    >
-                      <span className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-purple-600 to-indigo-600 flex items-center justify-center shadow-[0_0_40px_rgba(168,85,247,0.65)] group-hover:scale-110 transition-transform">
-                        <Play className="w-7 h-7 sm:w-8 sm:h-8 text-white fill-white ml-1" />
-                      </span>
-                      <span className="px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-white bg-black/60 border border-white/15 backdrop-blur-md">
-                        {isEs
-                          ? "Ver presentación de Brayan Pulido"
-                          : "Watch Brayan Pulido's Intro"}
-                      </span>
-                      <span className="text-[11px] font-mono text-slate-300/90 bg-black/50 px-3 py-1 rounded-full border border-white/10">
-                        {isEs
-                          ? "Video demo por ahora · Video final en producción (pronto)"
-                          : "Demo video for now · Final intro in production (coming soon)"}
-                      </span>
-                    </button>
-                  )}
-                </>
-              ) : (
-                <div className="flex flex-col items-center justify-center text-center px-6 py-10 space-y-4">
-                  <div className="relative">
-                    <div className="w-20 h-20 rounded-full overflow-hidden border-2 border-purple-500/60 shadow-lg">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src="/brayan-avatar.jpg"
-                        alt="Brayan Pulido"
-                        width={80}
-                        height={80}
-                        className="w-full h-full object-cover"
-                      />
-                    </div>
-                    <span className="absolute -bottom-1 -right-1 w-8 h-8 rounded-full bg-purple-600 flex items-center justify-center border-2 border-[#09090d] shadow-md">
-                      <Play className="w-3.5 h-3.5 text-white fill-white ml-0.5" />
-                    </span>
-                  </div>
-                  <div className="space-y-1.5 max-w-md">
-                    <p className="text-base sm:text-lg font-semibold text-white">
-                      {isEs
-                        ? "Video de Presentación (Próximamente)"
-                        : "Intro Video (Coming Soon)"}
-                    </p>
-                    <p className="text-xs sm:text-sm text-slate-400">
-                      {isEs
-                        ? "Sube tu video como public/intro-video.mp4 y se reproducirá aquí automáticamente."
-                        : "Drop your video as public/intro-video.mp4 and it will play here automatically."}
-                    </p>
-                  </div>
-                </div>
-              )}
-            </div>
-          </div>
         </div>
       </div>
     </section>

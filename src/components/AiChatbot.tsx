@@ -171,7 +171,7 @@ export function AiChatbot() {
                 <div className="relative w-9 h-9 rounded-full shadow-[0_0_16px_rgba(139,92,246,0.35)] shrink-0 ring-2 ring-purple-500/35">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src="https://media.licdn.com/dms/image/v2/D4E03AQH6BCzDrTr0zA/profile-displayphoto-crop_800_800/B4EZ4FKOr5HQAI-/0/1778203029773?e=1796860800&v=beta&t=ha_E1Np4h279BtpFR5xNriUsx6eta1ZvjDR0KJ84794"
+                    src="https://ik.imagekit.io/ns9uknww8b/1778203029773.png"
                     alt="Brayan Pulido"
                     width={36}
                     height={36}
@@ -467,6 +467,7 @@ export function AiChatbot() {
                     setPasted(true);
                     setTimeout(() => setPasted(false), 850);
                   }}
+                  aria-label={copy.placeholder}
                   placeholder={copy.placeholder}
                   className={`flex-1 min-w-0 bg-white dark:bg-white/[0.05] border rounded-xl px-3 py-2 text-xs sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-purple-500 transition-all ${pasted
                     ? "border-purple-500 ring-2 ring-purple-500/35"
