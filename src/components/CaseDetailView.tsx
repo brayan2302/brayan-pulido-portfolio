@@ -34,7 +34,7 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
           <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
             <Link
               href={`/${lang}#trabajos`}
-              className="inline-flex items-center gap-1.5 hover:text-purple-600 dark:hover:text-purple-400 transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 hover:text-[#0077b6] dark:hover:text-[#90e0ef] transition-colors cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" aria-hidden="true" />
               <span>{isEs ? "Volver a proyectos" : "Back to projects"}</span>
@@ -61,7 +61,7 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-violet-600 hover:from-purple-500 hover:to-indigo-500 shadow-[0_4px_18px_rgba(139,92,246,0.35)] transition-all cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#0077b6] to-[#00b4d8] hover:from-[#0077b6] hover:to-[#90e0ef] shadow-[0_4px_18px_rgba(0,119,182,0.35)] transition-all cursor-pointer"
               >
                 <span>{isEs ? "Demo en vivo" : "Live Demo"}</span>
                 <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -72,7 +72,7 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
                   href={project.repoUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold text-slate-900 dark:text-white bg-white dark:bg-white/[0.04] border border-slate-300 dark:border-white/15 hover:border-purple-400 transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold text-slate-900 dark:text-white bg-white dark:bg-white/[0.04] border border-slate-300 dark:border-white/15 hover:border-[#00b4d8] transition-colors cursor-pointer"
                 >
                   <span>GitHub Repo</span>
                   <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -99,7 +99,7 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
             <div className="p-6 rounded-2xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200 dark:border-white/10 grid grid-cols-2 sm:grid-cols-4 gap-5">
               {project.metrics.map((metric) => (
                 <div key={metric.label}>
-                  <p className="text-2xl sm:text-3xl font-bold text-purple-600 dark:text-purple-400">
+                  <p className="text-2xl sm:text-3xl font-bold text-[#0077b6] dark:text-[#00b4d8]">
                     {metric.value}
                   </p>
                   <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
@@ -122,7 +122,7 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
                   className="flex items-start gap-2.5 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed"
                 >
                   <ArrowRight
-                    className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0 mt-1.5"
+                    className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0 mt-1.5"
                     aria-hidden="true"
                   />
                   <span>

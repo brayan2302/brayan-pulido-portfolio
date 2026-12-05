@@ -29,7 +29,7 @@ export function CalendlyWidget({
   if (!mounted) {
     return (
       <div className="w-full h-[620px] rounded-xl flex flex-col items-center justify-center gap-3 bg-slate-50/50 dark:bg-white/[0.02] border border-slate-200 dark:border-white/10">
-        <Loader2 className="w-6 h-6 animate-spin text-purple-600 dark:text-purple-400" />
+        <Loader2 className="w-6 h-6 animate-spin text-[#0077b6] dark:text-[#00b4d8]" />
         <span className="text-xs font-mono text-slate-500 dark:text-slate-400">
           Cargando Calendly...
         </span>
@@ -51,7 +51,7 @@ export function CalendlyWidget({
           backgroundColor: isDark ? "09090d" : "ffffff",
           hideEventTypeDetails: false,
           hideLandingPageDetails: false,
-          primaryColor: "8b5cf6",
+          primaryColor: "0077b6",
           textColor: isDark ? "f8fafc" : "0f172a",
         }}
       />

@@ -243,7 +243,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className="min-h-full flex flex-col bg-[var(--background)] text-[var(--foreground)] selection:bg-purple-500/30 selection:text-white antialiased"
+        className="min-h-full flex flex-col bg-[var(--background)] text-[var(--foreground)] selection:bg-[#00b4d8]/30 selection:text-white antialiased"
         suppressHydrationWarning
       >
         <PreferencesProvider>

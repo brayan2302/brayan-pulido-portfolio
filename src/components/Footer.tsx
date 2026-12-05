@@ -16,13 +16,13 @@ export function Footer() {
   return (
     <footer className="relative border-t border-slate-200 dark:border-white/10 bg-[#f8fafc] dark:bg-[#09090d] text-slate-700 dark:text-slate-300 pt-10 pb-8 overflow-hidden">
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 space-y-8">
-        {/* Centerpiece: Interactive <MicroSlats /> Canvas Field (React Bits) */}
-        <div className="relative w-full h-[300px] sm:h-[360px] rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-[#050508] shadow-2xl">
+        {/* Centerpiece: Interactive <MicroSlats /> Canvas Field */}
+        <div className="relative w-full h-[300px] sm:h-[360px] rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-[#030414] shadow-2xl">
           <MicroSlats
             preset="swell"
-            color="#A855F7"
-            glintColor="#ffffff"
-            backgroundColor={theme === "dark" ? "#08080c" : "#0b0b12"}
+            color="#00b4d8"
+            glintColor="#caf0f8"
+            backgroundColor={theme === "dark" ? "#030414" : "#03045e"}
             slatWidth={10}
             slatHeight={25}
             gap={3}
@@ -115,7 +115,7 @@ export function Footer() {
               href={`mailto:${CONTACT_INFO.email}`}
               aria-label={isEs ? `Enviar correo a ${CONTACT_INFO.email}` : `Send email to ${CONTACT_INFO.email}`}
               title={CONTACT_INFO.email}
-              className="text-slate-500 hover:text-purple-600 dark:text-slate-400 dark:hover:text-purple-400 transition-colors cursor-pointer"
+              className="text-slate-500 hover:text-[#0077b6] dark:text-slate-400 dark:hover:text-[#90e0ef] transition-colors cursor-pointer"
             >
               <Mail className="w-4 h-4" aria-hidden="true" />
             </a>

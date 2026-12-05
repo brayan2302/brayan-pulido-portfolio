@@ -40,7 +40,7 @@ const SLUG_MAP: Record<string, { slug: string; invertInDark?: boolean }> = {
 function FallbackIcon({ name }: { name: string }) {
   const lower = name.toLowerCase();
   if (lower.includes("capcut")) {
-    return <Scissors className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400 shrink-0" />;
+    return <Scissors className="w-3.5 h-3.5 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />;
   }
   if (lower.includes("klaviyo")) {
     return <Mail className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />;
@@ -49,12 +49,12 @@ function FallbackIcon({ name }: { name: string }) {
     return <MessageCircle className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />;
   }
   if (lower.includes("webhook") || lower.includes("api")) {
-    return <Globe className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400 shrink-0" />;
+    return <Globe className="w-3.5 h-3.5 text-[#03045e] dark:text-[#90e0ef] shrink-0" />;
   }
   if (lower.includes("openai") || lower.includes("ai")) {
-    return <Sparkles className="w-3.5 h-3.5 text-violet-600 dark:text-violet-400 shrink-0" />;
+    return <Sparkles className="w-3.5 h-3.5 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />;
   }
-  return <Cpu className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400 shrink-0" />;
+  return <Cpu className="w-3.5 h-3.5 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />;
 }
 
 interface TechBadgeProps {
@@ -72,7 +72,7 @@ export function TechBadge({ name, size = "sm" }: TechBadgeProps) {
 
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-lg font-mono bg-slate-900/[0.04] dark:bg-white/[0.05] hover:bg-purple-500/15 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-white/10 hover:border-purple-400/40 transition-colors ${paddingClass}`}
+      className={`inline-flex items-center gap-1.5 rounded-lg font-mono bg-slate-900/[0.04] dark:bg-white/[0.05] hover:bg-[#00b4d8]/15 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-white/10 hover:border-[#00b4d8]/40 transition-colors ${paddingClass}`}
     >
       {customUrl ? (
         // eslint-disable-next-line @next/next/no-img-element

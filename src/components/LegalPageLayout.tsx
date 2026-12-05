@@ -27,12 +27,12 @@ export function LegalPageLayout({
             href="/"
             className="inline-flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400 hover:text-slate-950 dark:hover:text-white mb-8 transition-colors cursor-pointer"
           >
-            <ArrowLeft className="w-4 h-4 text-purple-600 dark:text-purple-400" />
+            <ArrowLeft className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8]" />
             Volver al inicio
           </Link>
 
           <div className="mb-10">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full glass-card border border-purple-500/30 text-xs font-mono text-purple-700 dark:text-purple-300 mb-4">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full glass-card border border-[#00b4d8]/30 text-xs font-mono text-[#03045e] dark:text-[#90e0ef] mb-4">
               <Shield className="w-3.5 h-3.5" />
               <span>{badge}</span>
             </div>

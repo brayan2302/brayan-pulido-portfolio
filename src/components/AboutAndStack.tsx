@@ -25,8 +25,8 @@ import { TechBadge } from "./TechBadge";
 import { TextReveal } from "./TextReveal";
 
 const HIGHLIGHT_ICONS = [
-  <Globe2 key="g" className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0" />,
-  <Wifi key="w" className="w-4 h-4 text-violet-600 dark:text-violet-400 shrink-0" />,
+  <Globe2 key="g" className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />,
+  <Wifi key="w" className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />,
   <ShieldCheck key="s" className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />,
 ];
 
@@ -63,7 +63,7 @@ export function AboutAndStack() {
           <TextReveal>
             <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
               {copy.titleStart}{" "}
-              <span className="bg-gradient-to-r from-purple-600 to-indigo-500 dark:from-purple-400 dark:to-indigo-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#03045e] to-[#0077b6] dark:from-[#00b4d8] dark:to-[#90e0ef] bg-clip-text text-transparent">
                 {copy.titleAccent}
               </span>
             </h2>
@@ -107,7 +107,7 @@ export function AboutAndStack() {
 
                 <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
                   <span className="inline-flex items-center gap-1.5">
-                    <MapPin className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400 shrink-0" />
+                    <MapPin className="w-3.5 h-3.5 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />
                     <span>Venezuela (Global Remote)</span>
                   </span>
                   <span className="text-slate-300 dark:text-slate-700">&bull;</span>
@@ -136,9 +136,9 @@ export function AboutAndStack() {
 
               <Link
                 href="/about"
-                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-sm font-semibold text-slate-800 dark:text-slate-200 border border-slate-300 dark:border-white/15 hover:border-purple-400/60 bg-white dark:bg-white/[0.04] transition-all cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-sm font-semibold text-slate-800 dark:text-slate-200 border border-slate-300 dark:border-white/15 hover:border-[#00b4d8]/60 bg-white dark:bg-white/[0.04] transition-all cursor-pointer"
               >
-                <Award className="w-4 h-4 text-purple-600 dark:text-purple-400" />
+                <Award className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8]" />
                 <span>{isEs ? "Historia y Certs" : "Story & Certs"}</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
@@ -231,7 +231,7 @@ export function AboutAndStack() {
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <h4 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                    <Briefcase className="w-5 h-5 text-purple-600 dark:text-purple-400 shrink-0" />
+                    <Briefcase className="w-5 h-5 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />
                     <span>
                       AI Automation Engineer | n8n, Next.js &amp; LLM Workflows
                     </span>
@@ -240,7 +240,7 @@ export function AboutAndStack() {
                     href={CONTACT_INFO.whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xs font-semibold text-purple-600 dark:text-purple-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
+                    className="text-xs font-semibold text-[#0077b6] dark:text-[#00b4d8] hover:underline inline-flex items-center gap-1 cursor-pointer"
                   >
                     <span>{isEs ? "Consultar disponibilidad" : "Check availability"}</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
@@ -263,7 +263,7 @@ export function AboutAndStack() {
                 {/* Certification Roadmap & Professional Vision */}
                 <div className="pt-5 border-t border-slate-200 dark:border-white/10 space-y-3.5">
                   <h5 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                    <GraduationCap className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0" />
+                    <GraduationCap className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />
                     <span>
                       {isEs
                         ? "Roadmap de Certificaciones y Visión Profesional"
@@ -279,14 +279,14 @@ export function AboutAndStack() {
 
                   <ul className="space-y-2.5">
                     <li className="flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200/80 dark:border-white/10">
-                      <Award className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0 mt-0.5" />
+                      <Award className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0 mt-0.5" />
                       <div className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                         <p className="font-semibold text-slate-900 dark:text-white">
                           <a
                             href="https://scrum.org/"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-purple-600 dark:text-purple-400 hover:underline"
+                            className="text-[#0077b6] dark:text-[#00b4d8] hover:underline"
                           >
                             Scrum.org
                           </a>{" "}
@@ -323,7 +323,7 @@ export function AboutAndStack() {
               {/* Tech Stack Grid with Logos */}
               <div className="pt-6 border-t border-slate-200 dark:border-white/10 space-y-4">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-mono uppercase tracking-wider text-purple-700 dark:text-purple-300 font-semibold">
+                  <span className="text-xs font-mono uppercase tracking-wider text-[#03045e] dark:text-[#90e0ef] font-semibold">
                     {copy.stackTitle}
                   </span>
                   <span className="text-xs font-mono text-slate-500 dark:text-slate-400">

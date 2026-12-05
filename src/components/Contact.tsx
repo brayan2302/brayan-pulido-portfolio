@@ -171,7 +171,7 @@ export function Contact() {
   return (
     <section id="contacto" className="relative py-20 sm:py-28 overflow-hidden scroll-mt-20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="relative rounded-3xl p-6 sm:p-12 glass-card border border-purple-500/30 overflow-hidden">
+        <div className="relative rounded-3xl p-6 sm:p-12 glass-card border border-[#00b4d8]/30 overflow-hidden">
           <GradientWaves className="absolute inset-0" intensity="normal" />
 
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
@@ -180,7 +180,7 @@ export function Contact() {
               <TextReveal>
                 <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white">
                   {copy.titleStart}{" "}
-                  <span className="bg-gradient-to-r from-purple-600 via-violet-500 to-indigo-500 dark:from-purple-300 dark:via-purple-400 dark:to-indigo-400 bg-clip-text text-transparent">
+                  <span className="bg-gradient-to-r from-[#03045e] via-[#0077b6] to-[#00b4d8] dark:from-[#00b4d8] dark:via-[#90e0ef] dark:to-[#caf0f8] bg-clip-text text-transparent">
                     {copy.titleAccent}
                   </span>
                 </h2>
@@ -196,7 +196,7 @@ export function Contact() {
                     href={CONTACT_INFO.whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-purple-600 via-violet-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 border border-purple-400/30 shadow-[0_0_28px_rgba(139,92,246,0.4)] transition-all cursor-pointer"
+                    className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#03045e] via-[#0077b6] to-[#00b4d8] hover:from-[#0077b6] hover:to-[#90e0ef] border border-[#90e0ef]/30 shadow-[0_0_28px_rgba(0,119,182,0.4)] transition-all cursor-pointer"
                   >
                     <MessageCircle className="w-4 h-4 shrink-0" />
                     <span>{copy.whatsappBtn}</span>
@@ -205,9 +205,9 @@ export function Contact() {
 
                   <Link
                     href="/schedule"
-                    className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full text-sm font-semibold text-slate-900 dark:text-white glass-card hover:bg-purple-500/10 border border-purple-500/35 hover:border-purple-400 transition-all cursor-pointer"
+                    className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full text-sm font-semibold text-slate-900 dark:text-white glass-card hover:bg-[#00b4d8]/10 border border-[#00b4d8]/35 hover:border-[#00b4d8] transition-all cursor-pointer"
                   >
-                    <Calendar className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0" />
+                    <Calendar className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />
                     <span>{lang === "es" ? "Agendar 30 min" : "Schedule 30 min"}</span>
                     <ArrowUpRight className="w-4 h-4 shrink-0" />
                   </Link>
@@ -219,7 +219,7 @@ export function Contact() {
                   onClick={handleCopyEmail}
                   className={`inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full text-sm font-medium glass-card border transition-all cursor-pointer ${copiedEmail
                     ? "border-emerald-500/50 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 shadow-[0_0_20px_rgba(16,185,129,0.2)]"
-                    : "text-slate-800 dark:text-slate-100 hover:bg-slate-900/[0.05] dark:hover:bg-white/[0.08] border-slate-300 dark:border-white/15 hover:border-purple-400/40"
+                    : "text-slate-800 dark:text-slate-100 hover:bg-slate-900/[0.05] dark:hover:bg-white/[0.08] border-slate-300 dark:border-white/15 hover:border-[#00b4d8]/40"
                     }`}
                 >
                   <AnimatePresence mode="wait" initial={false}>
@@ -244,7 +244,7 @@ export function Contact() {
                         transition={{ duration: 0.14 }}
                         className="inline-flex items-center gap-2 min-w-0"
                       >
-                        <Mail className="w-4 h-4 text-purple-600 dark:text-purple-400 shrink-0" />
+                        <Mail className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />
                         <span className="truncate">{CONTACT_INFO.email}</span>
                         <Copy className="w-3.5 h-3.5 text-slate-400 shrink-0" />
                       </motion.span>
@@ -259,7 +259,7 @@ export function Contact() {
                   aria-label={`${copy.sendEmail}: ${CONTACT_INFO.email}`}
                   className="inline-flex items-center gap-1.5 hover:text-slate-950 dark:hover:text-white transition-colors cursor-pointer"
                 >
-                  <Mail className="w-4 h-4 text-purple-600 dark:text-purple-400" aria-hidden="true" />
+                  <Mail className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8]" aria-hidden="true" />
                   {copy.sendEmail}
                 </a>
                 <span className="text-slate-300 dark:text-white/20" aria-hidden="true">•</span>
@@ -277,7 +277,7 @@ export function Contact() {
                     strokeWidth="2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    className="w-4 h-4 text-purple-600 dark:text-purple-400"
+                    className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8]"
                     aria-hidden="true"
                   >
                     <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
@@ -301,7 +301,7 @@ export function Contact() {
                     strokeWidth="2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    className="w-4 h-4 text-purple-600 dark:text-purple-400"
+                    className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8]"
                     aria-hidden="true"
                   >
                     <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
@@ -314,7 +314,7 @@ export function Contact() {
               {/* Freelancer Platforms */}
               <div className="mt-6 pt-5 border-t border-slate-200 dark:border-white/10">
                 <p className="inline-flex items-center gap-1.5 text-xs font-mono text-slate-500 dark:text-slate-400 mb-3">
-                  <Briefcase className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
+                  <Briefcase className="w-3.5 h-3.5 text-[#0077b6] dark:text-[#00b4d8]" />
                   <span>{copy.platformsTitle}</span>
                 </p>
                 <div className="flex flex-wrap gap-2">
@@ -329,10 +329,10 @@ export function Contact() {
                           ? `Perfil de Brayan Pulido en ${platform.name}`
                           : `Brayan Pulido profile on ${platform.name}`
                       }
-                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-mono bg-slate-900/[0.04] dark:bg-white/[0.05] hover:bg-purple-500/15 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-white/10 hover:border-purple-400/40 transition-colors cursor-pointer"
+                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-mono bg-slate-900/[0.04] dark:bg-white/[0.05] hover:bg-[#00b4d8]/15 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-white/10 hover:border-[#00b4d8]/40 transition-colors cursor-pointer"
                     >
                       <span>{platform.name}</span>
-                      <ArrowUpRight className="w-3 h-3 text-purple-600 dark:text-purple-400" aria-hidden="true" />
+                      <ArrowUpRight className="w-3 h-3 text-[#0077b6] dark:text-[#00b4d8]" aria-hidden="true" />
                     </a>
                   ))}
                 </div>
@@ -367,7 +367,7 @@ export function Contact() {
                   <button
                     type="button"
                     onClick={() => setSent(false)}
-                    className="px-5 py-2.5 rounded-full text-xs font-semibold text-purple-700 dark:text-purple-200 bg-purple-500/10 border border-purple-500/30 hover:bg-purple-500/20 transition-colors cursor-pointer"
+                    className="px-5 py-2.5 rounded-full text-xs font-semibold text-[#03045e] dark:text-[#caf0f8] bg-[#00b4d8]/10 border border-[#00b4d8]/30 hover:bg-[#00b4d8]/20 transition-colors cursor-pointer"
                   >
                     {copy.sendAnother}
                   </button>
@@ -402,8 +402,8 @@ export function Contact() {
                         onPaste={() => triggerPasteFeedback("name")}
                         placeholder={copy.namePlaceholder}
                         required
-                        className={`w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-white/[0.04] border text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-purple-500 transition-all ${pastedField === "name"
-                          ? "border-purple-500 ring-2 ring-purple-500/30"
+                        className={`w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-white/[0.04] border text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0077b6] transition-all ${pastedField === "name"
+                          ? "border-[#0077b6] ring-2 ring-[#00b4d8]/30"
                           : "border-slate-200 dark:border-white/10"
                           }`}
                       />
@@ -424,8 +424,8 @@ export function Contact() {
                         onPaste={() => triggerPasteFeedback("email")}
                         placeholder={copy.emailPlaceholder}
                         required
-                        className={`w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-white/[0.04] border text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-purple-500 transition-all ${pastedField === "email"
-                          ? "border-purple-500 ring-2 ring-purple-500/30"
+                        className={`w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-white/[0.04] border text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0077b6] transition-all ${pastedField === "email"
+                          ? "border-[#0077b6] ring-2 ring-[#00b4d8]/30"
                           : "border-slate-200 dark:border-white/10"
                           }`}
                       />
@@ -443,7 +443,7 @@ export function Contact() {
                       id="contact-service"
                       value={serviceIdx}
                       onChange={(e) => setServiceIdx(Number(e.target.value))}
-                      className="w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-[#111118] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-purple-500 transition-colors cursor-pointer"
+                      className="w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-[#111118] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#0077b6] transition-colors cursor-pointer"
                     >
                       {copy.serviceOptions.map((opt, idx) => (
                         <option key={opt} value={idx}>
@@ -468,8 +468,8 @@ export function Contact() {
                       onPaste={() => triggerPasteFeedback("message")}
                       placeholder={copy.messagePlaceholder}
                       required
-                      className={`w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-white/[0.04] border text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-purple-500 transition-all resize-none ${pastedField === "message"
-                        ? "border-purple-500 ring-2 ring-purple-500/30"
+                      className={`w-full rounded-xl px-4 py-2.5 text-sm bg-slate-50 dark:bg-white/[0.04] border text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0077b6] transition-all resize-none ${pastedField === "message"
+                        ? "border-[#0077b6] ring-2 ring-[#00b4d8]/30"
                         : "border-slate-200 dark:border-white/10"
                         }`}
                     />
@@ -484,7 +484,7 @@ export function Contact() {
                   <button
                     type="submit"
                     disabled={submitting}
-                    className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-purple-600 via-violet-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 shadow-[0_0_24px_rgba(139,92,246,0.35)] disabled:opacity-60 transition-all cursor-pointer"
+                    className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-[#03045e] via-[#0077b6] to-[#00b4d8] hover:from-[#0077b6] hover:to-[#90e0ef] shadow-[0_0_24px_rgba(0,119,182,0.35)] disabled:opacity-60 transition-all cursor-pointer"
                   >
                     {submitting ? (
                       <>

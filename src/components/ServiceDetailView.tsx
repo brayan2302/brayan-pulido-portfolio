@@ -34,7 +34,7 @@ export function ServiceDetailView({ service, lang }: ServiceDetailViewProps) {
           <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
             <Link
               href={`/${lang}#servicios`}
-              className="inline-flex items-center gap-1.5 hover:text-purple-600 dark:hover:text-purple-400 transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 hover:text-[#0077b6] dark:hover:text-[#90e0ef] transition-colors cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" aria-hidden="true" />
               <span>{isEs ? "Volver a servicios" : "Back to services"}</span>
@@ -73,7 +73,7 @@ export function ServiceDetailView({ service, lang }: ServiceDetailViewProps) {
             <div className="flex flex-wrap items-center gap-3 pt-2">
               <Link
                 href={`/${lang}#contacto`}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-violet-600 hover:from-purple-500 hover:to-indigo-500 shadow-[0_4px_20px_rgba(139,92,246,0.35)] transition-all cursor-pointer"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#0077b6] to-[#00b4d8] hover:from-[#0077b6] hover:to-[#90e0ef] shadow-[0_4px_20px_rgba(0,119,182,0.35)] transition-all cursor-pointer"
               >
                 <MessageSquare className="w-4 h-4" aria-hidden="true" />
                 <span>{isEs ? "Cotizar este servicio" : "Request a quote"}</span>
@@ -81,9 +81,9 @@ export function ServiceDetailView({ service, lang }: ServiceDetailViewProps) {
 
               <Link
                 href="/schedule"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-medium text-slate-800 dark:text-slate-200 border border-slate-300 dark:border-white/15 hover:border-purple-400/60 transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-medium text-slate-800 dark:text-slate-200 border border-slate-300 dark:border-white/15 hover:border-[#00b4d8]/60 transition-colors cursor-pointer"
               >
-                <Calendar className="w-4 h-4 text-purple-600 dark:text-purple-400" aria-hidden="true" />
+                <Calendar className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8]" aria-hidden="true" />
                 <span>{isEs ? "Agendar 30 min" : "Schedule 30-min call"}</span>
               </Link>
 
@@ -153,7 +153,7 @@ export function ServiceDetailView({ service, lang }: ServiceDetailViewProps) {
                     key={step}
                     className="flex items-start gap-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed"
                   >
-                    <span className="w-6 h-6 rounded-full bg-purple-600/15 text-purple-700 dark:text-purple-300 border border-purple-500/30 text-xs font-bold flex items-center justify-center shrink-0">
+                    <span className="w-6 h-6 rounded-full bg-[#0077b6]/15 text-[#03045e] dark:text-[#90e0ef] border border-[#00b4d8]/30 text-xs font-bold flex items-center justify-center shrink-0">
                       {idx + 1}
                     </span>
                     <span>{step}</span>
@@ -166,7 +166,7 @@ export function ServiceDetailView({ service, lang }: ServiceDetailViewProps) {
           {/* Stack & Related Case Study */}
           <section className="p-6 sm:p-8 rounded-2xl bg-white/80 dark:bg-[#0e0e14] border border-slate-200 dark:border-white/10 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="space-y-3">
-              <h2 className="text-sm font-mono uppercase tracking-wider text-purple-600 dark:text-purple-400 font-semibold flex items-center gap-2">
+              <h2 className="text-sm font-mono uppercase tracking-wider text-[#0077b6] dark:text-[#00b4d8] font-semibold flex items-center gap-2">
                 <Layers className="w-4 h-4" aria-hidden="true" />
                 <span>{isEs ? "Tecnologías utilizadas" : "Tech Stack"}</span>
               </h2>
@@ -179,7 +179,7 @@ export function ServiceDetailView({ service, lang }: ServiceDetailViewProps) {
 
             <Link
               href={`/${lang}/cases/${service.relatedCaseSlug}`}
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold text-slate-900 dark:text-white bg-slate-100 dark:bg-white/[0.06] border border-slate-200 dark:border-white/15 hover:border-purple-400 transition-colors shrink-0 cursor-pointer"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold text-slate-900 dark:text-white bg-slate-100 dark:bg-white/[0.06] border border-slate-200 dark:border-white/15 hover:border-[#00b4d8] transition-colors shrink-0 cursor-pointer"
             >
               <span>
                 {isEs ? "Ver caso relacionado:" : "Related case:"}{" "}

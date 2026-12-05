@@ -28,7 +28,7 @@ export function PromoBanner() {
   const seconds = String(secondsLeft % 60).padStart(2, "0");
 
   return (
-    <div className="relative z-50 w-full bg-gradient-to-r from-[#6d28d9] via-[#7c3aed] to-[#4f46e5] text-white border-b border-white/15">
+    <div className="relative z-50 w-full bg-gradient-to-r from-[#03045e] via-[#0077b6] to-[#00b4d8] text-white border-b border-white/15">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-center gap-2.5 sm:gap-4 text-xs sm:text-sm pr-10">
         <span className="inline-flex items-center gap-1.5 font-extrabold uppercase tracking-wide">
           <Sparkles className="w-3.5 h-3.5 text-amber-300 shrink-0" />

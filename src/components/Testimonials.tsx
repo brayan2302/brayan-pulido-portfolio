@@ -22,7 +22,7 @@ export function Testimonials() {
           <TextReveal>
             <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
               {copy.titleStart}{" "}
-              <span className="bg-gradient-to-r from-purple-600 to-indigo-500 dark:from-purple-400 dark:to-indigo-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#03045e] to-[#0077b6] dark:from-[#00b4d8] dark:to-[#90e0ef] bg-clip-text text-transparent">
                 {copy.titleAccent}
               </span>
             </h2>
@@ -34,7 +34,7 @@ export function Testimonials() {
           {testimonials.map((item, idx) => (
             <article
               key={item.id}
-              className={`rounded-2xl p-6 bg-white dark:bg-[#0e0e14] border border-slate-200/90 dark:border-white/10 shadow-[0_12px_35px_rgba(15,23,42,0.06)] dark:shadow-[0_12px_35px_rgba(0,0,0,0.45)] hover:rotate-0 hover:-translate-y-1 hover:border-purple-400/50 transition-all duration-300 flex flex-col justify-between ${
+              className={`rounded-2xl p-6 bg-white dark:bg-[#0e0e14] border border-slate-200/90 dark:border-white/10 shadow-[0_12px_35px_rgba(15,23,42,0.06)] dark:shadow-[0_12px_35px_rgba(0,0,0,0.45)] hover:rotate-0 hover:-translate-y-1 hover:border-[#00b4d8]/50 transition-all duration-300 flex flex-col justify-between ${
                 rotations[idx % rotations.length]
               }`}
             >
@@ -75,12 +75,12 @@ export function Testimonials() {
                   </div>
                 </div>
 
-                {/* 5 Purple Stars */}
+                {/* 5 Ocean Stars */}
                 <div className="flex items-center gap-1 mb-3" aria-label="5 de 5 estrellas">
                   {[0, 1, 2, 3, 4].map((s) => (
                     <Star
                       key={s}
-                      className="w-4 h-4 fill-purple-600 text-purple-600 dark:fill-purple-400 dark:text-purple-400"
+                      className="w-4 h-4 fill-[#0077b6] text-[#0077b6] dark:fill-[#00b4d8] dark:text-[#00b4d8]"
                     />
                   ))}
                 </div>

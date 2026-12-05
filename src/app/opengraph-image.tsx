@@ -17,7 +17,7 @@ export default function OpenGraphImage() {
           justifyContent: "space-between",
           padding: "64px",
           background:
-            "radial-gradient(circle at 85% 20%, #4c1d95 0%, #09090d 55%, #050508 100%)",
+            "radial-gradient(circle at 85% 20%, #03045e 0%, #050b18 55%, #03060f 100%)",
           color: "#ffffff",
           fontFamily: "sans-serif",
         }}
@@ -37,10 +37,10 @@ export default function OpenGraphImage() {
               gap: "12px",
               padding: "10px 20px",
               borderRadius: "999px",
-              background: "rgba(168, 85, 247, 0.15)",
-              border: "1px solid rgba(168, 85, 247, 0.4)",
+              background: "rgba(0, 180, 216, 0.15)",
+              border: "1px solid rgba(144, 224, 239, 0.45)",
               fontSize: "20px",
-              color: "#e9d5ff",
+              color: "#caf0f8",
             }}
           >
             <span>www.brayanantonio.lat</span>
@@ -69,7 +69,7 @@ export default function OpenGraphImage() {
             style={{
               fontSize: "24px",
               fontWeight: 700,
-              color: "#c084fc",
+              color: "#90e0ef",
               letterSpacing: "1px",
               textTransform: "uppercase",
             }}

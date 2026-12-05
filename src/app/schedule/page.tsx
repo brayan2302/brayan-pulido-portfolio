@@ -20,20 +20,20 @@ export default function AgendarPage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <Link
             href="/#contacto"
-            className="inline-flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400 hover:text-purple-600 dark:hover:text-purple-400 transition-colors mb-8 cursor-pointer"
+            className="inline-flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400 hover:text-[#0077b6] dark:hover:text-[#90e0ef] transition-colors mb-8 cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4" />
             <span>{isEs ? "Volver al inicio" : "Back to home"}</span>
           </Link>
 
-          <div className="rounded-3xl p-6 sm:p-10 glass-card border border-purple-500/25 shadow-2xl overflow-hidden">
+          <div className="rounded-3xl p-6 sm:p-10 glass-card border border-[#00b4d8]/25 shadow-2xl overflow-hidden">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 mb-6 border-b border-slate-200 dark:border-white/10">
               <div>
-                <span className="text-xs font-mono uppercase tracking-widest text-purple-600 dark:text-purple-400 font-semibold mb-1.5 inline-block">
+                <span className="text-xs font-mono uppercase tracking-widest text-[#0077b6] dark:text-[#00b4d8] font-semibold mb-1.5 inline-block">
                   {isEs ? "Agendamiento directo" : "Direct Scheduling"}
                 </span>
                 <h1 className="text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
-                  <Calendar className="w-7 h-7 text-purple-600 dark:text-purple-400 shrink-0" />
+                  <Calendar className="w-7 h-7 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />
                   <span>
                     {isEs
                       ? "Agenda una videollamada de 30 min"

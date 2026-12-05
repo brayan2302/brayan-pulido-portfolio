@@ -6,10 +6,13 @@
   --background: #f8fafc;
   --foreground: #0f172a;
   --surface: rgba(255, 255, 255, 0.88);
-  --surface-border: rgba(15, 23, 42, 0.12);
-  --dot-color: rgba(15, 23, 42, 0.12);
-  --accent-purple: #8b5cf6;
-  --accent-violet: #a855f7;
+  --surface-border: rgba(3, 4, 94, 0.12);
+  --dot-color: rgba(0, 119, 182, 0.14);
+  --brand-navy: #03045e;
+  --brand-blue: #0077b6;
+  --brand-cyan: #00b4d8;
+  --brand-ice: #90e0ef;
+  --brand-mist: #caf0f8;
 }
 
 html.dark {
@@ -86,7 +89,7 @@ body {
 
 /* Custom selection */
 ::selection {
-  background-color: rgba(168, 85, 247, 0.35);
+  background-color: rgba(0, 180, 216, 0.35);
   color: #ffffff;
 }
 
@@ -139,8 +142,8 @@ body {
 }
 
 .glass-card-hover:hover {
-  border-color: rgba(168, 85, 247, 0.45);
-  box-shadow: 0 0 35px -10px rgba(139, 92, 246, 0.35);
+  border-color: rgba(0, 180, 216, 0.5);
+  box-shadow: 0 0 35px -10px rgba(0, 119, 182, 0.35);
 }
 
 /* Hide default Google badge since custom RecaptchaBadge is rendered cleanly */

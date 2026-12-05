@@ -75,13 +75,13 @@ export function CornerRouteLoader() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 8, scale: 0.92 }}
             transition={{ duration: 0.2 }}
-            className="flex items-center gap-3 px-3.5 py-2 rounded-xl glass-card border border-purple-500/40 bg-white/90 dark:bg-[#0b0b12]/90 shadow-2xl backdrop-blur-xl text-xs font-mono text-slate-800 dark:text-slate-100"
+            className="flex items-center gap-3 px-3.5 py-2 rounded-xl glass-card border border-[#00b4d8]/40 bg-white/90 dark:bg-[#0b0b12]/90 shadow-2xl backdrop-blur-xl text-xs font-mono text-slate-800 dark:text-slate-100"
           >
             <div className="relative flex items-center justify-center">
               {progress >= 100 ? (
                 <CheckCircle2 className="w-4 h-4 text-emerald-500" />
               ) : (
-                <Loader2 className="w-4 h-4 text-purple-600 dark:text-purple-400 animate-spin" />
+                <Loader2 className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] animate-spin" />
               )}
             </div>
 
@@ -90,13 +90,13 @@ export function CornerRouteLoader() {
                 <span className="text-[11px] font-semibold truncate max-w-[120px]">
                   {targetPath || pathname}
                 </span>
-                <span className="text-[11px] text-purple-600 dark:text-purple-400 font-bold">
+                <span className="text-[11px] text-[#0077b6] dark:text-[#00b4d8] font-bold">
                   {progress}%
                 </span>
               </div>
               <div className="w-full h-1 bg-slate-200 dark:bg-white/10 rounded-full overflow-hidden mt-1">
                 <motion.div
-                  className="h-full bg-gradient-to-r from-purple-500 to-indigo-500"
+                  className="h-full bg-gradient-to-r from-[#0077b6] to-[#00b4d8]"
                   animate={{ width: `${progress}%` }}
                   transition={{ duration: 0.15 }}
                 />

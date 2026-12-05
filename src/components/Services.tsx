@@ -10,16 +10,16 @@ import { TextReveal } from "./TextReveal";
 
 const SERVICE_ICONS: Record<string, React.ReactNode> = {
   "ai-automation": (
-    <Bot className="w-6 h-6 text-purple-600 dark:text-purple-400" />
+    <Bot className="w-6 h-6 text-[#0077b6] dark:text-[#00b4d8]" />
   ),
   "klaviyo-email": (
-    <Mail className="w-6 h-6 text-fuchsia-600 dark:text-fuchsia-400" />
+    <Mail className="w-6 h-6 text-[#0077b6] dark:text-[#00b4d8]" />
   ),
   "web-dev": (
-    <Code2 className="w-6 h-6 text-violet-600 dark:text-violet-400" />
+    <Code2 className="w-6 h-6 text-[#0077b6] dark:text-[#00b4d8]" />
   ),
   "crm-ops": (
-    <Database className="w-6 h-6 text-indigo-600 dark:text-indigo-400" />
+    <Database className="w-6 h-6 text-[#03045e] dark:text-[#90e0ef]" />
   ),
 };
 
@@ -35,7 +35,7 @@ export function Services() {
           <TextReveal>
             <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
               {copy.titleStart}{" "}
-              <span className="bg-gradient-to-r from-purple-600 to-indigo-500 dark:from-purple-400 dark:to-indigo-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#03045e] to-[#0077b6] dark:from-[#00b4d8] dark:to-[#90e0ef] bg-clip-text text-transparent">
                 {copy.titleAccent}
               </span>
             </h2>
@@ -53,14 +53,14 @@ export function Services() {
             >
               <div
                 aria-hidden="true"
-                className="absolute -top-20 -right-20 w-44 h-44 rounded-full bg-purple-600/10 dark:bg-purple-600/15 blur-3xl group-hover:bg-purple-500/20 dark:group-hover:bg-purple-500/25 transition-colors"
+                className="absolute -top-20 -right-20 w-44 h-44 rounded-full bg-[#0077b6]/10 dark:bg-[#0077b6]/15 blur-3xl group-hover:bg-[#00b4d8]/20 dark:group-hover:bg-[#00b4d8]/25 transition-colors"
               />
 
               <div>
                 <div className="flex items-center justify-between mb-6">
-                  <div className="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/25 flex items-center justify-center">
+                  <div className="w-12 h-12 rounded-xl bg-[#00b4d8]/10 border border-[#00b4d8]/25 flex items-center justify-center">
                     {SERVICE_ICONS[service.id] ?? (
-                      <Sparkles className="w-6 h-6 text-purple-600 dark:text-purple-400" />
+                      <Sparkles className="w-6 h-6 text-[#0077b6] dark:text-[#00b4d8]" />
                     )}
                   </div>
                   <span
@@ -93,7 +93,7 @@ export function Services() {
                 <div className="flex items-center gap-2 shrink-0">
                   <Link
                     href={`/${lang}/services/${service.id}`}
-                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-medium text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-white/15 hover:border-purple-400/60 hover:text-purple-700 dark:hover:text-purple-300 transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-medium text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-white/15 hover:border-[#00b4d8]/60 hover:text-[#03045e] dark:hover:text-[#90e0ef] transition-colors cursor-pointer"
                   >
                     <span>{lang === "es" ? "Ver detalle" : "Service details"}</span>
                   </Link>
@@ -106,7 +106,7 @@ export function Services() {
                         : `Inquire about ${service.title}`
                     }
                     title={lang === "es" ? "Cotizar servicio" : "Get a quote"}
-                    className="shrink-0 w-9 h-9 rounded-full bg-slate-900/[0.04] dark:bg-white/[0.04] border border-slate-200 dark:border-white/10 flex items-center justify-center text-slate-600 dark:text-slate-300 group-hover:text-purple-700 dark:group-hover:text-white group-hover:bg-purple-500/15 dark:group-hover:bg-purple-600/30 group-hover:border-purple-400/40 transition-all cursor-pointer"
+                    className="shrink-0 w-9 h-9 rounded-full bg-slate-900/[0.04] dark:bg-white/[0.04] border border-slate-200 dark:border-white/10 flex items-center justify-center text-slate-600 dark:text-slate-300 group-hover:text-[#03045e] dark:group-hover:text-white group-hover:bg-[#00b4d8]/15 dark:group-hover:bg-[#0077b6]/25 group-hover:border-[#00b4d8]/40 transition-all cursor-pointer"
                   >
                     <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                   </a>

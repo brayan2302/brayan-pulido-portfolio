@@ -21,7 +21,7 @@ export default function CookiesPage() {
         </h2>
         <p>
           Las cookies y tecnologías similares (como{" "}
-          <code className="px-1.5 py-0.5 rounded bg-white/10 text-purple-200 text-xs font-mono">
+          <code className="px-1.5 py-0.5 rounded bg-white/10 text-[#caf0f8] text-xs font-mono">
             localStorage
           </code>
           ) son pequeños archivos o registros que el navegador guarda en tu
@@ -38,7 +38,7 @@ export default function CookiesPage() {
           <li>
             <strong className="text-white">Preferencias esenciales:</strong>{" "}
             Almacenamos tu elección sobre el aviso de cookies en{" "}
-            <code className="px-1.5 py-0.5 rounded bg-white/10 text-purple-200 text-xs font-mono">
+            <code className="px-1.5 py-0.5 rounded bg-white/10 text-[#caf0f8] text-xs font-mono">
               localStorage
             </code>{" "}
             para no volver a mostrar el banner en futuras visitas.
@@ -74,7 +74,7 @@ export default function CookiesPage() {
           Si tienes dudas sobre esta política, puedes escribir a{" "}
           <a
             href={`mailto:${CONTACT_INFO.email}`}
-            className="text-purple-300 hover:text-purple-200 underline underline-offset-4"
+            className="text-[#90e0ef] hover:text-[#caf0f8] underline underline-offset-4"
           >
             {CONTACT_INFO.email}
           </a>

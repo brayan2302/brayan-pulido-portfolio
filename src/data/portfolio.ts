@@ -136,7 +136,7 @@ export const BENTO_PROJECTS: BentoProject[] = [
       "Proxy seguro /api/preview para previsualizar HTML sin bloqueos CORS",
     ],
     size: "featured",
-    accent: "from-purple-600/30 via-violet-600/10 to-transparent",
+    accent: "from-[#0077b6]/25 via-[#00b4d8]/10 to-transparent",
   },
   {
     id: "kimmon",
@@ -153,7 +153,7 @@ export const BENTO_PROJECTS: BentoProject[] = [
       "Flujo de conversión alineado con outreach en LinkedIn",
     ],
     size: "medium",
-    accent: "from-fuchsia-600/20 via-purple-900/10 to-transparent",
+    accent: "from-[#03045e]/25 via-[#0077b6]/10 to-transparent",
   },
   {
     id: "creandovisual",
@@ -170,7 +170,7 @@ export const BENTO_PROJECTS: BentoProject[] = [
       "Flujo directo hacia agendamiento por WhatsApp",
     ],
     size: "medium",
-    accent: "from-indigo-600/20 via-violet-900/10 to-transparent",
+    accent: "from-[#00b4d8]/20 via-[#03045e]/15 to-transparent",
   },
   {
     id: "reels-tiktok",
@@ -184,7 +184,7 @@ export const BENTO_PROJECTS: BentoProject[] = [
     stack: ["CapCut", "DaVinci Resolve", "Sound Design"],
     results: ["Estructura visual enfocada en los primeros 3 segundos"],
     size: "small",
-    accent: "from-purple-500/20 to-transparent",
+    accent: "from-[#00b4d8]/20 to-transparent",
   },
   {
     id: "n8n-flows",
@@ -198,7 +198,7 @@ export const BENTO_PROJECTS: BentoProject[] = [
     stack: ["n8n", "Claude", "OpenAI", "WhatsApp API"],
     results: ["Validación automática y sincronización limpia sin carga manual"],
     size: "small",
-    accent: "from-violet-500/20 to-transparent",
+    accent: "from-[#0077b6]/20 to-transparent",
   },
   {
     id: "saas-landing",
@@ -282,7 +282,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     channel: "#widestep-mvp",
     time: "10:42 AM",
     avatarInitials: "CM",
-    avatarGradient: "from-purple-500 to-indigo-600",
+    avatarGradient: "from-[#03045e] to-[#0077b6]",
     quote:
       "Brayan resolvió en semanas lo que nos habría tomado meses con una agencia tradicional. Conectó nuestro panel en Supabase con flujos en n8n y la operación pasó a correr sola. Autonomía total, cero caídas y entregas impecables.",
   },
@@ -296,7 +296,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     channel: "#producto-b2b",
     time: "04:15 PM",
     avatarInitials: "LR",
-    avatarGradient: "from-fuchsia-500 to-purple-600",
+    avatarGradient: "from-[#0077b6] to-[#00b4d8]",
     quote:
       "Su perfil híbrido es una ventaja injusta. Entiende tanto de UI/UX como de código y automatización. Elevó nuestra prospección B2B en LinkedIn con una velocidad de ejecución impresionante y foco en resultados medibles.",
   },
@@ -310,7 +310,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     channel: "#lanzamientos",
     time: "06:30 PM",
     avatarInitials: "AV",
-    avatarGradient: "from-violet-500 to-blue-600",
+    avatarGradient: "from-[#03045e] to-[#00b4d8]",
     quote:
       "Trabajar de forma asíncrona con Brayan es súper fluido. Siempre responde a tiempo, propone mejoras técnicas que no habíamos pensado y la landing vuela tanto en rendimiento (99 Lighthouse) como en diseño.",
   },
