@@ -1,6 +1,7 @@
 "use client";
 
 import React, { createContext, useContext, useEffect, useState } from "react";
+import { usePathname, useRouter } from "next/navigation";
 
 export type Theme = "dark" | "light";
 export type Lang = "es" | "en";
@@ -53,7 +54,16 @@ function detectSystemTheme(): Theme {
   }
 }
 
-function detectSystemLang(): Lang {
+function getLangFromPath(pathname: string | null): Lang | null {
+  if (!pathname) return null;
+  if (pathname === "/en" || pathname.startsWith("/en/")) return "en";
+  if (pathname === "/es" || pathname.startsWith("/es/")) return "es";
+  return null;
+}
+
+function detectSystemLang(pathname: string | null): Lang {
+  const pathLang = getLangFromPath(pathname);
+  if (pathLang) return pathLang;
   if (typeof window === "undefined") return "es";
   try {
     const urlLang = new URLSearchParams(window.location.search).get("lang");
@@ -73,14 +83,20 @@ function detectSystemLang(): Lang {
 }
 
 export function PreferencesProvider({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
+  const router = useRouter();
+  const routeLang = getLangFromPath(pathname);
+
   const [theme, setThemeState] = useState<Theme>("light");
-  const [lang, setLangState] = useState<Lang>("es");
+  const [stateLang, setLangState] = useState<Lang>(routeLang ?? "es");
   const [isReady, setIsReady] = useState<boolean>(false);
+
+  const lang: Lang = routeLang ?? stateLang;
 
   useEffect(() => {
     const initTimer = setTimeout(() => {
       const detectedTheme = detectSystemTheme();
-      const detectedLang = detectSystemLang();
+      const detectedLang = detectSystemLang(pathname);
 
       setThemeState(detectedTheme);
       applyThemeToDom(detectedTheme);
@@ -91,8 +107,6 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
       setIsReady(true);
     }, 0);
 
-    // Escuchar cambios en tiempo real si el usuario cambia el tema de su PC/SO
-    // y no ha fijado una preferencia manual en localStorage
     let mediaQuery: MediaQueryList | null = null;
     const handleSystemThemeChange = (e: MediaQueryListEvent) => {
       try {
@@ -118,7 +132,7 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
         mediaQuery?.removeEventListener("change", handleSystemThemeChange);
       } catch {}
     };
-  }, []);
+  }, [pathname]);
 
   const setTheme = (next: Theme) => {
     setThemeState(next);
@@ -134,6 +148,17 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
     try {
       window.localStorage.setItem("bp_lang", next);
     } catch {}
+
+    if (pathname) {
+      if (pathname === "/en" || pathname.startsWith("/en/") || pathname === "/es" || pathname.startsWith("/es/")) {
+        const nextPath = pathname.replace(/^\/(es|en)/, `/${next}`);
+        if (nextPath !== pathname) {
+          router.push(nextPath);
+        }
+      } else if (pathname === "/") {
+        router.push(`/${next}`);
+      }
+    }
   };
 
   const toggleTheme = () => {

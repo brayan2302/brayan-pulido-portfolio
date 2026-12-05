@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { Bot, Code2, Mail, Database, ArrowUpRight, Sparkles } from "lucide-react";
 import { usePreferences } from "@/context/PreferencesContext";
 import { UI_COPY, getServices } from "@/data/translations";
@@ -82,25 +83,34 @@ export function Services() {
                 </p>
               </div>
 
-              <div className="pt-5 border-t border-slate-200 dark:border-white/10 flex items-end justify-between gap-3">
+              <div className="pt-5 border-t border-slate-200 dark:border-white/10 flex flex-wrap items-center justify-between gap-3">
                 <div className="flex flex-wrap gap-1.5">
                   {service.tags.map((tag) => (
                     <TechBadge key={tag} name={tag} size="sm" />
                   ))}
                 </div>
 
-                <a
-                  href="#contacto"
-                  aria-label={
-                    lang === "es"
-                      ? `Cotizar servicio de ${service.title}`
-                      : `Inquire about ${service.title}`
-                  }
-                  title={service.title}
-                  className="shrink-0 w-9 h-9 rounded-full bg-slate-900/[0.04] dark:bg-white/[0.04] border border-slate-200 dark:border-white/10 flex items-center justify-center text-slate-600 dark:text-slate-300 group-hover:text-purple-700 dark:group-hover:text-white group-hover:bg-purple-500/15 dark:group-hover:bg-purple-600/30 group-hover:border-purple-400/40 transition-all cursor-pointer"
-                >
-                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
-                </a>
+                <div className="flex items-center gap-2 shrink-0">
+                  <Link
+                    href={`/${lang}/services/${service.id}`}
+                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-medium text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-white/15 hover:border-purple-400/60 hover:text-purple-700 dark:hover:text-purple-300 transition-colors cursor-pointer"
+                  >
+                    <span>{lang === "es" ? "Ver detalle" : "Service details"}</span>
+                  </Link>
+
+                  <a
+                    href="#contacto"
+                    aria-label={
+                      lang === "es"
+                        ? `Cotizar servicio de ${service.title}`
+                        : `Inquire about ${service.title}`
+                    }
+                    title={lang === "es" ? "Cotizar servicio" : "Get a quote"}
+                    className="shrink-0 w-9 h-9 rounded-full bg-slate-900/[0.04] dark:bg-white/[0.04] border border-slate-200 dark:border-white/10 flex items-center justify-center text-slate-600 dark:text-slate-300 group-hover:text-purple-700 dark:group-hover:text-white group-hover:bg-purple-500/15 dark:group-hover:bg-purple-600/30 group-hover:border-purple-400/40 transition-all cursor-pointer"
+                  >
+                    <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                  </a>
+                </div>
               </div>
             </article>
           ))}

@@ -53,10 +53,10 @@ export const metadata: Metadata = {
   alternates: {
     canonical: SITE_URL,
     languages: {
-      es: SITE_URL,
-      "es-VE": SITE_URL,
-      en: `${SITE_URL}?lang=en`,
-      "en-US": `${SITE_URL}?lang=en`,
+      es: `${SITE_URL}/es`,
+      "es-VE": `${SITE_URL}/es`,
+      en: `${SITE_URL}/en`,
+      "en-US": `${SITE_URL}/en`,
       "x-default": SITE_URL,
     },
   },
@@ -197,6 +197,12 @@ const PREFS_DETECTION_SCRIPT = `
     root.classList.add(theme);
     root.style.colorScheme = theme;
 
+    var pathLang = null;
+    try {
+      var p = window.location.pathname || '';
+      if (p === '/en' || p.indexOf('/en/') === 0) pathLang = 'en';
+      else if (p === '/es' || p.indexOf('/es/') === 0) pathLang = 'es';
+    } catch (e) {}
     var urlLang = null;
     try {
       urlLang = new URLSearchParams(window.location.search).get('lang');
@@ -204,11 +210,13 @@ const PREFS_DETECTION_SCRIPT = `
     var storedLang = window.localStorage.getItem('bp_lang');
     var navLang = (navigator.language || navigator.userLanguage || 'es').toLowerCase();
     var detectedLang = navLang.startsWith('es') ? 'es' : 'en';
-    var lang = (urlLang === 'es' || urlLang === 'en')
-      ? urlLang
-      : (storedLang === 'es' || storedLang === 'en')
-        ? storedLang
-        : detectedLang;
+    var lang = pathLang
+      ? pathLang
+      : (urlLang === 'es' || urlLang === 'en')
+        ? urlLang
+        : (storedLang === 'es' || storedLang === 'en')
+          ? storedLang
+          : detectedLang;
     root.lang = lang;
 
     window.__INITIAL_PREFS__ = { theme: theme, lang: lang };

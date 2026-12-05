@@ -2,7 +2,10 @@ import type { Lang } from "@/context/PreferencesContext";
 
 export interface ProjectDrawerData {
   id: string;
+  slug: string;
   title: string;
+  seoTitle: string;
+  seoDescription: string;
   overview: string;
   responsibilities: Array<{
     label: string;
@@ -27,7 +30,11 @@ export interface ProjectDrawerData {
 const DRAWERS_EN: Record<string, ProjectDrawerData> = {
   widestep: {
     id: "widestep",
+    slug: "ai-driven-listicle-generation",
     title: "AI-Driven Listicle Generation",
+    seoTitle: "AI-Driven Listicle Generation Case Study",
+    seoDescription:
+      "Case study: Next.js, Supabase, n8n, and Claude/Mistral AI app generating UTF-8 shielded HTML listicles with a CORS-free preview proxy.",
     overview:
       "End-to-end Next.js, Supabase, and AI automation system built to generate production-ready HTML listicle pages from structured JSON briefs — complete with strict UTF-8 binary shielding and a CORS-free preview proxy.",
     responsibilities: [
@@ -72,7 +79,11 @@ const DRAWERS_EN: Record<string, ProjectDrawerData> = {
   },
   kimmon: {
     id: "kimmon",
+    slug: "kimmon-b2b-outreach",
     title: "B2B Interface & Outreach Architecture",
+    seoTitle: "Kimmon B2B UI/UX & Outreach Case Study",
+    seoDescription:
+      "Case study: Figma UI/UX redesign and modular Next.js system aligned with automated B2B LinkedIn outreach campaigns.",
     overview:
       "Kimmon needed a modern B2B interface and a structured component system built to support automated LinkedIn outreach campaigns with zero friction in the prospect flow.",
     responsibilities: [
@@ -115,7 +126,11 @@ const DRAWERS_EN: Record<string, ProjectDrawerData> = {
   },
   creandovisual: {
     id: "creandovisual",
+    slug: "creandovisual-landing-ai",
     title: "High-Speed Landing Page & AI Assets",
+    seoTitle: "Creandovisual Next.js Landing & AI Assets Case",
+    seoDescription:
+      "Case study: Static-first Next.js landing page optimized with ImageKit AVIF CDN and AI visuals driving WhatsApp bookings.",
     overview:
       "Creandovisual required a fast, visually cohesive landing page engineered to route cold social traffic straight into WhatsApp consultations.",
     responsibilities: [
@@ -158,7 +173,11 @@ const DRAWERS_EN: Record<string, ProjectDrawerData> = {
   },
   "reels-tiktok": {
     id: "reels-tiktok",
+    slug: "vertical-video-retention",
     title: "Vertical Video & Retention Editing",
+    seoTitle: "Vertical Video & Retention Media Case Study",
+    seoDescription:
+      "Case study: High-pacing Reels and TikTok production in CapCut and DaVinci Resolve with 3-second visual hooks and sound design.",
     overview:
       "Growth-focused vertical video production system engineered to capture attention in the first 3 seconds and drive traffic to B2B offers and landing pages.",
     responsibilities: [
@@ -201,7 +220,11 @@ const DRAWERS_EN: Record<string, ProjectDrawerData> = {
   },
   "n8n-flows": {
     id: "n8n-flows",
+    slug: "n8n-crm-autonomous-sync",
     title: "Autonomous Workflows & CRM Sync",
+    seoTitle: "n8n Autonomous CRM Sync Case Study",
+    seoDescription:
+      "Case study: Modular n8n workflows connecting WhatsApp Business, Claude/OpenAI, and CRMs with duplicate-free synchronization.",
     overview:
       "Modular AI workflow architecture connecting WhatsApp Business, Claude/OpenAI, and CRMs to qualify leads, structure payloads, and eliminate manual data entry.",
     responsibilities: [
@@ -245,7 +268,11 @@ const DRAWERS_EN: Record<string, ProjectDrawerData> = {
   },
   "saas-landing": {
     id: "saas-landing",
+    slug: "b2b-saas-ui-architecture",
     title: "B2B SaaS UI Architecture",
+    seoTitle: "B2B SaaS Next.js UI Architecture Case Study",
+    seoDescription:
+      "Case study: Modular Next.js & TypeScript SaaS frontend with zero-flicker theming, ES/EN localization, and reCAPTCHA v3.",
     overview:
       "High-contrast SaaS web architecture built with modular interactive TypeScript components, dark/light theming, and anti-spam lead capture.",
     responsibilities: [
@@ -292,6 +319,9 @@ const DRAWERS_ES: Record<string, ProjectDrawerData> = {
   widestep: {
     ...DRAWERS_EN.widestep,
     title: "Generación de Listicles con IA",
+    seoTitle: "Generación de Listicles con IA | Caso de Estudio",
+    seoDescription:
+      "Caso de estudio: aplicación en Next.js, Supabase, n8n y Claude/Mistral que compila listicles HTML con blindaje UTF-8 y proxy sin CORS.",
     overview:
       "Sistema end-to-end en Next.js, Supabase y automatización con IA para generar listicles HTML listos para producción a partir de briefs en JSON, con blindaje binario UTF-8 y proxy de previsualización sin CORS.",
     responsibilities: [
@@ -332,6 +362,9 @@ const DRAWERS_ES: Record<string, ProjectDrawerData> = {
   kimmon: {
     ...DRAWERS_EN.kimmon,
     title: "Interfaz B2B & Arquitectura de Outreach",
+    seoTitle: "Interfaz B2B & Outreach Kimmon | Caso de Estudio",
+    seoDescription:
+      "Caso de estudio: rediseño UI/UX en Figma y sistema modular en Next.js alineado con campañas de prospección B2B en LinkedIn.",
     overview:
       "Kimmon necesitaba una interfaz B2B moderna y un sistema de diseño modular capaz de soportar campañas de prospección en LinkedIn sin fricción.",
     responsibilities: [
@@ -373,6 +406,9 @@ const DRAWERS_ES: Record<string, ProjectDrawerData> = {
   creandovisual: {
     ...DRAWERS_EN.creandovisual,
     title: "Landing de Alto Rendimiento & Assets IA",
+    seoTitle: "Landing Next.js & Assets IA Creandovisual | Caso",
+    seoDescription:
+      "Caso de estudio: landing estática en Next.js optimizada con ImageKit AVIF y visuales IA orientada a reservas directas por WhatsApp.",
     overview:
       "Creandovisual requería una landing page rápida y visualmente coherente para convertir tráfico frío de redes sociales en consultas directas por WhatsApp.",
     responsibilities: [
@@ -413,6 +449,9 @@ const DRAWERS_ES: Record<string, ProjectDrawerData> = {
   "reels-tiktok": {
     ...DRAWERS_EN["reels-tiktok"],
     title: "Media Vertical & Edición de Retención",
+    seoTitle: "Video Vertical & Retención B2B | Caso de Estudio",
+    seoDescription:
+      "Caso de estudio: edición de Reels y TikToks en CapCut y DaVinci Resolve con ganchos de 3 segundos y diseño sonoro para conversión.",
     overview:
       "Sistema de producción audiovisual vertical diseñado para captar atención en los primeros 3 segundos y dirigir tráfico hacia ofertas y landings B2B.",
     responsibilities: [
@@ -453,6 +492,9 @@ const DRAWERS_ES: Record<string, ProjectDrawerData> = {
   "n8n-flows": {
     ...DRAWERS_EN["n8n-flows"],
     title: "Workflows Autónomos & Sync con CRM",
+    seoTitle: "Workflows Autónomos n8n & Sync CRM | Caso de Estudio",
+    seoDescription:
+      "Caso de estudio: flujos modulares en n8n conectando WhatsApp, Claude/OpenAI y CRMs con validación JSON sin registros duplicados.",
     overview:
       "Flujos modulares con IA conectando WhatsApp Business, Claude/OpenAI y CRMs para calificar leads, validar payloads y eliminar carga manual.",
     responsibilities: [
@@ -493,6 +535,9 @@ const DRAWERS_ES: Record<string, ProjectDrawerData> = {
   "saas-landing": {
     ...DRAWERS_EN["saas-landing"],
     title: "Sistema Web B2B & UI Modular",
+    seoTitle: "Sistema Web B2B en Next.js | Caso de Estudio",
+    seoDescription:
+      "Caso de estudio: arquitectura web en Next.js y TypeScript con sistema claro/oscuro, soporte ES/EN y protección anti-spam.",
     overview:
       "Arquitectura web SaaS de alto contraste construida con componentes modulares en TypeScript, sistema claro/oscuro y formularios protegidos contra spam.",
     responsibilities: [
@@ -532,6 +577,30 @@ const DRAWERS_ES: Record<string, ProjectDrawerData> = {
     },
   },
 };
+
+export const CASE_SLUGS = Object.values(DRAWERS_EN).map((item) => item.slug);
+
+export function getCaseSlugById(id: string): string {
+  return (DRAWERS_EN[id] || DRAWERS_EN.widestep).slug;
+}
+
+export function getProjectBySlug(
+  slug: string,
+  lang: Lang
+): ProjectDrawerData | null {
+  const dict = lang === "es" ? DRAWERS_ES : DRAWERS_EN;
+  return Object.values(dict).find((item) => item.slug === slug) || null;
+}
+
+export function getCountryCode(country: string): string {
+  const c = country.toLowerCase();
+  if (c.includes("usa") || c.includes("ee. uu") || c.includes("united states")) return "us";
+  if (c.includes("spain") || c.includes("españa")) return "es";
+  if (c.includes("colombia")) return "co";
+  if (c.includes("mexico") || c.includes("méxico")) return "mx";
+  if (c.includes("venezuela")) return "ve";
+  return "un";
+}
 
 export function getProjectDrawer(id: string, lang: Lang): ProjectDrawerData {
   const dict = lang === "es" ? DRAWERS_ES : DRAWERS_EN;

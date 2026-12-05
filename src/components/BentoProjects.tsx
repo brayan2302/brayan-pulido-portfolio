@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   ArrowRight,
@@ -17,21 +18,15 @@ import {
 import { CLIENTS_SOCIAL_PROOF, CONTACT_INFO } from "@/data/portfolio";
 import { usePreferences } from "@/context/PreferencesContext";
 import { UI_COPY, getBentoProjects } from "@/data/translations";
-import { getProjectDrawer } from "@/data/project-drawers";
+import {
+  getCaseSlugById,
+  getCountryCode,
+  getProjectDrawer,
+} from "@/data/project-drawers";
 import { TextReveal } from "./TextReveal";
 import { Pipeline } from "./Pipeline";
 import { TechBadge } from "./TechBadge";
 import { CircleFlag } from "./CircleFlag";
-
-function getCountryCode(country: string): string {
-  const c = country.toLowerCase();
-  if (c.includes("usa") || c.includes("ee. uu") || c.includes("united states")) return "us";
-  if (c.includes("spain") || c.includes("españa")) return "es";
-  if (c.includes("colombia")) return "co";
-  if (c.includes("mexico") || c.includes("méxico")) return "mx";
-  if (c.includes("venezuela")) return "ve";
-  return "un";
-}
 
 function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
   if (id === "widestep") {
@@ -359,8 +354,16 @@ export function BentoProjects() {
                       onClick={openProject}
                       className="inline-flex items-center justify-center px-4 py-2 rounded-full text-xs font-medium border border-slate-300 dark:border-white/15 text-slate-800 dark:text-slate-200 hover:bg-purple-600 hover:text-white hover:border-purple-600 transition-all cursor-pointer"
                     >
-                      {isEs ? "Leer caso de estudio" : "Read case study"}
+                      {isEs ? "Vista rápida" : "Quick view"}
                     </button>
+
+                    <Link
+                      href={`/${lang}/cases/${getCaseSlugById(project.id)}`}
+                      className="inline-flex items-center gap-1 px-3 py-2 rounded-full text-xs font-medium text-purple-700 dark:text-purple-300 bg-purple-500/10 border border-purple-500/25 hover:bg-purple-500/20 transition-colors cursor-pointer"
+                    >
+                      <span>{isEs ? "Caso completo" : "Full case"}</span>
+                      <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                    </Link>
 
                     {cardDrawer.repoUrl && (
                       <>
@@ -423,12 +426,23 @@ export function BentoProjects() {
             >
               {/* Drawer Sticky Header */}
               <div className="px-6 sm:px-8 py-5 border-b border-slate-200 dark:border-white/10 flex items-start justify-between gap-4 shrink-0 bg-white/95 dark:bg-[#0b0b12]/95 backdrop-blur-md">
-                <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white leading-tight">
-                  {activeDrawer.title}
-                </h2>
+                <div className="space-y-1">
+                  <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white leading-tight">
+                    {activeDrawer.title}
+                  </h2>
+                  <Link
+                    href={`/${lang}/cases/${activeDrawer.slug}`}
+                    className="inline-flex items-center gap-1 text-xs font-medium text-purple-600 dark:text-purple-400 hover:underline cursor-pointer"
+                  >
+                    <span>
+                      {isEs ? "Abrir página del caso de estudio" : "Open dedicated case page"}
+                    </span>
+                    <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                  </Link>
+                </div>
                 <button
                   type="button"
-                  aria-label="Cerrar panel"
+                  aria-label={isEs ? "Cerrar panel" : "Close panel"}
                   onClick={() => {
                     setSelectedId(null);
                     setShowPipeline(false);

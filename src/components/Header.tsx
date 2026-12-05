@@ -11,6 +11,7 @@ import {
   Moon,
   ChevronDown,
   Check,
+  Calendar,
 } from "lucide-react";
 import { usePreferences } from "@/context/PreferencesContext";
 import { UI_COPY } from "@/data/translations";
@@ -50,18 +51,27 @@ export function Header() {
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
+  const getLocalizedHref = (href: string) => {
+    if (href.startsWith("/#")) {
+      return `/${lang}${href.slice(1)}`;
+    }
+    return href;
+  };
+
   const handleNavClick = (
     e: React.MouseEvent<HTMLAnchorElement>,
     href: string
   ) => {
-    if (href.startsWith("/#") && typeof window !== "undefined") {
-      if (window.location.pathname === "/") {
+    if (href.includes("#") && typeof window !== "undefined") {
+      const p = window.location.pathname;
+      const isHomeRoute = p === "/" || p === "/es" || p === "/en";
+      if (isHomeRoute) {
         e.preventDefault();
-        const id = href.replace("/#", "");
+        const id = href.split("#")[1];
         const target = document.getElementById(id);
         if (target) {
           target.scrollIntoView({ behavior: "smooth" });
-          window.history.pushState(null, "", href);
+          window.history.pushState(null, "", `#${id}`);
         }
       }
     }
@@ -79,7 +89,7 @@ export function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
         {/* Left: Profile Photo Logo */}
         <Link
-          href="/"
+          href={`/${lang}`}
           aria-label={isEs ? "Ir al inicio - Brayan Pulido" : "Go to home - Brayan Pulido"}
           className="flex items-center gap-2 sm:gap-2.5 group focus:outline-none min-w-0 shrink"
         >
@@ -100,16 +110,19 @@ export function Header() {
 
           {/* Center: Navigation Links (Desktop) */}
           <nav className="hidden lg:flex items-center gap-1 px-2 py-1.5 rounded-full glass-card">
-            {copy.nav.map((item) => (
-              <a
-                key={item.href}
-                href={item.href}
-                onClick={(e) => handleNavClick(e, item.href)}
-                className="px-4 py-1.5 text-sm text-slate-600 hover:text-slate-950 dark:text-slate-300 dark:hover:text-white rounded-full hover:bg-slate-900/[0.05] dark:hover:bg-white/[0.06] transition-colors"
-              >
-                {item.label}
-              </a>
-            ))}
+            {copy.nav.map((item) => {
+              const targetHref = getLocalizedHref(item.href);
+              return (
+                <Link
+                  key={item.href}
+                  href={targetHref}
+                  onClick={(e) => handleNavClick(e, targetHref)}
+                  className="px-4 py-1.5 text-sm text-slate-600 hover:text-slate-950 dark:text-slate-300 dark:hover:text-white rounded-full hover:bg-slate-900/[0.05] dark:hover:bg-white/[0.06] transition-colors"
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
           </nav>
 
           {/* Right: Language Submenu + Theme Submenu + Schedule + CTA */}
@@ -255,14 +268,14 @@ export function Header() {
               </AnimatePresence>
             </div>
 
-            {/* Unified High-Impact Primary CTA */}
+            {/* Schedule 30-min button (/schedule) */}
             <Link
-              href="/#contacto"
-              onClick={(e) => handleNavClick(e, "/#contacto")}
+              href={`/${lang}#contacto`}
+              onClick={(e) => handleNavClick(e, `/${lang}#contacto`)}
               className="hidden sm:inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-violet-600 hover:from-purple-500 hover:to-violet-500 border border-purple-400/30 shadow-[0_6px_22px_rgba(139,92,246,0.32)] hover:shadow-[0_8px_28px_rgba(168,85,247,0.5)] hover:-translate-y-0.5 active:translate-y-0 transition-all cursor-pointer"
             >
-              <span>{copy.headerCta}</span>
-              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+              <Calendar className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
+              <span>{isEs ? "Contáctame" : "Let's Talk"}</span>
             </Link>
 
             {/* Mobile menu toggle */}
@@ -275,8 +288,8 @@ export function Header() {
                     ? "Cerrar menú de navegación"
                     : "Close navigation menu"
                   : isEs
-                  ? "Abrir menú de navegación"
-                  : "Open navigation menu"
+                    ? "Abrir menú de navegación"
+                    : "Open navigation menu"
               }
               onClick={() => setMobileOpen((prev) => !prev)}
               className="lg:hidden p-2.5 rounded-xl glass-card text-slate-700 dark:text-slate-200 hover:text-slate-950 dark:hover:text-white cursor-pointer"
@@ -289,25 +302,28 @@ export function Header() {
         {/* Mobile Drawer */}
         {mobileOpen && (
           <div className="lg:hidden mt-3 mx-4 p-4 rounded-2xl glass-card border border-slate-200 dark:border-white/10 bg-white/95 dark:bg-[#0a0a0a]/95 space-y-2 shadow-xl">
-            {copy.nav.map((item) => (
-              <a
-                key={item.href}
-                href={item.href}
-                onClick={(e) => {
-                  setMobileOpen(false);
-                  handleNavClick(e, item.href);
-                }}
-                className="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:text-slate-950 dark:text-slate-200 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/[0.06] transition-colors"
-              >
-                {item.label}
-              </a>
-            ))}
+            {copy.nav.map((item) => {
+              const targetHref = getLocalizedHref(item.href);
+              return (
+                <Link
+                  key={item.href}
+                  href={targetHref}
+                  onClick={(e) => {
+                    setMobileOpen(false);
+                    handleNavClick(e, targetHref);
+                  }}
+                  className="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:text-slate-950 dark:text-slate-200 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/[0.06] transition-colors"
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
 
             <Link
-              href="/#contacto"
+              href={`/${lang}#contacto`}
               onClick={(e) => {
                 setMobileOpen(false);
-                handleNavClick(e, "/#contacto");
+                handleNavClick(e, `/${lang}#contacto`);
               }}
               className="flex items-center justify-center gap-2 w-full mt-2 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-violet-600 shadow-[0_4px_20px_rgba(139,92,246,0.35)]"
             >
