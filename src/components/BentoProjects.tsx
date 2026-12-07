@@ -18,6 +18,7 @@ import {
 import { CLIENTS_SOCIAL_PROOF, CONTACT_INFO } from "@/data/portfolio";
 import { usePreferences } from "@/context/PreferencesContext";
 import { UI_COPY, getBentoProjects } from "@/data/translations";
+import { VideoShowcase } from "./VideoShowcase";
 import {
   getCaseSlugById,
   getCountryCode,
@@ -223,7 +224,7 @@ export function BentoProjects() {
     <section id="trabajos" className="relative py-16 sm:py-24 scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Brands & Teams Strip ABOVE Projects */}
-        <div className="pb-14 mb-14 border-b border-slate-200 dark:border-white/10">
+        <div className="pb-14 mb-12 border-b border-slate-200 dark:border-white/10">
           <p className="text-center text-xs font-mono uppercase tracking-widest text-slate-400 dark:text-slate-500 mb-7">
             {isEs
               ? "Marcas y equipos que han confiado en mi trabajo"
@@ -270,6 +271,9 @@ export function BentoProjects() {
             ))}
           </div>
         </div>
+
+        {/* Full-Width Dark Video Showcase below Brands */}
+        <VideoShowcase embedded />
 
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
