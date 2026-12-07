@@ -43,14 +43,24 @@ export async function generateMetadata({
       title,
       description,
       url: `${SITE_URL}/${lang}`,
+      siteName: "Brayan Pulido — Portfolio",
       locale: isEs ? "es_VE" : "en_US",
       alternateLocale: isEs ? ["en_US"] : ["es_VE"],
       type: "profile",
+      images: [
+        {
+          url: `${SITE_URL}/${lang}/opengraph-image`,
+          width: 1200,
+          height: 630,
+          alt: title,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: [`${SITE_URL}/${lang}/opengraph-image`],
     },
   };
 }
