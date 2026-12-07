@@ -121,22 +121,24 @@ export const BENTO_PROJECTS: BentoProject[] = [
   {
     id: "orca-quimica",
     title: "Agente Comercial de IA Omnicanal — Orca Química",
-    category: "n8n · Chatwoot · Gemini API · WhatsApp Cloud API",
+    category: "n8n · Chatwoot · Docker · Self-Hosted · Gemini API",
     format: "Caso de Estudio (Colaboración con Creando Visual)",
     subtitle:
-      "Asistente virtual en WhatsApp (Meta API), n8n y Chatwoot impulsado por Gemini API para consulta de catálogo de pinturas, envío de imágenes, transcripción de voz, sucursales y conversión en tiempo real con tasa BCV.",
+      "Asistente virtual self-hosted en Docker con WhatsApp (Meta API), n8n y Chatwoot impulsado por Gemini API para catálogo de pinturas, envío de imágenes, voz, sucursales y conversión en tiempo real con tasa BCV.",
     description:
-      "Sistema de automatización conversacional end-to-end desarrollado para ORCA Chemicals Tecnología Química, C.A. en colaboración con Creando Visual. Conectado a la API Oficial de WhatsApp (Meta), n8n, Chatwoot y Google Gemini API para atención comercial 24/7: fichas técnicas, envío de imágenes de presentaciones, transcripción de notas de voz, puntos de venta y cálculo de precios al instante con tasa oficial BCV.",
+      "Sistema de automatización conversacional end-to-end desplegado en infraestructura propia (Self-Hosted con Docker & Docker Compose) para ORCA Chemicals Tecnología Química, C.A. en colaboración con Creando Visual. Conecta la API Oficial de WhatsApp (Meta), n8n, Chatwoot y Google Gemini API para atención comercial 24/7: fichas técnicas, envío de imágenes, transcripción de voz, puntos de venta y conversión instantánea con tasa oficial BCV.",
     stack: [
-      "n8n",
-      "Chatwoot",
+      "n8n (Self-Hosted)",
+      "Chatwoot (Self-Hosted)",
+      "Docker & Docker Compose",
       "Google Gemini API",
       "WhatsApp Cloud API (Meta)",
       "Integración API BCV",
       "Procesamiento Multimodal (Voz & Imágenes)",
-      "Webhooks & REST APIs",
+      "Reverse Proxy, SSL & Webhooks",
     ],
     results: [
+      "Self-Hosted · Infraestructura aislada en Docker & Compose",
       "24/7 · Atención Inmediata en WhatsApp",
       "Tasa BCV · Cálculo de Precios en Tiempo Real",
       "Multimodal · Lectura de Voz + Envío de Catálogo Visual",

@@ -43,7 +43,7 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
                 {isEs ? "Agente IA · Orca Química" : "AI Agent · Orca Química"}
               </p>
               <p className="text-[10px] text-[#3D3D6B] dark:text-[#9A9AEE] truncate">
-                WhatsApp API + Gemini + n8n
+                Docker · Self-Hosted · Gemini
               </p>
             </div>
           </div>
@@ -53,7 +53,7 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
         </div>
         <div className="ml-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-[#C5C5F5] dark:border-[#6F6FE5]/30 shadow-sm flex items-center justify-between gap-2">
           <span className="text-[10px] font-medium text-[#3D3D6B] dark:text-[#C5C5F5]">
-            {isEs ? "Voz · Catálogo · Tasa BCV" : "Voice · Catalog · BCV Rate"}
+            {isEs ? "n8n · WhatsApp · Tasa BCV" : "n8n · WhatsApp · BCV Rate"}
           </span>
           <span className="text-[10px] font-bold text-[#4343D7] dark:text-[#9A9AEE]">
             Chatwoot

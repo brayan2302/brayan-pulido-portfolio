@@ -34,14 +34,19 @@ const DRAWERS_EN: Record<string, ProjectDrawerData> = {
     title: "Omnichannel AI Sales Agent for Orca Química",
     seoTitle: "Omnichannel AI Sales Agent — Orca Química Case Study",
     seoDescription:
-      "Case study: WhatsApp Cloud API, n8n, Chatwoot, and Google Gemini API AI sales assistant with multimodal voice/image catalog and real-time BCV rate conversion.",
+      "Case study: Self-hosted Docker stack with WhatsApp Cloud API, n8n, Chatwoot, and Google Gemini API for multimodal voice/image catalog and real-time BCV rate conversion.",
     overview:
-      "End-to-end conversational automation system developed for ORCA Chemicals Tecnología Química, C.A. (manufacturer of architectural and industrial paints and coatings in Venezuela) in collaboration with Creando Visual. Connected directly to Meta's official WhatsApp Cloud API, n8n, Chatwoot, and Google Gemini API, the assistant automates 24/7 commercial support: answering technical product line questions, sending product presentation images, transcribing voice notes, sharing branch/distributor locations, and calculating instant prices using the real-time BCV official exchange rate.",
+      "End-to-end conversational automation system developed on dedicated Self-Hosted infrastructure (Docker & Docker Compose) for ORCA Chemicals Tecnología Química, C.A. (manufacturer of architectural and industrial paints and coatings in Venezuela) in collaboration with Creando Visual. Running self-hosted n8n and Chatwoot instances connected directly to Meta's official WhatsApp Cloud API and Google Gemini API, the assistant automates 24/7 commercial support: answering technical product line questions, sending product presentation images, transcribing voice notes, sharing branch/distributor locations, and calculating instant prices using the real-time BCV official exchange rate.",
     responsibilities: [
+      {
+        label: "Self-Hosted Infrastructure & Docker",
+        detail:
+          "Provisioned and orchestrated production Self-Hosted environments using Docker and Docker Compose for n8n, Chatwoot, PostgreSQL, and Redis — with persistent volumes, isolated container networks, SSL termination via reverse proxy, and zero third-party automation seat limits.",
+      },
       {
         label: "Workflow Architecture & Orchestration (n8n)",
         detail:
-          "Designed and implemented core workflows connecting Meta WhatsApp Business API webhooks with the n8n agent engine and persistent conversational memory.",
+          "Designed and implemented core workflows connecting Meta WhatsApp Business API webhooks with the self-hosted n8n agent engine and persistent conversational memory.",
       },
       {
         label: "Multimodal Integration with Gemini API",
@@ -56,23 +61,25 @@ const DRAWERS_EN: Record<string, ProjectDrawerData> = {
       {
         label: "Omnichannel Inbox & Human Handoff (Chatwoot)",
         detail:
-          "Integrated Chatwoot to centralize conversations, tag prospects by buying intent, and seamlessly transfer the chat to sales reps when the customer is ready to close.",
+          "Integrated self-hosted Chatwoot to centralize conversations, tag prospects by buying intent, and seamlessly transfer the chat to sales reps when the customer is ready to close.",
       },
     ],
     stack: [
-      "n8n",
-      "Chatwoot",
+      "Self-Hosted",
+      "Docker & Docker Compose",
+      "n8n (Self-Hosted)",
+      "Chatwoot (Self-Hosted)",
       "Google Gemini API",
       "WhatsApp Cloud API (Meta)",
       "BCV Rate API",
       "Multimodal AI (Voice & Images)",
-      "Webhooks & REST APIs",
+      "Reverse Proxy, SSL & REST APIs",
     ],
     metrics: [
+      { value: "Docker", label: "Self-Hosted Infrastructure" },
       { value: "24/7", label: "Instant WhatsApp Support" },
       { value: "BCV Rate", label: "Real-Time Price Calculation" },
       { value: "Multimodal", label: "Voice Notes + Visual Catalog" },
-      { value: "Chatwoot", label: "Unified Inbox & Sales Handoff" },
     ],
     feedback: {
       author: "Creando Visual",
@@ -376,14 +383,19 @@ const DRAWERS_ES: Record<string, ProjectDrawerData> = {
     title: "Agente Comercial de IA Omnicanal para Orca Química",
     seoTitle: "Agente Comercial de IA Omnicanal — Orca Química | Caso de Estudio",
     seoDescription:
-      "Caso de estudio: Agente IA en WhatsApp Cloud API, n8n, Chatwoot y Google Gemini API con lectura de voz, catálogo visual y tasa BCV en tiempo real.",
+      "Caso de estudio: Stack Self-Hosted en Docker con WhatsApp Cloud API, n8n, Chatwoot y Google Gemini API con lectura de voz, catálogo visual y tasa BCV en tiempo real.",
     overview:
-      "Sistema de automatización conversacional end-to-end desarrollado para ORCA Chemicals Tecnología Química, C.A. (empresa fabricante de pinturas y recubrimientos arquitectónicos e industriales en Venezuela), en colaboración con la agencia Creando Visual. Conectado directamente a la API Oficial de WhatsApp (Meta), n8n, Chatwoot y Google Gemini API, el asistente automatiza la atención comercial 24/7: responde consultas técnicas sobre líneas de productos, envía imágenes de presentaciones, transcribe notas de voz, indica ubicaciones de puntos de venta y calcula precios actualizados al instante consultando la tasa oficial del Banco Central de Venezuela (BCV).",
+      "Sistema de automatización conversacional end-to-end desplegado sobre infraestructura propia (Self-Hosted con Docker & Docker Compose) para ORCA Chemicals Tecnología Química, C.A. (empresa fabricante de pinturas y recubrimientos arquitectónicos e industriales en Venezuela), en colaboración con la agencia Creando Visual. Operando instancias dedicadas de n8n y Chatwoot conectadas directamente a la API Oficial de WhatsApp (Meta) y Google Gemini API, el asistente automatiza la atención comercial 24/7: responde consultas técnicas sobre líneas de productos, envía imágenes de presentaciones, transcribe notas de voz, indica ubicaciones de puntos de venta y calcula precios actualizados al instante consultando la tasa oficial del Banco Central de Venezuela (BCV).",
     responsibilities: [
+      {
+        label: "Infraestructura Self-Hosted & Docker",
+        detail:
+          "Aprovisioné y orquesté el entorno de producción Self-Hosted con Docker y Docker Compose para n8n, Chatwoot, PostgreSQL y Redis — con volúmenes persistentes, redes aisladas entre contenedores, certificados SSL mediante reverse proxy y control total de datos sin límites de suscripciones SaaS.",
+      },
       {
         label: "Arquitectura de Flujos & Orquestación (n8n)",
         detail:
-          "Diseñé e implementé los workflows principales conectando webhooks de Meta WhatsApp Business API con el motor de agentes en n8n y persistencia de memoria conversacional.",
+          "Diseñé e implementé los workflows principales conectando webhooks de Meta WhatsApp Business API con el motor de agentes en n8n self-hosted y persistencia de memoria conversacional.",
       },
       {
         label: "Integración Multimodal con Gemini API",
@@ -398,23 +410,25 @@ const DRAWERS_ES: Record<string, ProjectDrawerData> = {
       {
         label: "Bandeja Omnicanal & Handoff Humano (Chatwoot)",
         detail:
-          "Integré Chatwoot como centro de atención para centralizar conversaciones, etiquetar prospectos según intención y transferir el chat a asesores comerciales cuando el cliente está listo para cerrar pedido.",
+          "Integré Chatwoot self-hosted como centro de atención para centralizar conversaciones, etiquetar prospectos según intención y transferir el chat a asesores comerciales cuando el cliente está listo para cerrar pedido.",
       },
     ],
     stack: [
-      "n8n",
-      "Chatwoot",
+      "Self-Hosted",
+      "Docker & Docker Compose",
+      "n8n (Self-Hosted)",
+      "Chatwoot (Self-Hosted)",
       "Google Gemini API",
       "WhatsApp Cloud API (Meta)",
       "Integración API BCV",
       "Procesamiento Multimodal (Voz & Imágenes)",
-      "Webhooks & REST APIs",
+      "Reverse Proxy, SSL & REST APIs",
     ],
     metrics: [
+      { value: "Docker", label: "Infraestructura Self-Hosted" },
       { value: "24/7", label: "Atención Inmediata en WhatsApp" },
       { value: "Tasa BCV", label: "Cálculo de Precios en Tiempo Real" },
       { value: "Multimodal", label: "Lectura de Voz + Catálogo Visual" },
-      { value: "Chatwoot", label: "Bandeja Unificada y Escalado" },
     ],
     feedback: {
       author: "Creando Visual",

@@ -356,22 +356,24 @@ export function getBentoProjects(lang: Lang): BentoProject[] {
     {
       id: "orca-quimica",
       title: "Omnichannel AI Sales Agent — Orca Química",
-      category: "n8n · Chatwoot · Gemini API · WhatsApp Cloud API",
+      category: "n8n · Chatwoot · Docker · Self-Hosted · Gemini API",
       format: "Case Study (Creando Visual Partner)",
       subtitle:
-        "WhatsApp (Meta API), n8n, and Chatwoot virtual assistant powered by Gemini API for paint catalog lookup, product images, voice note transcription, store locations, and real-time BCV rate pricing.",
+        "Self-hosted Docker virtual assistant running WhatsApp (Meta API), n8n, and Chatwoot powered by Gemini API for paint catalog lookup, product images, voice transcription, store locations, and real-time BCV rate pricing.",
       description:
-        "End-to-end conversational automation system built for ORCA Chemicals Tecnología Química, C.A. in partnership with Creando Visual. Integrates Meta WhatsApp Cloud API, n8n, Chatwoot, and Google Gemini API for 24/7 commercial support: technical specs, product images, voice note comprehension, branch locations, and instant BCV exchange rate conversions.",
+        "End-to-end conversational automation system deployed on dedicated Self-Hosted infrastructure using Docker & Docker Compose for ORCA Chemicals Tecnología Química, C.A. in partnership with Creando Visual. Integrates Meta WhatsApp Cloud API, n8n, Chatwoot, and Google Gemini API for 24/7 commercial support: technical specs, product images, voice note comprehension, branch locations, and instant BCV exchange rate conversions.",
       stack: [
-        "n8n",
-        "Chatwoot",
+        "n8n (Self-Hosted)",
+        "Chatwoot (Self-Hosted)",
+        "Docker & Docker Compose",
         "Google Gemini API",
         "WhatsApp Cloud API (Meta)",
         "BCV Rate API",
         "Multimodal AI (Voice & Images)",
-        "Webhooks & REST APIs",
+        "Reverse Proxy, SSL & Webhooks",
       ],
       results: [
+        "Self-Hosted · Containerized Infrastructure on Docker & Compose",
         "24/7 · Instant WhatsApp Commercial Support",
         "BCV Rate · Real-Time Price Conversion",
         "Multimodal · Voice Transcription + Visual Catalog Delivery",
