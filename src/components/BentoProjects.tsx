@@ -7,11 +7,8 @@ import {
   ArrowRight,
   ArrowUpRight,
   Check,
-  CheckCircle2,
-  Sparkles,
   Star,
   Video,
-  Workflow,
   X,
   Zap,
 } from "lucide-react";
@@ -26,17 +23,17 @@ import {
 } from "@/data/project-drawers";
 import { TextReveal } from "./TextReveal";
 import { Pipeline } from "./Pipeline";
-import { TechBadge } from "./TechBadge";
+import { TechBadge, TechLogo } from "./TechBadge";
 import { CircleFlag } from "./CircleFlag";
 
 function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
   if (id === "orca-quimica") {
     return (
-      <div className="w-full max-w-[265px] space-y-2 -rotate-1 group-hover:rotate-0 transition-transform duration-300">
+      <div className="w-full max-w-[270px] space-y-2 -rotate-1 group-hover:rotate-0 transition-transform duration-300">
         <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-[#C5C5F5] dark:border-[#6F6FE5]/35 shadow-md flex items-center justify-between gap-2">
-          <div className="flex items-center gap-2 min-w-0">
-            <span className="w-7 h-7 rounded-lg bg-[#4343D7] text-white flex items-center justify-center text-[10px] font-bold shrink-0">
-              BOT
+          <div className="flex items-center gap-2.5 min-w-0">
+            <span className="w-8 h-8 rounded-full bg-[#F0F0FC] dark:bg-[#4343D7]/20 border border-[#C5C5F5] dark:border-[#6F6FE5]/35 flex items-center justify-center shrink-0">
+              <TechLogo name="WhatsApp" className="w-4 h-4" />
             </span>
             <div className="min-w-0">
               <p className="text-[11px] font-bold text-[#0E0E55] dark:text-[#F0F0FC] truncate">
@@ -51,12 +48,15 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
             24/7
           </span>
         </div>
-        <div className="ml-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-[#C5C5F5] dark:border-[#6F6FE5]/30 shadow-sm flex items-center justify-between gap-2">
-          <span className="text-[10px] font-medium text-[#3D3D6B] dark:text-[#C5C5F5]">
-            {isEs ? "n8n · WhatsApp · Tasa BCV" : "n8n · WhatsApp · BCV Rate"}
-          </span>
+        <div className="ml-3 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-[#C5C5F5] dark:border-[#6F6FE5]/30 shadow-sm flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <TechLogo name="n8n" className="w-3.5 h-3.5" />
+            <TechLogo name="Docker" className="w-3.5 h-3.5" />
+            <TechLogo name="Gemini" className="w-3.5 h-3.5" />
+            <TechLogo name="Chatwoot" className="w-3.5 h-3.5" />
+          </div>
           <span className="text-[10px] font-bold text-[#4343D7] dark:text-[#9A9AEE]">
-            Chatwoot
+            {isEs ? "Tasa BCV" : "BCV Rate"}
           </span>
         </div>
       </div>
@@ -65,31 +65,36 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
 
   if (id === "widestep") {
     return (
-      <div className="w-full max-w-[260px] space-y-2 -rotate-1 group-hover:rotate-0 transition-transform duration-300">
+      <div className="w-full max-w-[270px] space-y-2 -rotate-1 group-hover:rotate-0 transition-transform duration-300">
         <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-slate-200/90 dark:border-white/15 shadow-md flex items-center justify-between gap-2">
-          <div className="flex items-center gap-2 min-w-0">
-            <span className="w-7 h-7 rounded-lg bg-[#4343D7] text-white flex items-center justify-center text-[10px] font-bold shrink-0">
-              AI
+          <div className="flex items-center gap-2.5 min-w-0">
+            <span className="w-8 h-8 rounded-full bg-[#F0F0FC] dark:bg-[#4343D7]/20 border border-[#C5C5F5] dark:border-[#6F6FE5]/35 flex items-center justify-center shrink-0">
+              <TechLogo name="Claude" className="w-4 h-4" />
             </span>
             <div className="min-w-0">
               <p className="text-[11px] font-bold text-[#0E0E55] dark:text-[#F0F0FC] truncate">
                 {isEs ? "Generador de Listicles" : "AI Listicle Engine"}
               </p>
               <p className="text-[10px] text-slate-500 dark:text-slate-400 truncate">
-                {isEs ? "Next.js + Supabase + Claude" : "Next.js + Supabase + Claude"}
+                Next.js + Supabase + Claude
               </p>
             </div>
           </div>
-          <span className="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-[10px] font-semibold shrink-0">
-            Vercel
+          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-[10px] font-semibold shrink-0">
+            <TechLogo name="Vercel" className="w-3 h-3" />
+            <span>Vercel</span>
           </span>
         </div>
-        <div className="ml-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-[#9A9AEE]/40 shadow-sm flex items-center justify-between gap-2">
-          <span className="text-[10px] font-medium text-slate-700 dark:text-slate-300">
-            {isEs ? "Demo en vivo y código" : "Live demo & repo"}
-          </span>
-          <span className="text-[10px] font-bold text-[#4343D7] dark:text-[#6F6FE5]">
-            GitHub
+        <div className="ml-3 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-[#9A9AEE]/40 shadow-sm flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <TechLogo name="Next.js" className="w-3.5 h-3.5" />
+            <TechLogo name="Supabase" className="w-3.5 h-3.5" />
+            <TechLogo name="n8n" className="w-3.5 h-3.5" />
+            <TechLogo name="Mistral AI" className="w-3.5 h-3.5" />
+          </div>
+          <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[#4343D7] dark:text-[#6F6FE5]">
+            <TechLogo name="GitHub" className="w-3 h-3" />
+            <span>GitHub</span>
           </span>
         </div>
       </div>
@@ -98,25 +103,35 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
 
   if (id === "kimmon") {
     return (
-      <div className="w-full max-w-[260px] space-y-2 rotate-1 group-hover:rotate-0 transition-transform duration-300">
+      <div className="w-full max-w-[270px] space-y-2 rotate-1 group-hover:rotate-0 transition-transform duration-300">
         <div className="flex flex-wrap gap-1.5 justify-center">
-          {["Figma UI", "Next.js", "LinkedIn B2B"].map((chip) => (
+          {[
+            { label: "Figma UI", icon: "Figma" },
+            { label: "Next.js", icon: "Next.js" },
+            { label: "LinkedIn", icon: "LinkedIn" },
+          ].map((chip) => (
             <span
-              key={chip}
-              className="px-2.5 py-1 rounded-lg bg-white dark:bg-[#14141e] border border-slate-200 dark:border-white/15 shadow-xs text-[10px] font-semibold text-slate-700 dark:text-slate-200"
+              key={chip.label}
+              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white dark:bg-[#14141e] border border-slate-200 dark:border-white/15 shadow-xs text-[10px] font-semibold text-slate-700 dark:text-slate-200"
             >
-              {chip}
+              <TechLogo name={chip.icon} className="w-3 h-3" />
+              <span>{chip.label}</span>
             </span>
           ))}
         </div>
         <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-emerald-500/35 shadow-md flex items-center justify-between gap-2">
-          <div>
-            <p className="text-[11px] font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
-              {isEs ? "Sistema Modular B2B" : "Modular B2B System"}
-            </p>
-            <p className="text-[10px] text-slate-500 dark:text-slate-400">
-              {isEs ? "Embudos LinkedIn" : "LinkedIn outreach"}
-            </p>
+          <div className="flex items-center gap-2">
+            <span className="w-7 h-7 rounded-full bg-[#F0F0FC] dark:bg-[#4343D7]/20 border border-[#C5C5F5] dark:border-[#6F6FE5]/35 flex items-center justify-center shrink-0">
+              <TechLogo name="Framer Motion" className="w-3.5 h-3.5" />
+            </span>
+            <div>
+              <p className="text-[11px] font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
+                {isEs ? "Sistema Modular B2B" : "Modular B2B System"}
+              </p>
+              <p className="text-[10px] text-slate-500 dark:text-slate-400">
+                {isEs ? "Embudos LinkedIn" : "LinkedIn outreach"}
+              </p>
+            </div>
           </div>
           <span className="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-[10px] font-semibold">
             Live
@@ -128,10 +143,12 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
 
   if (id === "creandovisual") {
     return (
-      <div className="w-full max-w-[260px] space-y-2 -rotate-1 group-hover:rotate-0 transition-transform duration-300">
+      <div className="w-full max-w-[270px] space-y-2 -rotate-1 group-hover:rotate-0 transition-transform duration-300">
         <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-[#9A9AEE]/35 shadow-md flex items-center justify-between gap-2">
-          <div className="flex items-center gap-2">
-            <Sparkles className="w-4 h-4 text-[#4343D7] dark:text-[#6F6FE5] shrink-0" />
+          <div className="flex items-center gap-2.5">
+            <span className="w-8 h-8 rounded-full bg-[#F0F0FC] dark:bg-[#4343D7]/20 border border-[#C5C5F5] dark:border-[#6F6FE5]/35 flex items-center justify-center shrink-0">
+              <TechLogo name="Next.js" className="w-4 h-4" />
+            </span>
             <div>
               <p className="text-[11px] font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
                 {isEs ? "Landing Next.js + IA" : "Next.js + AI Landing"}
@@ -145,11 +162,15 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
             Fast
           </span>
         </div>
-        <div className="mr-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-emerald-500/35 shadow-sm flex items-center justify-between gap-2">
-          <span className="text-[10px] font-medium text-slate-700 dark:text-slate-300">
-            {isEs ? "Agenda directa WhatsApp" : "Direct WhatsApp booking"}
-          </span>
-          <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" />
+        <div className="mr-3 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-emerald-500/35 shadow-sm flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <TechLogo name="ImageKit" className="w-3.5 h-3.5" />
+            <TechLogo name="Tailwind CSS" className="w-3.5 h-3.5" />
+            <span className="text-[10px] font-medium text-slate-700 dark:text-slate-300">
+              {isEs ? "Agenda WhatsApp" : "WhatsApp booking"}
+            </span>
+          </div>
+          <TechLogo name="WhatsApp" className="w-3.5 h-3.5" />
         </div>
       </div>
     );
@@ -157,7 +178,7 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
 
   if (id === "reels-tiktok") {
     return (
-      <div className="w-full max-w-[260px] space-y-2 rotate-1 group-hover:rotate-0 transition-transform duration-300">
+      <div className="w-full max-w-[270px] space-y-2 rotate-1 group-hover:rotate-0 transition-transform duration-300">
         <div className="grid grid-cols-4 gap-1.5 text-center">
           {["0:03", "B-Roll", "SFX", "CTA"].map((step, i) => (
             <div
@@ -173,9 +194,11 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
           ))}
         </div>
         <div className="p-2.5 rounded-xl bg-white dark:bg-[#14141e] border border-emerald-500/35 shadow-md flex items-center justify-between gap-2">
-          <span className="text-[11px] font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
-            {isEs ? "Retención 3 primeros seg." : "First 3s Retention"}
-          </span>
+          <div className="flex items-center gap-2">
+            <TechLogo name="CapCut" className="w-3.5 h-3.5" />
+            <TechLogo name="DaVinci Resolve" className="w-3.5 h-3.5" />
+            <TechLogo name="TikTok" className="w-3.5 h-3.5" />
+          </div>
           <span className="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-[10px] font-semibold">
             9:16
           </span>
@@ -186,22 +209,27 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
 
   if (id === "n8n-flows") {
     return (
-      <div className="w-full max-w-[260px] space-y-2 -rotate-1 group-hover:rotate-0 transition-transform duration-300">
+      <div className="w-full max-w-[270px] space-y-2 -rotate-1 group-hover:rotate-0 transition-transform duration-300">
         <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-[#9A9AEE]/35 shadow-md flex items-center justify-between gap-2">
           <div className="flex items-center gap-2">
-            <Workflow className="w-4 h-4 text-[#ea4b71] shrink-0" />
+            <TechLogo name="WhatsApp" className="w-4 h-4" />
             <span className="text-[11px] font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
               WhatsApp &rarr; Claude
             </span>
           </div>
-          <span className="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-[10px] font-semibold">
-            n8n
+          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-[10px] font-semibold">
+            <TechLogo name="n8n" className="w-3 h-3" />
+            <span>n8n</span>
           </span>
         </div>
-        <div className="ml-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-slate-200 dark:border-white/15 shadow-sm flex items-center justify-between gap-2">
-          <span className="text-[10px] font-medium text-slate-700 dark:text-slate-300">
-            {isEs ? "Sync CRM automático 24/7" : "24/7 Auto CRM Sync"}
-          </span>
+        <div className="ml-3 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-slate-200 dark:border-white/15 shadow-sm flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <TechLogo name="Claude" className="w-3.5 h-3.5" />
+            <TechLogo name="OpenAI" className="w-3.5 h-3.5" />
+            <span className="text-[10px] font-medium text-slate-700 dark:text-slate-300">
+              {isEs ? "Sync CRM 24/7" : "24/7 CRM Sync"}
+            </span>
+          </div>
           <Zap className="w-3.5 h-3.5 text-amber-500" />
         </div>
       </div>
@@ -209,20 +237,26 @@ function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
   }
 
   return (
-    <div className="w-full max-w-[260px] space-y-2 rotate-1 group-hover:rotate-0 transition-transform duration-300">
+    <div className="w-full max-w-[270px] space-y-2 rotate-1 group-hover:rotate-0 transition-transform duration-300">
       <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-[#9A9AEE]/35 shadow-md flex items-center justify-between gap-2">
-        <span className="text-[11px] font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
-          Next.js + TypeScript
-        </span>
+        <div className="flex items-center gap-2">
+          <TechLogo name="Next.js" className="w-4 h-4" />
+          <TechLogo name="TypeScript" className="w-4 h-4" />
+          <span className="text-[11px] font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
+            Next.js + TS
+          </span>
+        </div>
         <span className="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-[10px] font-semibold">
           SSR
         </span>
       </div>
-      <div className="mr-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-slate-200 dark:border-white/15 shadow-sm flex items-center justify-between gap-2">
-        <span className="text-[10px] font-medium text-slate-700 dark:text-slate-300">
-          {isEs ? "Tema Claro / Oscuro" : "Light / Dark Theme"}
-        </span>
-        <span className="text-[10px] font-mono font-bold text-[#4343D7] dark:text-[#6F6FE5]">
+      <div className="mr-3 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-[#C5C5F5] dark:border-[#6F6FE5]/30 shadow-sm flex items-center justify-between gap-2">
+        <div className="flex items-center gap-2">
+          <TechLogo name="Tailwind CSS" className="w-3.5 h-3.5" />
+          <TechLogo name="Framer Motion" className="w-3.5 h-3.5" />
+          <TechLogo name="reCAPTCHA v3" className="w-3.5 h-3.5" />
+        </div>
+        <span className="text-[10px] font-mono font-bold text-[#4343D7] dark:text-[#9A9AEE]">
           ES / EN
         </span>
       </div>
