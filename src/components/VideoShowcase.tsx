@@ -17,7 +17,7 @@ export function VideoShowcase({ embedded = false }: { embedded?: boolean }) {
     setIsPlaying(true);
     setTimeout(() => {
       if (videoRef.current) {
-        videoRef.current.play().catch(() => {});
+        videoRef.current.play().catch(() => { });
       }
     }, 50);
   };
@@ -81,7 +81,7 @@ export function VideoShowcase({ embedded = false }: { embedded?: boolean }) {
                   }
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.015]"
+                  className="w-full h-full object-cover object-[50%_18%] transition-transform duration-700 group-hover:scale-[1.015]"
                 />
 
                 {/* Indigo-tinted bottom-left vignette */}

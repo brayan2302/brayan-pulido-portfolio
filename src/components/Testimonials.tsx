@@ -44,19 +44,7 @@ export function Testimonials() {
                   <div
                     className={`w-11 h-11 rounded-full bg-gradient-to-br ${item.avatarGradient} flex items-center justify-center text-xs font-bold text-white shrink-0 shadow-sm overflow-hidden border border-slate-200 dark:border-white/15`}
                   >
-                    {item.avatarUrl ? (
-                      /* eslint-disable-next-line @next/next/no-img-element */
-                      <img
-                        src={item.avatarUrl}
-                        alt={item.author}
-                        width={44}
-                        height={44}
-                        className="w-full h-full object-cover"
-                        loading="lazy"
-                      />
-                    ) : (
-                      item.avatarInitials
-                    )}
+                    {item.avatarInitials}
                   </div>
                   <div className="min-w-0">
                     <div className="flex items-center gap-1.5">

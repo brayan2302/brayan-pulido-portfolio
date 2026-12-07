@@ -354,6 +354,33 @@ export function getBentoProjects(lang: Lang): BentoProject[] {
   if (lang === "es") return BENTO_PROJECTS;
   return [
     {
+      id: "orca-quimica",
+      title: "Omnichannel AI Sales Agent — Orca Química",
+      category: "n8n · Chatwoot · Gemini API · WhatsApp Cloud API",
+      format: "Case Study (Creando Visual Partner)",
+      subtitle:
+        "WhatsApp (Meta API), n8n, and Chatwoot virtual assistant powered by Gemini API for paint catalog lookup, product images, voice note transcription, store locations, and real-time BCV rate pricing.",
+      description:
+        "End-to-end conversational automation system built for ORCA Chemicals Tecnología Química, C.A. in partnership with Creando Visual. Integrates Meta WhatsApp Cloud API, n8n, Chatwoot, and Google Gemini API for 24/7 commercial support: technical specs, product images, voice note comprehension, branch locations, and instant BCV exchange rate conversions.",
+      stack: [
+        "n8n",
+        "Chatwoot",
+        "Google Gemini API",
+        "WhatsApp Cloud API (Meta)",
+        "BCV Rate API",
+        "Multimodal AI (Voice & Images)",
+        "Webhooks & REST APIs",
+      ],
+      results: [
+        "24/7 · Instant WhatsApp Commercial Support",
+        "BCV Rate · Real-Time Price Conversion",
+        "Multimodal · Voice Transcription + Visual Catalog Delivery",
+        "Chatwoot · Unified Inbox & Human Sales Handoff",
+      ],
+      size: "featured",
+      accent: "from-[#4343D7]/20 via-[#6F6FE5]/10 to-transparent",
+    },
+    {
       id: "widestep",
       title: "AI-Driven Listicle Generation",
       category: "Next.js + n8n + Claude",

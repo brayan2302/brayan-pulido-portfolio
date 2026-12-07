@@ -28,6 +28,61 @@ export interface ProjectDrawerData {
 }
 
 const DRAWERS_EN: Record<string, ProjectDrawerData> = {
+  "orca-quimica": {
+    id: "orca-quimica",
+    slug: "orca-quimica-ai-agent",
+    title: "Omnichannel AI Sales Agent for Orca Química",
+    seoTitle: "Omnichannel AI Sales Agent — Orca Química Case Study",
+    seoDescription:
+      "Case study: WhatsApp Cloud API, n8n, Chatwoot, and Google Gemini API AI sales assistant with multimodal voice/image catalog and real-time BCV rate conversion.",
+    overview:
+      "End-to-end conversational automation system developed for ORCA Chemicals Tecnología Química, C.A. (manufacturer of architectural and industrial paints and coatings in Venezuela) in collaboration with Creando Visual. Connected directly to Meta's official WhatsApp Cloud API, n8n, Chatwoot, and Google Gemini API, the assistant automates 24/7 commercial support: answering technical product line questions, sending product presentation images, transcribing voice notes, sharing branch/distributor locations, and calculating instant prices using the real-time BCV official exchange rate.",
+    responsibilities: [
+      {
+        label: "Workflow Architecture & Orchestration (n8n)",
+        detail:
+          "Designed and implemented core workflows connecting Meta WhatsApp Business API webhooks with the n8n agent engine and persistent conversational memory.",
+      },
+      {
+        label: "Multimodal Integration with Gemini API",
+        detail:
+          "Configured the AI agent to process natural text, transcribe and understand customer WhatsApp voice notes, and reply with technical sheets and product images based on purchase intent.",
+      },
+      {
+        label: "Dynamic Catalog & Real-Time BCV Rate",
+        detail:
+          "Built structured lookup tools to validate pricing per presentation (gallon, pail), automatically convert totals into bolivares using live BCV rates, and share store/distributor locations.",
+      },
+      {
+        label: "Omnichannel Inbox & Human Handoff (Chatwoot)",
+        detail:
+          "Integrated Chatwoot to centralize conversations, tag prospects by buying intent, and seamlessly transfer the chat to sales reps when the customer is ready to close.",
+      },
+    ],
+    stack: [
+      "n8n",
+      "Chatwoot",
+      "Google Gemini API",
+      "WhatsApp Cloud API (Meta)",
+      "BCV Rate API",
+      "Multimodal AI (Voice & Images)",
+      "Webhooks & REST APIs",
+    ],
+    metrics: [
+      { value: "24/7", label: "Instant WhatsApp Support" },
+      { value: "BCV Rate", label: "Real-Time Price Calculation" },
+      { value: "Multimodal", label: "Voice Notes + Visual Catalog" },
+      { value: "Chatwoot", label: "Unified Inbox & Sales Handoff" },
+    ],
+    feedback: {
+      author: "Creando Visual",
+      country: "Venezuela",
+      quote:
+        "Partnered as a white-label B2B AI implementation for Orca Química (orcaquimica.com) · Contact: creandovisual@creandovisual.com.ve",
+      spent: "B2B / White-Label AI Implementation",
+    },
+    liveUrl: "https://orcaquimica.com",
+  },
   widestep: {
     id: "widestep",
     slug: "ai-driven-listicle-generation",
@@ -316,6 +371,60 @@ const DRAWERS_EN: Record<string, ProjectDrawerData> = {
 };
 
 const DRAWERS_ES: Record<string, ProjectDrawerData> = {
+  "orca-quimica": {
+    ...DRAWERS_EN["orca-quimica"],
+    title: "Agente Comercial de IA Omnicanal para Orca Química",
+    seoTitle: "Agente Comercial de IA Omnicanal — Orca Química | Caso de Estudio",
+    seoDescription:
+      "Caso de estudio: Agente IA en WhatsApp Cloud API, n8n, Chatwoot y Google Gemini API con lectura de voz, catálogo visual y tasa BCV en tiempo real.",
+    overview:
+      "Sistema de automatización conversacional end-to-end desarrollado para ORCA Chemicals Tecnología Química, C.A. (empresa fabricante de pinturas y recubrimientos arquitectónicos e industriales en Venezuela), en colaboración con la agencia Creando Visual. Conectado directamente a la API Oficial de WhatsApp (Meta), n8n, Chatwoot y Google Gemini API, el asistente automatiza la atención comercial 24/7: responde consultas técnicas sobre líneas de productos, envía imágenes de presentaciones, transcribe notas de voz, indica ubicaciones de puntos de venta y calcula precios actualizados al instante consultando la tasa oficial del Banco Central de Venezuela (BCV).",
+    responsibilities: [
+      {
+        label: "Arquitectura de Flujos & Orquestación (n8n)",
+        detail:
+          "Diseñé e implementé los workflows principales conectando webhooks de Meta WhatsApp Business API con el motor de agentes en n8n y persistencia de memoria conversacional.",
+      },
+      {
+        label: "Integración Multimodal con Gemini API",
+        detail:
+          "Configuré el agente de IA para procesar texto natural, transcribir y comprender notas de voz de clientes en WhatsApp y responder enviando fichas técnicas junto con imágenes de productos según la intención de compra.",
+      },
+      {
+        label: "Catálogo Dinámico & Tasa BCV en Tiempo Real",
+        detail:
+          "Desarrollé herramientas de consulta estructurada para validar precios por presentación (galón, cuñete), calcular automáticamente la conversión a bolívares mediante lectura en tiempo real de la tasa BCV y compartir ubicaciones de sucursales/distribuidores.",
+      },
+      {
+        label: "Bandeja Omnicanal & Handoff Humano (Chatwoot)",
+        detail:
+          "Integré Chatwoot como centro de atención para centralizar conversaciones, etiquetar prospectos según intención y transferir el chat a asesores comerciales cuando el cliente está listo para cerrar pedido.",
+      },
+    ],
+    stack: [
+      "n8n",
+      "Chatwoot",
+      "Google Gemini API",
+      "WhatsApp Cloud API (Meta)",
+      "Integración API BCV",
+      "Procesamiento Multimodal (Voz & Imágenes)",
+      "Webhooks & REST APIs",
+    ],
+    metrics: [
+      { value: "24/7", label: "Atención Inmediata en WhatsApp" },
+      { value: "Tasa BCV", label: "Cálculo de Precios en Tiempo Real" },
+      { value: "Multimodal", label: "Lectura de Voz + Catálogo Visual" },
+      { value: "Chatwoot", label: "Bandeja Unificada y Escalado" },
+    ],
+    feedback: {
+      author: "Creando Visual",
+      country: "Venezuela",
+      quote:
+        "Implementación B2B / Marca Blanca para Orca Química (orcaquimica.com) en colaboración con Creando Visual (creandovisual@creandovisual.com.ve).",
+      spent: "Agente IA Comercial & Ventas B2B",
+    },
+    liveUrl: "https://orcaquimica.com",
+  },
   widestep: {
     ...DRAWERS_EN.widestep,
     title: "Generación de Listicles con IA",

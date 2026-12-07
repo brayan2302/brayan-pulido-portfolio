@@ -30,6 +30,39 @@ import { TechBadge } from "./TechBadge";
 import { CircleFlag } from "./CircleFlag";
 
 function ProjectCardVisual({ id, isEs }: { id: string; isEs: boolean }) {
+  if (id === "orca-quimica") {
+    return (
+      <div className="w-full max-w-[265px] space-y-2 -rotate-1 group-hover:rotate-0 transition-transform duration-300">
+        <div className="p-3 rounded-xl bg-white dark:bg-[#14141e] border border-[#C5C5F5] dark:border-[#6F6FE5]/35 shadow-md flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2 min-w-0">
+            <span className="w-7 h-7 rounded-lg bg-[#4343D7] text-white flex items-center justify-center text-[10px] font-bold shrink-0">
+              BOT
+            </span>
+            <div className="min-w-0">
+              <p className="text-[11px] font-bold text-[#0E0E55] dark:text-[#F0F0FC] truncate">
+                {isEs ? "Agente IA · Orca Química" : "AI Agent · Orca Química"}
+              </p>
+              <p className="text-[10px] text-[#3D3D6B] dark:text-[#9A9AEE] truncate">
+                WhatsApp API + Gemini + n8n
+              </p>
+            </div>
+          </div>
+          <span className="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-[10px] font-semibold shrink-0">
+            24/7
+          </span>
+        </div>
+        <div className="ml-4 px-3 py-1.5 rounded-lg bg-white/95 dark:bg-[#14141e]/90 border border-[#C5C5F5] dark:border-[#6F6FE5]/30 shadow-sm flex items-center justify-between gap-2">
+          <span className="text-[10px] font-medium text-[#3D3D6B] dark:text-[#C5C5F5]">
+            {isEs ? "Voz · Catálogo · Tasa BCV" : "Voice · Catalog · BCV Rate"}
+          </span>
+          <span className="text-[10px] font-bold text-[#4343D7] dark:text-[#9A9AEE]">
+            Chatwoot
+          </span>
+        </div>
+      </div>
+    );
+  }
+
   if (id === "widestep") {
     return (
       <div className="w-full max-w-[260px] space-y-2 -rotate-1 group-hover:rotate-0 transition-transform duration-300">

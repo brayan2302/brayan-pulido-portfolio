@@ -35,28 +35,33 @@ export const CLIENTS_SOCIAL_PROOF: Array<{
   logo: string;
   verified?: boolean;
 }> = [
-  {
-    name: "WideStep",
-    url: "https://widestepshoe.com/",
-    logo: "https://ik.imagekit.io/ns9uknww8b/Logo%20Wide%20Step.jpg",
-  },
-  {
-    name: "Kimmon",
-    url: "https://kimoon.io/",
-    logo: "https://ik.imagekit.io/ns9uknww8b/kimoon%20logo.jpg",
-  },
-  {
-    name: "Creandovisual",
-    url: "https://creandovisual.com.ve/",
-    logo: "https://ik.imagekit.io/ns9uknww8b/Logo%20Creando%20Visual.jpg",
-  },
-  {
-    name: "Winner World",
-    url: "https://www.instagram.com/winnerworldoficial/?hl=es-la",
-    logo: "https://ik.imagekit.io/ns9uknww8b/Logo%20Winner%20World.jpg",
-    verified: true,
-  },
-];
+    {
+      name: "WideStep",
+      url: "https://widestepshoe.com/",
+      logo: "https://ik.imagekit.io/ns9uknww8b/Logo%20Wide%20Step.jpg",
+    },
+    {
+      name: "Kimmon",
+      url: "https://kimoon.io/",
+      logo: "https://ik.imagekit.io/ns9uknww8b/kimoon%20logo.jpg",
+    },
+    {
+      name: "Creandovisual",
+      url: "https://creandovisual.com.ve/",
+      logo: "https://ik.imagekit.io/ns9uknww8b/Logo%20Creando%20Visual.jpg",
+    },
+    {
+      name: "Winner World",
+      url: "https://www.instagram.com/winnerworldoficial/?hl=es-la",
+      logo: "https://ik.imagekit.io/ns9uknww8b/Logo%20Winner%20World.jpg",
+      verified: true,
+    },
+    {
+      name: "Orca Química",
+      url: "https://orcaquimica.com/",
+      logo: "https://ik.imagekit.io/ns9uknww8b/logo%20orca.jpg",
+    },
+  ];
 
 export const HERO_METRICS = [
   { label: "6+ años trabajando en remoto", highlight: "6+ años" },
@@ -114,6 +119,33 @@ export interface BentoProject {
 
 export const BENTO_PROJECTS: BentoProject[] = [
   {
+    id: "orca-quimica",
+    title: "Agente Comercial de IA Omnicanal — Orca Química",
+    category: "n8n · Chatwoot · Gemini API · WhatsApp Cloud API",
+    format: "Caso de Estudio (Colaboración con Creando Visual)",
+    subtitle:
+      "Asistente virtual en WhatsApp (Meta API), n8n y Chatwoot impulsado por Gemini API para consulta de catálogo de pinturas, envío de imágenes, transcripción de voz, sucursales y conversión en tiempo real con tasa BCV.",
+    description:
+      "Sistema de automatización conversacional end-to-end desarrollado para ORCA Chemicals Tecnología Química, C.A. en colaboración con Creando Visual. Conectado a la API Oficial de WhatsApp (Meta), n8n, Chatwoot y Google Gemini API para atención comercial 24/7: fichas técnicas, envío de imágenes de presentaciones, transcripción de notas de voz, puntos de venta y cálculo de precios al instante con tasa oficial BCV.",
+    stack: [
+      "n8n",
+      "Chatwoot",
+      "Google Gemini API",
+      "WhatsApp Cloud API (Meta)",
+      "Integración API BCV",
+      "Procesamiento Multimodal (Voz & Imágenes)",
+      "Webhooks & REST APIs",
+    ],
+    results: [
+      "24/7 · Atención Inmediata en WhatsApp",
+      "Tasa BCV · Cálculo de Precios en Tiempo Real",
+      "Multimodal · Lectura de Voz + Envío de Catálogo Visual",
+      "Chatwoot · Bandeja Unificada y Escalado a Ventas",
+    ],
+    size: "featured",
+    accent: "from-[#4343D7]/20 via-[#6F6FE5]/10 to-transparent",
+  },
+  {
     id: "widestep",
     title: "AI-Driven Listicle Generation",
     category: "Next.js + n8n + Claude",
@@ -136,7 +168,7 @@ export const BENTO_PROJECTS: BentoProject[] = [
       "Proxy seguro /api/preview para previsualizar HTML sin bloqueos CORS",
     ],
     size: "featured",
-    accent: "from-[#4343D7]/20 via-[#6F6FE5]/10 to-transparent",
+    accent: "from-purple-600/30 via-violet-600/10 to-transparent",
   },
   {
     id: "kimmon",
@@ -153,7 +185,7 @@ export const BENTO_PROJECTS: BentoProject[] = [
       "Flujo de conversión alineado con outreach en LinkedIn",
     ],
     size: "medium",
-    accent: "from-[#0E0E55]/25 via-[#4343D7]/10 to-transparent",
+    accent: "from-fuchsia-600/20 via-purple-900/10 to-transparent",
   },
   {
     id: "creandovisual",
@@ -170,7 +202,7 @@ export const BENTO_PROJECTS: BentoProject[] = [
       "Flujo directo hacia agendamiento por WhatsApp",
     ],
     size: "medium",
-    accent: "from-[#6F6FE5]/20 via-[#0E0E55]/15 to-transparent",
+    accent: "from-indigo-600/20 via-violet-900/10 to-transparent",
   },
   {
     id: "reels-tiktok",
@@ -184,7 +216,7 @@ export const BENTO_PROJECTS: BentoProject[] = [
     stack: ["CapCut", "DaVinci Resolve", "Sound Design"],
     results: ["Estructura visual enfocada en los primeros 3 segundos"],
     size: "small",
-    accent: "from-[#6F6FE5]/20 to-transparent",
+    accent: "from-purple-500/20 to-transparent",
   },
   {
     id: "n8n-flows",
@@ -198,7 +230,7 @@ export const BENTO_PROJECTS: BentoProject[] = [
     stack: ["n8n", "Claude", "OpenAI", "WhatsApp API"],
     results: ["Validación automática y sincronización limpia sin carga manual"],
     size: "small",
-    accent: "from-[#4343D7]/20 to-transparent",
+    accent: "from-violet-500/20 to-transparent",
   },
   {
     id: "saas-landing",
@@ -256,22 +288,7 @@ export const TOOLS_STACK = [
   "ImageKit",
 ];
 
-export interface TestimonialItem {
-  id: string;
-  author: string;
-  role: string;
-  countryCode: string;
-  flag: string;
-  country: string;
-  channel: string;
-  time: string;
-  avatarInitials: string;
-  avatarUrl?: string;
-  avatarGradient: string;
-  quote: string;
-}
-
-export const TESTIMONIALS: TestimonialItem[] = [
+export const TESTIMONIALS = [
   {
     id: "t1",
     author: "Carlos M.",
@@ -282,7 +299,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     channel: "#widestep-mvp",
     time: "10:42 AM",
     avatarInitials: "CM",
-    avatarGradient: "from-[#0E0E55] to-[#4343D7]",
+    avatarGradient: "from-purple-500 to-indigo-600",
     quote:
       "Brayan resolvió en semanas lo que nos habría tomado meses con una agencia tradicional. Conectó nuestro panel en Supabase con flujos en n8n y la operación pasó a correr sola. Autonomía total, cero caídas y entregas impecables.",
   },
@@ -296,7 +313,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     channel: "#producto-b2b",
     time: "04:15 PM",
     avatarInitials: "LR",
-    avatarGradient: "from-[#4343D7] to-[#23239F]",
+    avatarGradient: "from-fuchsia-500 to-purple-600",
     quote:
       "Su perfil híbrido es una ventaja injusta. Entiende tanto de UI/UX como de código y automatización. Elevó nuestra prospección B2B en LinkedIn con una velocidad de ejecución impresionante y foco en resultados medibles.",
   },
@@ -310,7 +327,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     channel: "#lanzamientos",
     time: "06:30 PM",
     avatarInitials: "AV",
-    avatarGradient: "from-[#23239F] to-[#6F6FE5]",
+    avatarGradient: "from-violet-500 to-blue-600",
     quote:
       "Trabajar de forma asíncrona con Brayan es súper fluido. Siempre responde a tiempo, propone mejoras técnicas que no habíamos pensado y la landing vuela tanto en rendimiento (99 Lighthouse) como en diseño.",
   },
