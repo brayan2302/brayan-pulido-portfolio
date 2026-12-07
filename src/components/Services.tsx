@@ -10,16 +10,16 @@ import { TextReveal } from "./TextReveal";
 
 const SERVICE_ICONS: Record<string, React.ReactNode> = {
   "ai-automation": (
-    <Bot className="w-6 h-6 text-[#0077b6] dark:text-[#00b4d8]" />
+    <Bot className="w-6 h-6 text-[#4343D7] dark:text-[#6F6FE5]" />
   ),
   "klaviyo-email": (
-    <Mail className="w-6 h-6 text-[#0077b6] dark:text-[#00b4d8]" />
+    <Mail className="w-6 h-6 text-[#4343D7] dark:text-[#6F6FE5]" />
   ),
   "web-dev": (
-    <Code2 className="w-6 h-6 text-[#0077b6] dark:text-[#00b4d8]" />
+    <Code2 className="w-6 h-6 text-[#4343D7] dark:text-[#6F6FE5]" />
   ),
   "crm-ops": (
-    <Database className="w-6 h-6 text-[#03045e] dark:text-[#90e0ef]" />
+    <Database className="w-6 h-6 text-[#0E0E55] dark:text-[#9A9AEE]" />
   ),
 };
 
@@ -33,14 +33,14 @@ export function Services() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-14">
           <TextReveal>
-            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
+            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[#0E0E55] dark:text-[#F0F0FC]">
               {copy.titleStart}{" "}
-              <span className="bg-gradient-to-r from-[#03045e] to-[#0077b6] dark:from-[#00b4d8] dark:to-[#90e0ef] bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#0E0E55] to-[#4343D7] dark:from-[#6F6FE5] dark:to-[#9A9AEE] bg-clip-text text-transparent">
                 {copy.titleAccent}
               </span>
             </h2>
           </TextReveal>
-          <p className="mt-4 text-slate-600 dark:text-slate-400 text-base sm:text-lg leading-relaxed">
+          <p className="mt-4 text-[#3D3D6B] dark:text-[#9A9AEE] text-base sm:text-lg leading-relaxed">
             {copy.subtitle}
           </p>
         </div>
@@ -53,14 +53,14 @@ export function Services() {
             >
               <div
                 aria-hidden="true"
-                className="absolute -top-20 -right-20 w-44 h-44 rounded-full bg-[#0077b6]/10 dark:bg-[#0077b6]/15 blur-3xl group-hover:bg-[#00b4d8]/20 dark:group-hover:bg-[#00b4d8]/25 transition-colors"
+                className="absolute -top-20 -right-20 w-44 h-44 rounded-full bg-[#4343D7]/10 dark:bg-[#4343D7]/15 blur-3xl group-hover:bg-[#6F6FE5]/20 dark:group-hover:bg-[#6F6FE5]/25 transition-colors"
               />
 
               <div>
                 <div className="flex items-center justify-between mb-6">
-                  <div className="w-12 h-12 rounded-xl bg-[#00b4d8]/10 border border-[#00b4d8]/25 flex items-center justify-center">
+                  <div className="w-12 h-12 rounded-xl bg-[#F0F0FC] dark:bg-[#4343D7]/15 border border-[#C5C5F5] dark:border-[#6F6FE5]/30 flex items-center justify-center">
                     {SERVICE_ICONS[service.id] ?? (
-                      <Sparkles className="w-6 h-6 text-[#0077b6] dark:text-[#00b4d8]" />
+                      <Sparkles className="w-6 h-6 text-[#4343D7] dark:text-[#6F6FE5]" />
                     )}
                   </div>
                   <span
@@ -74,11 +74,11 @@ export function Services() {
                   </span>
                 </div>
 
-                <h3 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mb-3">
+                <h3 className="text-xl sm:text-2xl font-bold text-[#0E0E55] dark:text-[#F0F0FC] mb-3">
                   {service.title}
                 </h3>
 
-                <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed mb-6">
+                <p className="text-[#3D3D6B] dark:text-[#9A9AEE] text-sm sm:text-base leading-relaxed mb-6">
                   {service.description}
                 </p>
               </div>
@@ -93,7 +93,7 @@ export function Services() {
                 <div className="flex items-center gap-2 shrink-0">
                   <Link
                     href={`/${lang}/services/${service.id}`}
-                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-medium text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-white/15 hover:border-[#00b4d8]/60 hover:text-[#03045e] dark:hover:text-[#90e0ef] transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-medium text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-white/15 hover:border-[#4343D7] dark:hover:border-[#9A9AEE] hover:text-[#23239F] dark:hover:text-[#C5C5F5] transition-colors cursor-pointer"
                   >
                     <span>{lang === "es" ? "Ver detalle" : "Service details"}</span>
                   </Link>
@@ -106,7 +106,7 @@ export function Services() {
                         : `Inquire about ${service.title}`
                     }
                     title={lang === "es" ? "Cotizar servicio" : "Get a quote"}
-                    className="shrink-0 w-9 h-9 rounded-full bg-slate-900/[0.04] dark:bg-white/[0.04] border border-slate-200 dark:border-white/10 flex items-center justify-center text-slate-600 dark:text-slate-300 group-hover:text-[#03045e] dark:group-hover:text-white group-hover:bg-[#00b4d8]/15 dark:group-hover:bg-[#0077b6]/25 group-hover:border-[#00b4d8]/40 transition-all cursor-pointer"
+                    className="shrink-0 w-9 h-9 rounded-full bg-slate-900/[0.04] dark:bg-white/[0.04] border border-slate-200 dark:border-white/10 flex items-center justify-center text-slate-600 dark:text-slate-300 group-hover:text-[#23239F] dark:group-hover:text-white group-hover:bg-[#C5C5F5]/45 dark:bg-[#4343D7]/20 dark:group-hover:bg-[#4343D7]/20 group-hover:border-[#9A9AEE] dark:border-[#6F6FE5]/40 transition-all cursor-pointer"
                   >
                     <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                   </a>

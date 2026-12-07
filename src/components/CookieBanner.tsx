@@ -44,10 +44,10 @@ export function CookieBanner() {
     <div
       role="dialog"
       aria-label="Aviso de cookies"
-      className="fixed bottom-5 left-4 right-4 sm:right-auto sm:left-6 sm:max-w-md z-40 rounded-2xl p-4 sm:p-5 bg-white/95 dark:bg-[#0b0b10]/95 backdrop-blur-xl border border-[#00b4d8]/30 shadow-[0_10px_40px_rgba(0,0,0,0.18)] dark:shadow-[0_10px_40px_rgba(0,0,0,0.7)]"
+      className="fixed bottom-5 left-4 right-4 sm:right-auto sm:left-6 sm:max-w-md z-40 rounded-2xl p-4 sm:p-5 bg-white/95 dark:bg-[#0b0b10]/95 backdrop-blur-xl border border-[#C5C5F5] dark:border-[#6F6FE5]/30 shadow-[0_10px_40px_rgba(0,0,0,0.18)] dark:shadow-[0_10px_40px_rgba(0,0,0,0.7)]"
     >
       <div className="flex items-start gap-3">
-        <span className="shrink-0 w-9 h-9 rounded-xl bg-[#00b4d8]/15 border border-[#00b4d8]/30 flex items-center justify-center text-[#03045e] dark:text-[#90e0ef] mt-0.5">
+        <span className="shrink-0 w-9 h-9 rounded-xl bg-[#C5C5F5]/45 dark:bg-[#4343D7]/20 border border-[#C5C5F5] dark:border-[#6F6FE5]/30 flex items-center justify-center text-[#0E0E55] dark:text-[#9A9AEE] mt-0.5">
           <Cookie className="w-4 h-4" />
         </span>
 
@@ -60,14 +60,14 @@ export function CookieBanner() {
             {copy.textMid}{" "}
             <Link
               href="/cookies"
-              className="text-[#03045e] dark:text-[#90e0ef] hover:text-[#00b4d8] underline underline-offset-2"
+              className="text-[#0E0E55] dark:text-[#9A9AEE] hover:text-[#4343D7] underline underline-offset-2"
             >
               {copy.cookiesLink}
             </Link>{" "}
             {copy.and}{" "}
             <Link
               href="/privacy"
-              className="text-[#03045e] dark:text-[#90e0ef] hover:text-[#00b4d8] underline underline-offset-2"
+              className="text-[#0E0E55] dark:text-[#9A9AEE] hover:text-[#4343D7] underline underline-offset-2"
             >
               {copy.privacyLink}
             </Link>
@@ -78,7 +78,7 @@ export function CookieBanner() {
             <button
               type="button"
               onClick={() => handleChoice("accepted")}
-              className="px-4 py-1.5 rounded-full text-xs font-semibold text-white bg-gradient-to-r from-[#0077b6] to-[#00b4d8] hover:from-[#0077b6] hover:to-[#00b4d8] transition-all cursor-pointer"
+              className="px-4 py-1.5 rounded-full text-xs font-semibold text-white bg-gradient-to-r from-[#4343D7] to-[#23239F] hover:from-[#23239F] hover:to-[#0E0E55] transition-all cursor-pointer"
             >
               {copy.accept}
             </button>

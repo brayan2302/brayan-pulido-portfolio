@@ -376,7 +376,7 @@ export function getBentoProjects(lang: Lang): BentoProject[] {
         "Secure /api/preview proxy for CORS-free iframe previews and HTML download",
       ],
       size: "featured",
-      accent: "from-[#0077b6]/25 via-[#00b4d8]/10 to-transparent",
+      accent: "from-[#4343D7]/20 via-[#6F6FE5]/10 to-transparent",
     },
     {
       id: "kimmon",
@@ -393,7 +393,7 @@ export function getBentoProjects(lang: Lang): BentoProject[] {
         "Landing experience aligned with LinkedIn outreach flows",
       ],
       size: "medium",
-      accent: "from-[#03045e]/25 via-[#0077b6]/10 to-transparent",
+      accent: "from-[#0E0E55]/25 via-[#4343D7]/10 to-transparent",
     },
     {
       id: "creandovisual",
@@ -410,7 +410,7 @@ export function getBentoProjects(lang: Lang): BentoProject[] {
         "Direct consultation booking funnel via WhatsApp",
       ],
       size: "medium",
-      accent: "from-[#00b4d8]/20 via-[#03045e]/15 to-transparent",
+      accent: "from-[#6F6FE5]/20 via-[#0E0E55]/15 to-transparent",
     },
     {
       id: "reels-tiktok",
@@ -424,7 +424,7 @@ export function getBentoProjects(lang: Lang): BentoProject[] {
       stack: ["CapCut", "DaVinci Resolve", "Sound Design"],
       results: ["Hook-first pacing engineered for the opening 3 seconds"],
       size: "small",
-      accent: "from-[#00b4d8]/20 to-transparent",
+      accent: "from-[#6F6FE5]/20 to-transparent",
     },
     {
       id: "n8n-flows",
@@ -438,7 +438,7 @@ export function getBentoProjects(lang: Lang): BentoProject[] {
       stack: ["n8n", "Claude", "OpenAI", "WhatsApp API"],
       results: ["Automated schema validation & zero-duplicate CRM sync"],
       size: "small",
-      accent: "from-[#0077b6]/20 to-transparent",
+      accent: "from-[#4343D7]/20 to-transparent",
     },
     {
       id: "saas-landing",

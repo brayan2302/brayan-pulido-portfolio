@@ -25,19 +25,19 @@ export function LegalPageLayout({
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400 hover:text-slate-950 dark:hover:text-white mb-8 transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 text-sm text-[#3D3D6B] dark:text-[#9A9AEE] hover:text-slate-950 dark:hover:text-white mb-8 transition-colors cursor-pointer"
           >
-            <ArrowLeft className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8]" />
+            <ArrowLeft className="w-4 h-4 text-[#4343D7] dark:text-[#6F6FE5]" />
             Volver al inicio
           </Link>
 
           <div className="mb-10">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full glass-card border border-[#00b4d8]/30 text-xs font-mono text-[#03045e] dark:text-[#90e0ef] mb-4">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full glass-card border border-[#C5C5F5] dark:border-[#6F6FE5]/30 text-xs font-mono text-[#0E0E55] dark:text-[#9A9AEE] mb-4">
               <Shield className="w-3.5 h-3.5" />
               <span>{badge}</span>
             </div>
 
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
+            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-[#0E0E55] dark:text-[#F0F0FC]">
               {title}
             </h1>
             <p className="mt-3 text-xs font-mono text-slate-500 dark:text-slate-400">

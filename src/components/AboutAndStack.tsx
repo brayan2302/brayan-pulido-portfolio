@@ -25,8 +25,8 @@ import { TechBadge } from "./TechBadge";
 import { TextReveal } from "./TextReveal";
 
 const HIGHLIGHT_ICONS = [
-  <Globe2 key="g" className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />,
-  <Wifi key="w" className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />,
+  <Globe2 key="g" className="w-4 h-4 text-[#4343D7] dark:text-[#6F6FE5] shrink-0" />,
+  <Wifi key="w" className="w-4 h-4 text-[#4343D7] dark:text-[#6F6FE5] shrink-0" />,
   <ShieldCheck key="s" className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />,
 ];
 
@@ -61,9 +61,9 @@ export function AboutAndStack() {
         {/* Section Heading */}
         <div className="mb-10 max-w-2xl">
           <TextReveal>
-            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
+            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[#0E0E55] dark:text-[#F0F0FC]">
               {copy.titleStart}{" "}
-              <span className="bg-gradient-to-r from-[#03045e] to-[#0077b6] dark:from-[#00b4d8] dark:to-[#90e0ef] bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#0E0E55] to-[#4343D7] dark:from-[#6F6FE5] dark:to-[#9A9AEE] bg-clip-text text-transparent">
                 {copy.titleAccent}
               </span>
             </h2>
@@ -96,7 +96,7 @@ export function AboutAndStack() {
               {/* Name, Verified Badge & Location + Live Local Time */}
               <div className="space-y-1.5">
                 <div className="flex flex-wrap items-center gap-2">
-                  <h3 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">
+                  <h3 className="text-xl sm:text-2xl font-bold text-[#0E0E55] dark:text-[#F0F0FC] tracking-tight">
                     Brayan P.
                   </h3>
                   <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/25">
@@ -105,9 +105,9 @@ export function AboutAndStack() {
                   </span>
                 </div>
 
-                <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs sm:text-sm text-[#3D3D6B] dark:text-[#9A9AEE]">
                   <span className="inline-flex items-center gap-1.5">
-                    <MapPin className="w-3.5 h-3.5 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />
+                    <MapPin className="w-3.5 h-3.5 text-[#4343D7] dark:text-[#6F6FE5] shrink-0" />
                     <span>Venezuela (Global Remote)</span>
                   </span>
                   <span className="text-slate-300 dark:text-slate-700">&bull;</span>
@@ -136,9 +136,9 @@ export function AboutAndStack() {
 
               <Link
                 href="/about"
-                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-sm font-semibold text-slate-800 dark:text-slate-200 border border-slate-300 dark:border-white/15 hover:border-[#00b4d8]/60 bg-white dark:bg-white/[0.04] transition-all cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-sm font-semibold text-slate-800 dark:text-slate-200 border border-slate-300 dark:border-white/15 hover:border-[#4343D7] dark:hover:border-[#9A9AEE] bg-white dark:bg-white/[0.04] transition-all cursor-pointer"
               >
-                <Award className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8]" />
+                <Award className="w-4 h-4 text-[#4343D7] dark:text-[#6F6FE5]" />
                 <span>{isEs ? "Historia y Certs" : "Story & Certs"}</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
@@ -170,13 +170,13 @@ export function AboutAndStack() {
               {/* Upwork Metrics */}
               <div className="grid grid-cols-2 gap-3">
                 <div className="p-3.5 rounded-xl bg-white dark:bg-white/[0.03] border border-slate-200 dark:border-white/10">
-                  <p className="text-lg font-bold text-slate-900 dark:text-white">100%</p>
+                  <p className="text-lg font-bold text-[#0E0E55] dark:text-[#F0F0FC]">100%</p>
                   <p className="text-[11px] text-slate-500 dark:text-slate-400">
                     {isEs ? "Éxito de entrega" : "Job Success"}
                   </p>
                 </div>
                 <div className="p-3.5 rounded-xl bg-white dark:bg-white/[0.03] border border-slate-200 dark:border-white/10">
-                  <p className="text-lg font-bold text-slate-900 dark:text-white">+6 Yrs</p>
+                  <p className="text-lg font-bold text-[#0E0E55] dark:text-[#F0F0FC]">+6 Yrs</p>
                   <p className="text-[11px] text-slate-500 dark:text-slate-400">
                     {isEs ? "Trabajo Remoto" : "Remote Delivery"}
                   </p>
@@ -196,7 +196,7 @@ export function AboutAndStack() {
                     >
                       <div className="mt-0.5">{HIGHLIGHT_ICONS[idx]}</div>
                       <div>
-                        <p className="font-semibold text-slate-900 dark:text-white">
+                        <p className="font-semibold text-[#0E0E55] dark:text-[#F0F0FC]">
                           {item.title}
                         </p>
                         <p className="text-slate-500 dark:text-slate-400 leading-snug">
@@ -230,8 +230,8 @@ export function AboutAndStack() {
             <div className="lg:col-span-8 p-6 sm:p-8 flex flex-col justify-between space-y-8">
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-3">
-                  <h4 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                    <Briefcase className="w-5 h-5 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />
+                  <h4 className="text-lg sm:text-xl font-bold text-[#0E0E55] dark:text-[#F0F0FC] flex items-center gap-2">
+                    <Briefcase className="w-5 h-5 text-[#4343D7] dark:text-[#6F6FE5] shrink-0" />
                     <span>
                       AI Automation Engineer | n8n, Next.js &amp; LLM Workflows
                     </span>
@@ -240,14 +240,14 @@ export function AboutAndStack() {
                     href={CONTACT_INFO.whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xs font-semibold text-[#0077b6] dark:text-[#00b4d8] hover:underline inline-flex items-center gap-1 cursor-pointer"
+                    className="text-xs font-semibold text-[#4343D7] dark:text-[#6F6FE5] hover:underline inline-flex items-center gap-1 cursor-pointer"
                   >
                     <span>{isEs ? "Consultar disponibilidad" : "Check availability"}</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </a>
                 </div>
 
-                <p className="text-slate-600 dark:text-slate-300/90 text-sm sm:text-base leading-relaxed">
+                <p className="text-[#3D3D6B] dark:text-[#C5C5F5]/90 text-sm sm:text-base leading-relaxed">
                   {copy.bioStart ? (
                     <>
                       {copy.bioStart}{" "}
@@ -262,8 +262,8 @@ export function AboutAndStack() {
 
                 {/* Certification Roadmap & Professional Vision */}
                 <div className="pt-5 border-t border-slate-200 dark:border-white/10 space-y-3.5">
-                  <h5 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                    <GraduationCap className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />
+                  <h5 className="text-sm sm:text-base font-bold text-[#0E0E55] dark:text-[#F0F0FC] flex items-center gap-2">
+                    <GraduationCap className="w-4 h-4 text-[#4343D7] dark:text-[#6F6FE5] shrink-0" />
                     <span>
                       {isEs
                         ? "Roadmap de Certificaciones y Visión Profesional"
@@ -271,7 +271,7 @@ export function AboutAndStack() {
                     </span>
                   </h5>
 
-                  <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300/90 leading-relaxed">
+                  <p className="text-xs sm:text-sm text-[#3D3D6B] dark:text-[#C5C5F5]/90 leading-relaxed">
                     {isEs
                       ? "Mi objetivo es cerrar la brecha entre la ejecución técnica y el liderazgo estratégico de proyectos. Para formalizar mi experiencia y entregar sistemas B2B aún más sólidos, estoy cursando activamente las credenciales más reconocidas de la industria:"
                       : "My goal is to bridge the gap between technical execution and strategic project leadership. To formalize my expertise and deliver even more robust B2B systems, I am actively pursuing the industry's most recognized credentials:"}
@@ -279,14 +279,14 @@ export function AboutAndStack() {
 
                   <ul className="space-y-2.5">
                     <li className="flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200/80 dark:border-white/10">
-                      <Award className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0 mt-0.5" />
+                      <Award className="w-4 h-4 text-[#4343D7] dark:text-[#6F6FE5] shrink-0 mt-0.5" />
                       <div className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                        <p className="font-semibold text-slate-900 dark:text-white">
+                        <p className="font-semibold text-[#0E0E55] dark:text-[#F0F0FC]">
                           <a
                             href="https://scrum.org/"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-[#0077b6] dark:text-[#00b4d8] hover:underline"
+                            className="text-[#4343D7] dark:text-[#6F6FE5] hover:underline"
                           >
                             Scrum.org
                           </a>{" "}
@@ -303,7 +303,7 @@ export function AboutAndStack() {
                     <li className="flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200/80 dark:border-white/10">
                       <Target className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
                       <div className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                        <p className="font-semibold text-slate-900 dark:text-white">
+                        <p className="font-semibold text-[#0E0E55] dark:text-[#F0F0FC]">
                           Project Management Institute (PMI){" "}
                           <span className="text-emerald-600 dark:text-emerald-400">
                             {isEs ? "(Meta)" : "(Target)"}
@@ -323,7 +323,7 @@ export function AboutAndStack() {
               {/* Tech Stack Grid with Logos */}
               <div className="pt-6 border-t border-slate-200 dark:border-white/10 space-y-4">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-mono uppercase tracking-wider text-[#03045e] dark:text-[#90e0ef] font-semibold">
+                  <span className="text-xs font-mono uppercase tracking-wider text-[#0E0E55] dark:text-[#9A9AEE] font-semibold">
                     {copy.stackTitle}
                   </span>
                   <span className="text-xs font-mono text-slate-500 dark:text-slate-400">

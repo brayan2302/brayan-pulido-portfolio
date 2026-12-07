@@ -93,7 +93,7 @@ export function Header() {
           aria-label={isEs ? "Ir al inicio - Brayan Pulido" : "Go to home - Brayan Pulido"}
           className="flex items-center gap-2 sm:gap-2.5 group focus:outline-none min-w-0 shrink"
         >
-          <span className="w-8 h-8 sm:w-9 sm:h-9 rounded-full overflow-hidden ring-2 ring-[#00b4d8]/40 shadow-[0_0_20px_rgba(0,180,216,0.3)] group-hover:scale-105 transition-transform shrink-0">
+          <span className="w-8 h-8 sm:w-9 sm:h-9 rounded-full overflow-hidden ring-2 ring-[#6F6FE5]/45 shadow-[0_0_20px_rgba(111,111,229,0.3)] group-hover:scale-105 transition-transform shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="https://ik.imagekit.io/ns9uknww8b/1778203029773.png"
@@ -103,7 +103,7 @@ export function Header() {
               className="w-full h-full object-cover"
             />
           </span>
-          <span className="font-bold text-base sm:text-lg tracking-tight text-slate-900 dark:text-white truncate">
+          <span className="font-bold text-base sm:text-lg tracking-tight text-[#0E0E55] dark:text-[#F0F0FC] truncate">
             Brayan Pulido
           </span>
         </Link>
@@ -137,7 +137,7 @@ export function Header() {
                 }}
                 aria-expanded={langMenuOpen}
                 aria-label={isEs ? "Seleccionar idioma" : "Select language"}
-                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-full glass-card text-xs font-semibold text-slate-700 hover:text-slate-950 dark:text-slate-200 dark:hover:text-white hover:border-[#00b4d8]/40 transition-colors cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-full glass-card text-xs font-semibold text-slate-700 hover:text-slate-950 dark:text-slate-200 dark:hover:text-white hover:border-[#9A9AEE] dark:border-[#6F6FE5]/40 transition-colors cursor-pointer"
               >
                 <CircleFlag countryCode={isEs ? "es" : "us"} size={16} />
                 <span>{isEs ? "ES" : "EN"}</span>
@@ -163,7 +163,7 @@ export function Header() {
                         setLangMenuOpen(false);
                       }}
                       className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${isEs
-                        ? "bg-[#00b4d8]/15 text-[#03045e] dark:text-[#90e0ef]"
+                        ? "bg-[#C5C5F5]/45 dark:bg-[#4343D7]/20 text-[#0E0E55] dark:text-[#9A9AEE]"
                         : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/[0.06]"
                         }`}
                     >
@@ -171,7 +171,7 @@ export function Header() {
                         <CircleFlag countryCode="es" size={16} />
                         <span>Español</span>
                       </span>
-                      {isEs && <Check className="w-3.5 h-3.5 text-[#0077b6]" />}
+                      {isEs && <Check className="w-3.5 h-3.5 text-[#4343D7]" />}
                     </button>
 
                     <button
@@ -181,7 +181,7 @@ export function Header() {
                         setLangMenuOpen(false);
                       }}
                       className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${!isEs
-                        ? "bg-[#00b4d8]/15 text-[#03045e] dark:text-[#90e0ef]"
+                        ? "bg-[#C5C5F5]/45 dark:bg-[#4343D7]/20 text-[#0E0E55] dark:text-[#9A9AEE]"
                         : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/[0.06]"
                         }`}
                     >
@@ -189,7 +189,7 @@ export function Header() {
                         <CircleFlag countryCode="us" size={16} />
                         <span>English</span>
                       </span>
-                      {!isEs && <Check className="w-3.5 h-3.5 text-[#0077b6]" />}
+                      {!isEs && <Check className="w-3.5 h-3.5 text-[#4343D7]" />}
                     </button>
                   </motion.div>
                 )}
@@ -206,10 +206,10 @@ export function Header() {
                 }}
                 aria-expanded={themeMenuOpen}
                 aria-label={isEs ? "Seleccionar tema" : "Select theme"}
-                className="inline-flex items-center gap-1 p-2.5 rounded-full glass-card text-slate-700 hover:text-slate-950 dark:text-slate-200 dark:hover:text-white hover:border-[#00b4d8]/40 transition-colors cursor-pointer"
+                className="inline-flex items-center gap-1 p-2.5 rounded-full glass-card text-slate-700 hover:text-slate-950 dark:text-slate-200 dark:hover:text-white hover:border-[#9A9AEE] dark:border-[#6F6FE5]/40 transition-colors cursor-pointer"
               >
                 {theme === "dark" ? (
-                  <Moon className="w-4 h-4 text-[#00b4d8]" />
+                  <Moon className="w-4 h-4 text-[#6F6FE5]" />
                 ) : (
                   <Sun className="w-4 h-4 text-amber-500" />
                 )}
@@ -235,7 +235,7 @@ export function Header() {
                         setThemeMenuOpen(false);
                       }}
                       className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${theme === "light"
-                        ? "bg-[#00b4d8]/15 text-[#03045e] dark:text-[#90e0ef]"
+                        ? "bg-[#C5C5F5]/45 dark:bg-[#4343D7]/20 text-[#0E0E55] dark:text-[#9A9AEE]"
                         : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/[0.06]"
                         }`}
                     >
@@ -243,7 +243,7 @@ export function Header() {
                         <Sun className="w-3.5 h-3.5 text-amber-500" />
                         <span>{copy.themeLight}</span>
                       </span>
-                      {theme === "light" && <Check className="w-3.5 h-3.5 text-[#0077b6]" />}
+                      {theme === "light" && <Check className="w-3.5 h-3.5 text-[#4343D7]" />}
                     </button>
 
                     <button
@@ -253,15 +253,15 @@ export function Header() {
                         setThemeMenuOpen(false);
                       }}
                       className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${theme === "dark"
-                        ? "bg-[#00b4d8]/15 text-[#03045e] dark:text-[#90e0ef]"
+                        ? "bg-[#C5C5F5]/45 dark:bg-[#4343D7]/20 text-[#0E0E55] dark:text-[#9A9AEE]"
                         : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/[0.06]"
                         }`}
                     >
                       <span className="flex items-center gap-2">
-                        <Moon className="w-3.5 h-3.5 text-[#00b4d8]" />
+                        <Moon className="w-3.5 h-3.5 text-[#6F6FE5]" />
                         <span>{copy.themeDark}</span>
                       </span>
-                      {theme === "dark" && <Check className="w-3.5 h-3.5 text-[#0077b6]" />}
+                      {theme === "dark" && <Check className="w-3.5 h-3.5 text-[#4343D7]" />}
                     </button>
                   </motion.div>
                 )}
@@ -272,9 +272,9 @@ export function Header() {
             <Link
               href={`/${lang}#contacto`}
               onClick={(e) => handleNavClick(e, `/${lang}#contacto`)}
-              className="hidden sm:inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#0077b6] to-[#00b4d8] hover:from-[#0077b6] hover:to-[#00b4d8] border border-[#90e0ef]/30 shadow-[0_6px_22px_rgba(0,119,182,0.32)] hover:shadow-[0_8px_28px_rgba(0,180,216,0.5)] hover:-translate-y-0.5 active:translate-y-0 transition-all cursor-pointer"
+              className="hidden sm:inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#4343D7] to-[#23239F] hover:from-[#23239F] hover:to-[#0E0E55] border border-[#9A9AEE]/35 shadow-[0_6px_22px_rgba(67,67,215,0.32)] hover:shadow-[0_8px_28px_rgba(111,111,229,0.5)] hover:-translate-y-0.5 active:translate-y-0 transition-all cursor-pointer"
             >
-              <Calendar className="w-3.5 h-3.5 text-[#0077b6] dark:text-[#00b4d8]" />
+              <Calendar className="w-3.5 h-3.5 text-[#4343D7] dark:text-[#6F6FE5]" />
               <span>{isEs ? "Contáctame" : "Let's Talk"}</span>
             </Link>
 
@@ -325,7 +325,7 @@ export function Header() {
                 setMobileOpen(false);
                 handleNavClick(e, `/${lang}#contacto`);
               }}
-              className="flex items-center justify-center gap-2 w-full mt-2 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-[#0077b6] to-[#00b4d8] shadow-[0_4px_20px_rgba(0,119,182,0.35)]"
+              className="flex items-center justify-center gap-2 w-full mt-2 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-[#4343D7] to-[#23239F] shadow-[0_4px_20px_rgba(67,67,215,0.35)]"
             >
               <span>{copy.headerCta}</span>
               <ArrowUpRight className="w-4 h-4" aria-hidden="true" />

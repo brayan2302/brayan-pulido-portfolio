@@ -3,24 +3,46 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #f8fafc;
-  --foreground: #0f172a;
-  --surface: rgba(255, 255, 255, 0.88);
-  --surface-border: rgba(3, 4, 94, 0.12);
-  --dot-color: rgba(0, 119, 182, 0.14);
-  --brand-navy: #03045e;
-  --brand-blue: #0077b6;
-  --brand-cyan: #00b4d8;
-  --brand-ice: #90e0ef;
-  --brand-mist: #caf0f8;
+  --color-indigo-50: #F0F0FC;
+  --color-indigo-100: #C5C5F5;
+  --color-indigo-200: #9A9AEE;
+  --color-indigo-400: #6F6FE5;
+  --color-indigo-600: #4343D7;
+  --color-indigo-800: #23239F;
+  --color-indigo-950: #0E0E55;
+
+  --bg-page: #F0F0FC;
+  --bg-surface: #FFFFFF;
+  --text-primary: #0E0E55;
+  --text-secondary: #3D3D6B;
+  --text-muted: #6F6FE5;
+  --border-subtle: #C5C5F5;
+  --border-strong: #9A9AEE;
+
+  --brand-primary: #4343D7;
+  --brand-hover: #23239F;
+  --icon-primary: #4343D7;
+  --icon-muted: #9A9AEE;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --shadow-card: 0 10px 25px -5px rgba(14, 14, 85, 0.06);
+  --shadow-focus: 0 0 0 3px rgba(67, 67, 215, 0.18);
+
+  --background: #F0F0FC;
+  --foreground: #0E0E55;
+  --surface: rgba(255, 255, 255, 0.92);
+  --surface-border: #C5C5F5;
+  --dot-color: rgba(67, 67, 215, 0.14);
 }
 
 html.dark {
-  --background: #050505;
-  --foreground: #f8fafc;
-  --surface: rgba(255, 255, 255, 0.025);
-  --surface-border: rgba(255, 255, 255, 0.08);
-  --dot-color: rgba(255, 255, 255, 0.14);
+  --background: #07071A;
+  --foreground: #F0F0FC;
+  --surface: rgba(14, 14, 85, 0.28);
+  --surface-border: rgba(197, 197, 245, 0.14);
+  --dot-color: rgba(154, 154, 238, 0.16);
 }
 
 @theme inline {
@@ -89,7 +111,7 @@ body {
 
 /* Custom selection */
 ::selection {
-  background-color: rgba(0, 180, 216, 0.35);
+  background-color: rgba(67, 67, 215, 0.28);
   color: #ffffff;
 }
 
@@ -129,12 +151,13 @@ body {
   animation: wave-float-2 22s ease-in-out infinite;
 }
 
-/* Glassmorphism utility */
+/* Glassmorphism & Card surface utility */
 .glass-card {
   background: var(--surface);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid var(--surface-border);
+  box-shadow: var(--shadow-card);
 }
 
 .glass-card-hover {
@@ -142,8 +165,8 @@ body {
 }
 
 .glass-card-hover:hover {
-  border-color: rgba(0, 180, 216, 0.5);
-  box-shadow: 0 0 35px -10px rgba(0, 119, 182, 0.35);
+  border-color: #9A9AEE;
+  box-shadow: 0 12px 30px -8px rgba(67, 67, 215, 0.18);
 }
 
 /* Hide default Google badge since custom RecaptchaBadge is rendered cleanly */

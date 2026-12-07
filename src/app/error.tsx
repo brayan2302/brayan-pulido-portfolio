@@ -17,13 +17,13 @@ export default function GlobalError({
 
   return (
     <div className="min-h-screen flex items-center justify-center p-6 bg-[var(--background)] text-[var(--foreground)]">
-      <div className="max-w-md w-full rounded-2xl p-8 glass-card border border-[#00b4d8]/30 text-center space-y-5">
+      <div className="max-w-md w-full rounded-2xl p-8 glass-card border border-[#C5C5F5] dark:border-[#6F6FE5]/30 text-center space-y-5">
         <div className="w-14 h-14 rounded-full bg-rose-500/10 border border-rose-500/30 text-rose-500 flex items-center justify-center mx-auto">
           <AlertTriangle className="w-7 h-7" />
         </div>
 
         <div>
-          <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
+          <h2 className="text-2xl font-bold tracking-tight text-[#0E0E55] dark:text-[#F0F0FC]">
             Algo no cargó correctamente
           </h2>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
@@ -35,7 +35,7 @@ export default function GlobalError({
         <button
           type="button"
           onClick={() => reset()}
-          className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#0077b6] to-[#00b4d8] hover:from-[#0077b6] hover:to-[#90e0ef] shadow-lg shadow-[#0077b6]/25 transition-all cursor-pointer"
+          className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white bg-[#4343D7] hover:bg-[#23239F] hover:-translate-y-0.5 shadow-lg shadow-[#4343D7]/25 transition-all cursor-pointer"
         >
           <RotateCcw className="w-4 h-4" />
           <span>Reintentar</span>

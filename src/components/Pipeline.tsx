@@ -21,10 +21,10 @@ export function Pipeline({
   const isEs = lang === "es";
 
   return (
-    <div className="rounded-2xl border border-[#00b4d8]/30 bg-[#0c0c14] overflow-hidden p-4 sm:p-5 shadow-xl">
+    <div className="rounded-2xl border border-[#C5C5F5] dark:border-[#6F6FE5]/30 bg-[#0c0c14] overflow-hidden p-4 sm:p-5 shadow-xl">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3.5 mb-4 border-b border-white/10">
         <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-xl bg-[#00b4d8]/20 border border-[#00b4d8]/40 flex items-center justify-center text-[#00b4d8] shrink-0">
+          <div className="w-8 h-8 rounded-xl bg-[#6F6FE5]/20 border border-[#9A9AEE] dark:border-[#6F6FE5]/40 flex items-center justify-center text-[#6F6FE5] shrink-0">
             <Video className="w-4 h-4" aria-hidden="true" />
           </div>
           <div>

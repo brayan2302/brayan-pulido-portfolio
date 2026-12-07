@@ -26,7 +26,7 @@ export function Hero() {
       {/* Background: ColorBends Dynamic Shader Effect */}
       <div className="absolute inset-0 pointer-events-none opacity-45 dark:opacity-65 overflow-hidden">
         <ColorBends
-          colors={["#03045e", "#0077b6", "#00b4d8"]}
+          colors={["#0E0E55", "#4343D7", "#6F6FE5"]}
           rotation={90}
           speed={0.2}
           scale={1}
@@ -70,7 +70,7 @@ export function Hero() {
                 rel="noopener noreferrer"
                 title={client.name}
                 aria-label={isEs ? `Visitar sitio de ${client.name}` : `Visit ${client.name} website`}
-                className="group relative w-8 h-8 rounded-full ring-2 ring-[var(--background)] hover:ring-[#00b4d8]/80 bg-white dark:bg-[#111118] flex items-center justify-center overflow-hidden hover:-translate-y-0.5 hover:z-20 transition-all duration-200 cursor-pointer"
+                className="group relative w-8 h-8 rounded-full ring-2 ring-[var(--background)] hover:ring-[#4343D7]/80 bg-white dark:bg-[#111118] flex items-center justify-center overflow-hidden hover:-translate-y-0.5 hover:z-20 transition-all duration-200 cursor-pointer"
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
@@ -88,14 +88,14 @@ export function Hero() {
             <span className="text-slate-500 dark:text-slate-400 mr-1.5">
               {copy.exClients}
             </span>
-            <span className="font-semibold text-slate-900 dark:text-white">
+            <span className="font-semibold text-[#0E0E55] dark:text-[#F0F0FC]">
               {CLIENTS_SOCIAL_PROOF.map((client, idx) => (
                 <React.Fragment key={client.name}>
                   <a
                     href={client.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-[#0077b6] dark:hover:text-[#90e0ef] hover:underline underline-offset-4 transition-colors cursor-pointer"
+                    className="hover:text-[#23239F] dark:hover:text-[#C5C5F5] hover:underline underline-offset-4 transition-colors cursor-pointer"
                   >
                     {client.name}
                   </a>
@@ -115,18 +115,18 @@ export function Hero() {
         {/* Giant Headline with TextReveal */}
         <TextReveal>
           <h1
-            className="font-bold tracking-tight text-slate-900 dark:text-white max-w-5xl leading-[1.06]"
+            className="font-bold tracking-tight text-[#0E0E55] dark:text-[#F0F0FC] max-w-5xl leading-[1.06]"
             style={{ fontSize: "clamp(2.1rem, 5vw, 4.75rem)" }}
           >
             {copy.headlinePrefix}{" "}
-            <span className="bg-gradient-to-r from-[#03045e] via-[#0077b6] to-[#00b4d8] dark:from-[#90e0ef] dark:via-[#00b4d8] dark:to-[#caf0f8] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#0E0E55] via-[#23239F] to-[#4343D7] dark:from-[#9A9AEE] dark:via-[#6F6FE5] dark:to-[#C5C5F5] bg-clip-text text-transparent">
               {copy.headlineAccent}
             </span>
           </h1>
         </TextReveal>
 
         {/* Subtitle */}
-        <p className="mt-6 text-base sm:text-xl text-slate-600 dark:text-slate-300/90 max-w-2xl leading-relaxed">
+        <p className="mt-6 text-base sm:text-xl text-[#3D3D6B] dark:text-[#C5C5F5]/90 max-w-2xl leading-relaxed">
           {copy.subtitleStart ? (
             <>
               {copy.subtitleStart}{" "}
@@ -145,13 +145,13 @@ export function Hero() {
             <React.Fragment key={metric.label}>
               <div className="inline-flex items-center gap-2 tracking-tight">
                 {idx === 0 && (
-                  <Clock className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />
+                  <Clock className="w-4 h-4 text-[#4343D7] dark:text-[#6F6FE5] shrink-0" />
                 )}
                 {idx === 1 && (
-                  <Zap className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />
+                  <Zap className="w-4 h-4 text-[#4343D7] dark:text-[#6F6FE5] shrink-0" />
                 )}
                 {idx === 2 && (
-                  <Globe className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0" />
+                  <Globe className="w-4 h-4 text-[#4343D7] dark:text-[#6F6FE5] shrink-0" />
                 )}
                 <span>{metric.label}</span>
               </div>
@@ -169,7 +169,7 @@ export function Hero() {
         <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
           <a
             href="#trabajos"
-            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm sm:text-base font-semibold text-white bg-gradient-to-r from-[#03045e] via-[#0077b6] to-[#00b4d8] hover:from-[#0077b6] hover:to-[#90e0ef] border border-[#90e0ef]/30 shadow-[0_0_32px_rgba(0,119,182,0.4)] hover:shadow-[0_0_45px_rgba(0,180,216,0.65)] transition-all cursor-pointer"
+            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm sm:text-base font-semibold text-white bg-gradient-to-r from-[#0E0E55] via-[#23239F] to-[#4343D7] hover:from-[#23239F] hover:to-[#4343D7] border border-[#9A9AEE]/35 shadow-[0_0_32px_rgba(67,67,215,0.4)] hover:shadow-[0_0_45px_rgba(111,111,229,0.65)] transition-all cursor-pointer"
           >
             {copy.ctaPrimary}
             <ArrowRight className="w-4 h-4" />
@@ -177,9 +177,9 @@ export function Hero() {
 
           <a
             href="#contacto"
-            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm sm:text-base font-semibold text-slate-800 dark:text-slate-100 glass-card hover:bg-slate-900/[0.05] dark:hover:bg-white/[0.08] border border-slate-300 dark:border-white/15 hover:border-[#00b4d8]/40 transition-all cursor-pointer"
+            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm sm:text-base font-semibold text-slate-800 dark:text-slate-100 glass-card hover:bg-slate-900/[0.05] dark:hover:bg-white/[0.08] border border-slate-300 dark:border-white/15 hover:border-[#9A9AEE] dark:border-[#6F6FE5]/40 transition-all cursor-pointer"
           >
-            <MessageSquare className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8]" />
+            <MessageSquare className="w-4 h-4 text-[#4343D7] dark:text-[#6F6FE5]" />
             {copy.ctaSecondary}
           </a>
         </div>

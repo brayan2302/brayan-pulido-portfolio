@@ -34,7 +34,7 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
           <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
             <Link
               href={`/${lang}#trabajos`}
-              className="inline-flex items-center gap-1.5 hover:text-[#0077b6] dark:hover:text-[#90e0ef] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 hover:text-[#23239F] dark:hover:text-[#C5C5F5] transition-colors cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" aria-hidden="true" />
               <span>{isEs ? "Volver a proyectos" : "Back to projects"}</span>
@@ -47,7 +47,7 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
 
           {/* Case Study Header */}
           <section className="rounded-3xl p-6 sm:p-10 bg-white/85 dark:bg-[#0e0e14]/90 border border-slate-200 dark:border-white/10 shadow-sm space-y-6">
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white leading-tight">
+            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-[#0E0E55] dark:text-[#F0F0FC] leading-tight">
               {project.title}
             </h1>
 
@@ -61,7 +61,7 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#0077b6] to-[#00b4d8] hover:from-[#0077b6] hover:to-[#90e0ef] shadow-[0_4px_18px_rgba(0,119,182,0.35)] transition-all cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#4343D7] to-[#23239F] hover:from-[#23239F] hover:to-[#4343D7] shadow-[0_4px_18px_rgba(67,67,215,0.35)] transition-all cursor-pointer"
               >
                 <span>{isEs ? "Demo en vivo" : "Live Demo"}</span>
                 <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -72,7 +72,7 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
                   href={project.repoUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold text-slate-900 dark:text-white bg-white dark:bg-white/[0.04] border border-slate-300 dark:border-white/15 hover:border-[#00b4d8] transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold text-[#0E0E55] dark:text-[#F0F0FC] bg-white dark:bg-white/[0.04] border border-slate-300 dark:border-white/15 hover:border-[#4343D7] transition-colors cursor-pointer"
                 >
                   <span>GitHub Repo</span>
                   <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -93,16 +93,16 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
 
           {/* Architectural Specs / Results Grid */}
           <section className="space-y-3">
-            <h2 className="text-lg font-bold text-slate-900 dark:text-white">
+            <h2 className="text-lg font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
               {isEs ? "Resultados y Arquitectura" : "Architecture & Outcomes"}
             </h2>
             <div className="p-6 rounded-2xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200 dark:border-white/10 grid grid-cols-2 sm:grid-cols-4 gap-5">
               {project.metrics.map((metric) => (
                 <div key={metric.label}>
-                  <p className="text-2xl sm:text-3xl font-bold text-[#0077b6] dark:text-[#00b4d8]">
+                  <p className="text-2xl sm:text-3xl font-bold text-[#4343D7] dark:text-[#6F6FE5]">
                     {metric.value}
                   </p>
-                  <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
+                  <p className="text-xs text-[#3D3D6B] dark:text-[#9A9AEE] mt-1">
                     {metric.label}
                   </p>
                 </div>
@@ -112,7 +112,7 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
 
           {/* Responsibilities */}
           <section className="p-6 sm:p-8 rounded-2xl bg-white/80 dark:bg-[#0e0e14] border border-slate-200 dark:border-white/10 space-y-4">
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white">
+            <h2 className="text-xl font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
               {isEs ? "Mi Rol y Responsabilidades" : "My Role & Responsibilities"}
             </h2>
             <ul className="space-y-3">
@@ -122,11 +122,11 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
                   className="flex items-start gap-2.5 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed"
                 >
                   <ArrowRight
-                    className="w-4 h-4 text-[#0077b6] dark:text-[#00b4d8] shrink-0 mt-1.5"
+                    className="w-4 h-4 text-[#4343D7] dark:text-[#6F6FE5] shrink-0 mt-1.5"
                     aria-hidden="true"
                   />
                   <span>
-                    <strong className="text-slate-900 dark:text-white font-semibold">
+                    <strong className="text-[#0E0E55] dark:text-[#F0F0FC] font-semibold">
                       {item.label}:
                     </strong>{" "}
                     {item.detail}
@@ -138,7 +138,7 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
 
           {/* Tech Stack */}
           <section className="p-6 sm:p-8 rounded-2xl bg-white/80 dark:bg-[#0e0e14] border border-slate-200 dark:border-white/10 space-y-4">
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white">
+            <h2 className="text-xl font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
               {isEs ? "Stack Tecnológico" : "Tech Stack & Skills"}
             </h2>
             <div className="flex flex-wrap gap-2">
@@ -169,7 +169,7 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
                 size={18}
                 title={project.feedback.country}
               />
-              <p className="font-bold text-sm text-slate-900 dark:text-white">
+              <p className="font-bold text-sm text-[#0E0E55] dark:text-[#F0F0FC]">
                 {project.feedback.author}{" "}
                 <span className="font-normal text-slate-500 dark:text-slate-400">
                   ({project.feedback.country})
@@ -202,7 +202,7 @@ export function CaseDetailView({ project, lang }: CaseDetailViewProps) {
                 <Check className="w-3.5 h-3.5" aria-hidden="true" />
                 {isEs ? "Identidad verificada" : "Identity verified"}
               </span>
-              <span className="text-slate-600 dark:text-slate-400 font-medium">
+              <span className="text-[#3D3D6B] dark:text-[#9A9AEE] font-medium">
                 {project.feedback.spent}
               </span>
             </div>

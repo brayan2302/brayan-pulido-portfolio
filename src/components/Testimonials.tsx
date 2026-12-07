@@ -20,9 +20,9 @@ export function Testimonials() {
         {/* Clean Header (no 04 / prefix) */}
         <div className="max-w-2xl mb-14">
           <TextReveal>
-            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
+            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[#0E0E55] dark:text-[#F0F0FC]">
               {copy.titleStart}{" "}
-              <span className="bg-gradient-to-r from-[#03045e] to-[#0077b6] dark:from-[#00b4d8] dark:to-[#90e0ef] bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#0E0E55] to-[#4343D7] dark:from-[#6F6FE5] dark:to-[#9A9AEE] bg-clip-text text-transparent">
                 {copy.titleAccent}
               </span>
             </h2>
@@ -34,7 +34,7 @@ export function Testimonials() {
           {testimonials.map((item, idx) => (
             <article
               key={item.id}
-              className={`rounded-2xl p-6 bg-white dark:bg-[#0e0e14] border border-slate-200/90 dark:border-white/10 shadow-[0_12px_35px_rgba(15,23,42,0.06)] dark:shadow-[0_12px_35px_rgba(0,0,0,0.45)] hover:rotate-0 hover:-translate-y-1 hover:border-[#00b4d8]/50 transition-all duration-300 flex flex-col justify-between ${
+              className={`rounded-2xl p-6 bg-white dark:bg-[#0e0e14] border border-slate-200/90 dark:border-white/10 shadow-[0_12px_35px_rgba(15,23,42,0.06)] dark:shadow-[0_12px_35px_rgba(0,0,0,0.45)] hover:rotate-0 hover:-translate-y-1 hover:border-[#9A9AEE] dark:border-[#6F6FE5]/50 transition-all duration-300 flex flex-col justify-between ${
                 rotations[idx % rotations.length]
               }`}
             >
@@ -60,7 +60,7 @@ export function Testimonials() {
                   </div>
                   <div className="min-w-0">
                     <div className="flex items-center gap-1.5">
-                      <span className="font-bold text-slate-900 dark:text-white text-sm truncate">
+                      <span className="font-bold text-[#0E0E55] dark:text-[#F0F0FC] text-sm truncate">
                         {item.author}
                       </span>
                       <CircleFlag
@@ -80,7 +80,7 @@ export function Testimonials() {
                   {[0, 1, 2, 3, 4].map((s) => (
                     <Star
                       key={s}
-                      className="w-4 h-4 fill-[#0077b6] text-[#0077b6] dark:fill-[#00b4d8] dark:text-[#00b4d8]"
+                      className="w-4 h-4 fill-[#4343D7] text-[#4343D7] dark:fill-[#6F6FE5] dark:text-[#6F6FE5]"
                     />
                   ))}
                 </div>

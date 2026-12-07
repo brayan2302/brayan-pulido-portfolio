@@ -32,7 +32,7 @@ export default function SobreMiPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-2">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400 hover:text-[#0077b6] dark:hover:text-[#90e0ef] transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 text-sm text-[#3D3D6B] dark:text-[#9A9AEE] hover:text-[#23239F] dark:hover:text-[#C5C5F5] transition-colors cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4" />
             <span>{isEs ? "Volver al inicio" : "Back to home"}</span>
@@ -45,7 +45,7 @@ export default function SobreMiPage() {
           <div className="sr-only">
             <h1>
               {isEs ? "El Arquitecto, La Metodología y " : "The Architect, The Methodology & "}
-              <span className="bg-gradient-to-r from-[#03045e] to-[#0077b6] dark:from-[#00b4d8] dark:to-[#90e0ef] bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#0E0E55] to-[#4343D7] dark:from-[#6F6FE5] dark:to-[#9A9AEE] bg-clip-text text-transparent">
                 {isEs ? "La Visión." : "The Vision."}
               </span>
             </h1>
@@ -60,10 +60,10 @@ export default function SobreMiPage() {
           {/* 3 Pillars: The Architect / The Methodology / The Vision */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="p-6 sm:p-7 rounded-2xl glass-card border border-slate-200 dark:border-white/10 space-y-3">
-              <div className="w-10 h-10 rounded-xl bg-[#00b4d8]/15 border border-[#00b4d8]/30 flex items-center justify-center text-[#0077b6] dark:text-[#00b4d8]">
+              <div className="w-10 h-10 rounded-xl bg-[#C5C5F5]/45 dark:bg-[#4343D7]/20 border border-[#C5C5F5] dark:border-[#6F6FE5]/30 flex items-center justify-center text-[#4343D7] dark:text-[#6F6FE5]">
                 <User className="w-5 h-5" />
               </div>
-              <h2 className="text-xl font-bold text-slate-900 dark:text-white">
+              <h2 className="text-xl font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
                 {isEs ? "El Arquitecto (Quién soy)" : "The Architect (Who I am)"}
               </h2>
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -74,10 +74,10 @@ export default function SobreMiPage() {
             </div>
 
             <div className="p-6 sm:p-7 rounded-2xl glass-card border border-slate-200 dark:border-white/10 space-y-3">
-              <div className="w-10 h-10 rounded-xl bg-[#00b4d8]/15 border border-[#00b4d8]/30 flex items-center justify-center text-[#03045e] dark:text-[#90e0ef]">
+              <div className="w-10 h-10 rounded-xl bg-[#C5C5F5]/45 dark:bg-[#4343D7]/20 border border-[#C5C5F5] dark:border-[#6F6FE5]/30 flex items-center justify-center text-[#0E0E55] dark:text-[#9A9AEE]">
                 <Compass className="w-5 h-5" />
               </div>
-              <h2 className="text-xl font-bold text-slate-900 dark:text-white">
+              <h2 className="text-xl font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
                 {isEs ? "La Metodología (Cómo ayudo)" : "The Methodology (How I help)"}
               </h2>
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -91,7 +91,7 @@ export default function SobreMiPage() {
               <div className="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-600 dark:text-emerald-400">
                 <Rocket className="w-5 h-5" />
               </div>
-              <h2 className="text-xl font-bold text-slate-900 dark:text-white">
+              <h2 className="text-xl font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
                 {isEs ? "La Visión (Hacia dónde voy)" : "The Vision (Where I'm going)"}
               </h2>
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -103,11 +103,11 @@ export default function SobreMiPage() {
           </div>
 
           {/* Licencias y certificaciones */}
-          <section className="rounded-3xl p-6 sm:p-10 glass-card border border-[#00b4d8]/25 shadow-xl space-y-6">
+          <section className="rounded-3xl p-6 sm:p-10 glass-card border border-[#C5C5F5] dark:border-[#6F6FE5]/30 shadow-xl space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 dark:border-white/10 pb-5">
               <div>
-                <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
-                  <Award className="w-6 h-6 text-[#0077b6] dark:text-[#00b4d8]" />
+                <h2 className="text-2xl sm:text-3xl font-bold text-[#0E0E55] dark:text-[#F0F0FC] flex items-center gap-2.5">
+                  <Award className="w-6 h-6 text-[#4343D7] dark:text-[#6F6FE5]" />
                   <span>
                     {isEs ? "Licencias y certificaciones" : "Licenses & Certifications"}
                   </span>
@@ -133,7 +133,7 @@ export default function SobreMiPage() {
                     </svg>
                   </div>
                   <div>
-                    <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">
+                    <h3 className="text-lg sm:text-xl font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
                       Airtable No Code AI App Builder Certification
                     </h3>
                     <p className="text-sm font-medium text-slate-700 dark:text-slate-300">
@@ -142,7 +142,7 @@ export default function SobreMiPage() {
                   </div>
                 </div>
 
-                <div className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 space-y-1 pl-1">
+                <div className="text-xs sm:text-sm text-[#3D3D6B] dark:text-[#9A9AEE] space-y-1 pl-1">
                   <p>
                     {isEs
                       ? "Expedición: jul. de 2026 · Vencimiento: ago. de 2028"
@@ -164,7 +164,7 @@ export default function SobreMiPage() {
                     href="https://www.linkedin.com/in/brayanpoficial/overlay/1068110141/skill-associations-details/?associationType=certifications"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[#00b4d8]/10 text-[#03045e] dark:text-[#90e0ef] border border-[#00b4d8]/25 hover:bg-[#00b4d8]/20 transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[#F0F0FC] dark:bg-[#4343D7]/15 text-[#0E0E55] dark:text-[#9A9AEE] border border-[#C5C5F5] dark:border-[#6F6FE5]/30 hover:bg-[#6F6FE5]/20 transition-colors cursor-pointer"
                   >
                     <CheckCircle2 className="w-3 h-3" />
                     <span>{isEs ? "Automatización" : "Automation"}</span>
@@ -177,7 +177,7 @@ export default function SobreMiPage() {
                   href="https://verify.skilljar.com/c/qyzi7xt9rey3"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#0077b6] to-[#00b4d8] hover:from-[#0077b6] hover:to-[#90e0ef] shadow-[0_0_20px_rgba(0,119,182,0.35)] transition-all cursor-pointer"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#4343D7] to-[#23239F] hover:from-[#23239F] hover:to-[#4343D7] shadow-[0_0_20px_rgba(67,67,215,0.35)] transition-all cursor-pointer"
                 >
                   <span>{isEs ? "Mostrar credencial" : "Show credential"}</span>
                   <ExternalLink className="w-4 h-4" />
@@ -188,7 +188,7 @@ export default function SobreMiPage() {
 
           {/* Stack Técnico */}
           <section className="space-y-5">
-            <h2 className="text-lg font-bold text-slate-900 dark:text-white">
+            <h2 className="text-lg font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
               {isEs ? "Herramientas & Stack" : "Tools & Stack"}
             </h2>
             <div className="flex flex-wrap gap-2.5">
@@ -199,9 +199,9 @@ export default function SobreMiPage() {
           </section>
 
           {/* CTA Final */}
-          <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#03045e]/10 via-[#0077b6]/10 to-[#00b4d8]/10 border border-[#00b4d8]/25 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#F0F0FC] via-[#C5C5F5]/40 to-[#F0F0FC] dark:from-[#0E0E55]/30 dark:via-[#23239F]/20 dark:to-[#4343D7]/20 border border-[#C5C5F5] dark:border-[#6F6FE5]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div>
-              <h3 className="text-xl font-bold text-slate-900 dark:text-white">
+              <h3 className="text-xl font-bold text-[#0E0E55] dark:text-[#F0F0FC]">
                 {isEs
                   ? "¿Listo para optimizar tus operaciones o lanzar tu próximo sistema?"
                   : "Ready to optimize your operations or launch your next system?"}
@@ -215,7 +215,7 @@ export default function SobreMiPage() {
             <div className="flex flex-wrap gap-3">
               <Link
                 href="/agendar"
-                className="px-5 py-2.5 rounded-full text-sm font-semibold glass-card border border-[#00b4d8]/35 text-slate-900 dark:text-white hover:bg-[#00b4d8]/10 transition-colors cursor-pointer"
+                className="px-5 py-2.5 rounded-full text-sm font-semibold glass-card border border-[#C5C5F5] dark:border-[#6F6FE5]/35 text-[#0E0E55] dark:text-[#F0F0FC] hover:bg-[#F0F0FC] dark:bg-[#4343D7]/15 transition-colors cursor-pointer"
               >
                 {isEs ? "Agendar 30 min" : "Schedule 30 min"}
               </Link>
@@ -223,7 +223,7 @@ export default function SobreMiPage() {
                 href={CONTACT_INFO.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#0077b6] to-[#00b4d8] hover:from-[#0077b6] hover:to-[#90e0ef] transition-all cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#4343D7] to-[#23239F] hover:from-[#23239F] hover:to-[#4343D7] transition-all cursor-pointer"
               >
                 <span>WhatsApp</span>
                 <ArrowUpRight className="w-4 h-4" />

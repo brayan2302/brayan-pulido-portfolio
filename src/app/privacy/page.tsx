@@ -26,7 +26,7 @@ export default function PrivacidadPage() {
           tus datos, puedes escribir directamente a{" "}
           <a
             href={`mailto:${CONTACT_INFO.email}`}
-            className="text-[#90e0ef] hover:text-[#caf0f8] underline underline-offset-4"
+            className="text-[#9A9AEE] hover:text-[#C5C5F5] underline underline-offset-4"
           >
             {CONTACT_INFO.email}
           </a>
@@ -79,7 +79,7 @@ export default function PrivacidadPage() {
           eliminación de tu información escribiendo a{" "}
           <a
             href={`mailto:${CONTACT_INFO.email}`}
-            className="text-[#90e0ef] hover:text-[#caf0f8] underline underline-offset-4"
+            className="text-[#9A9AEE] hover:text-[#C5C5F5] underline underline-offset-4"
           >
             {CONTACT_INFO.email}
           </a>

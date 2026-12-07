@@ -435,7 +435,7 @@ interface ResolvedSettings {
 
 const MicroSlats: React.FC<MicroSlatsProps> = ({
   preset = 'swell',
-  color = '#00b4d8',
+  color = '#4343D7',
   glintColor = '#ffffff',
   backgroundColor = '#000000',
   slatWidth = 10,
